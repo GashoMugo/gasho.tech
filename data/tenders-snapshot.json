@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T21:00:33+03:00",
+  "generated_at": "2026-12-03T00:07:26+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 31.4,
-    "http_requests": 1,
+    "elapsed_seconds": 444.3,
+    "http_requests": 44,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 31s < 600s)"
+    "budget_status": "within cap (elapsed 444s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 477 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 480 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
       "status": "degraded",
       "records": 0,
-      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-11-02 · kajiado-county: category 'tenders' (8 posts), fetched 8, newest 2019-04-23, cutoff 2026-11-02"
+      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-11-03 · kajiado-county: category 'tenders' (8 posts), fetched 8, newest 2019-04-23, cutoff 2026-11-03"
     },
     {
       "source": "Kenya Gazette (kenyalaw.org archive)",
@@ -146,63 +146,6 @@
     },
     {
       "rank": 7,
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KARURI MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "buyer": "Kiambu County Government",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-09 03:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 14,
-      "url": "https://tenders.go.ke/tenders/315164",
-      "source": "ppip",
-      "sector": "consultancy",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 8,
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR LIMURU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "buyer": "Kiambu County Government",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-09 10:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 14,
-      "url": "https://tenders.go.ke/tenders/315161",
-      "source": "ppip",
-      "sector": "consultancy",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 9,
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KIKUYU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "buyer": "Kiambu County Government",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-09 12:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 14,
-      "url": "https://tenders.go.ke/tenders/315162",
-      "source": "ppip",
-      "sector": "consultancy",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 10,
       "title": "TENDER FOR PROVISION OF ANNUAL SUPPORT AND MAINTENANCE SERVICE FOR ORACLE SUPERCLUSTER SOFTWARE",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Non Consultancy Services",
@@ -221,7 +164,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "title": "PROPOSED REMOVAL AND REPLACEMENT OF BROKEN CLAY TILES WITH IT 5 BOX PROFILES ON CLASSROOM BLOCK,ADMINISTRATION AND LABORATORY BLOCKS AT KAMITI SECONDARY SCHOOL IN ROYSAMBU CONSTITUENCY",
       "buyer": "ROYSAMBU NATIONAL GOVERNMENT CONSTITUENCIES DEVELOPMENT FUND",
       "category": "Works",
@@ -240,7 +183,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "title": "MULTINATIONAL: KENYA – SOUTH SUDAN LINK ROAD: LESSERU – KITALE AND MORPUS – LOKICHAR ROAD UPGRADING PROJECT, PHASE I CONSULTANCY SERVICES FOR COMMUNITY HEALTH AWARENESS AND SENSITIZATION CAMPAIGNS FOR THE LESSERU-KITALE AND MORPUS-LOKICHAR ROAD UPGRADING PROJECT",
       "buyer": "Kenya National Highway Authority",
       "category": "Consultancy Services",
@@ -259,7 +202,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "title": "MULTINATIONAL: KENYA - SOUTH SUDAN ROAD CORRIDOR LESSERU\u0002KITALE AND MORPUS-LOKICHAR ROAD UPGRADING PROJECT PHASE 1 PROJECT CONSULTANCY SERVICES FOR THE MANAGEMENT OF GENDER RELATED SOCIAL RISKS – GENDER BASED VIOLENCE (GBV), SEXUAL EXPLOITATION AND ABUSE (SEA)/SEXUAL HARASSMENT (SH), FEMALE GENITAL MUTILATION (FGM) AND EARLY AND CHILD MARRIAGES ASSOCIATED WITH CIVIL WORKS",
       "buyer": "Kenya National Highway Authority",
       "category": "Consultancy Services",
@@ -278,7 +221,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "title": "PROVISION OF MOBILE APPLICATION MAINTENANCE AND SUPPORT SERVICES",
       "buyer": "Kenya Ports Authority",
       "category": "Non Consultancy Services",
@@ -297,7 +240,26 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 15,
+      "rank": 12,
+      "title": "Framework Agreement for the supply & delivery of Public Address Systems (PAs)",
+      "buyer": "Nakuru County Government",
+      "category": "Goods",
+      "deadline": "2026-12-07 10:00",
+      "scores": {
+        "capability": 2,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/314886",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 13,
       "title": "SUPPLY, INSTALLATION & IMPLEMENTATION OF AN ENTERPRISE RESOURCE PLANNING(ERP) SYSTEM",
       "buyer": "TANA WATER AND SANITATION COMPANY",
       "category": "Consultancy Services",
@@ -316,7 +278,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "title": "REQUEST FOR PROPOSAL (RFP) CONSULTANCY SERVICES FOR THE ESTABLISHMENT OF A KENYA REINSURANCE CORPORATION LIAISON OFFICE IN KIGALI RWANDA",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -335,7 +297,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR RUIRU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
       "buyer": "Kiambu County Government",
       "category": "Consultancy Services",
@@ -354,7 +316,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KIAMBU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
       "buyer": "Kiambu County Government",
       "category": "Consultancy Services",
@@ -373,7 +335,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "title": "PROPOSED INSTALLATION OF OFF / GRID TIE SOLAR SYSTEM WITH ASSOCIATED CAR PARK SHEDS AND RE-SEALING ALONG EXPANSION JOINTS AT OPEN TERRACES ON 7TH AND 10TH FLOORS AT KENYA – RE TOWERS – UPPERHILL, NAIROBI",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Works",
@@ -392,7 +354,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "title": "PROPOSED REHABILITATION OF PLUMBING & DRAINAGE SYSTEM AND RESEALING OF EXISTING EXPANSION JOINTS INCLUDING REINSTATEMENT WORKS AT ANNIVERSARY TOWERS – NAIROBI",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Works",
@@ -411,7 +373,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR THIKA MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
       "buyer": "Kiambu County Government",
       "category": "Consultancy Services",
@@ -430,7 +392,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "title": "PROPOSED ADVANCING CLIMATE RESILIENT WATER SECURITY AND TREE GROWING AT MSEFUNI, HONGWE WARD",
       "buyer": "Lamu County Government",
       "category": "Works",
@@ -449,7 +411,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "title": "PROPOSED STRENGTHENING WATER SECURITY AND ECOSYSTEM RESILIENCE IN JUHUDI, MARAFA AND SALAMA",
       "buyer": "Lamu County Government",
       "category": "Works",
@@ -468,7 +430,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "title": "PROVISION OF SECURITY SERVICES IN LOTS (LOT 1: NAROMORU AMS LOT 2: WAMBUGU AGRICULTURAL TRAINING CENTRE(WATC)) (RE-ADVERTISEMENT)",
       "buyer": "Nyeri County Government",
       "category": "Non Consultancy Services",
@@ -487,7 +449,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "title": "DEVELOPMENT OF CHESONGOCH-KERIO RIVER SECURITY ROAD",
       "buyer": "DEPUTY COUNTY COMMISSIONER KEIYO NORTH SUB COUNTY",
       "category": "Works",
@@ -506,7 +468,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "title": "DEVELOPMENT OF TELDET-KABITOI-TENDWO-SABOR SECURITY ROAD",
       "buyer": "DEPUTY COUNTY COMMISSIONER KEIYO NORTH SUB COUNTY",
       "category": "Works",
@@ -525,7 +487,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR JUJA MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
       "buyer": "Kiambu County Government",
       "category": "Consultancy Services",
@@ -544,45 +506,102 @@
       "buyer_level": "county"
     },
     {
-      "rank": 28,
-      "title": "Supply, Delivery, Installation and Testing of ICT Equipment LOT 1: Computing Devices, LOT 2: Printing, Scanning & Document Management Equipment, LOT 3: Specialized ICT, Design & Multimedia Equipment for the State Department for Roads and The Kenya Institute for Supplies Management",
-      "buyer": "Infrastructure",
-      "category": "Goods",
-      "deadline": "2026-12-09 10:00",
+      "rank": 26,
+      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KARURI MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
+      "buyer": "Kiambu County Government",
+      "category": "Consultancy Services",
+      "deadline": "2026-12-09 03:00",
       "scores": {
         "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 4,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
       "total": 13,
-      "url": "https://tenders.go.ke/tenders/312007",
+      "url": "https://tenders.go.ke/tenders/315164",
       "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "other"
+      "sector": "consultancy",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 27,
+      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR LIMURU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
+      "buyer": "Kiambu County Government",
+      "category": "Consultancy Services",
+      "deadline": "2026-12-09 10:00",
+      "scores": {
+        "capability": 2,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/315161",
+      "source": "ppip",
+      "sector": "consultancy",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 28,
+      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KIKUYU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
+      "buyer": "Kiambu County Government",
+      "category": "Consultancy Services",
+      "deadline": "2026-12-09 12:00",
+      "scores": {
+        "capability": 2,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/315162",
+      "source": "ppip",
+      "sector": "consultancy",
+      "buyer_level": "county"
     },
     {
       "rank": 29,
-      "title": "PROPOSED COMPLETION OF VYAMBANI DISPENSARY IN JARIBUNI WARD",
-      "buyer": "Kilifi County Government",
-      "category": "Works",
-      "deadline": "2026-12-09 11:00",
+      "title": "PROVISION OF MEDICAL INSURANCE COVER FOR TECHNOPOLIS DEVELOPMENT AUTHORITY STAFF AND BOARD MEMBERS",
+      "buyer": "Konza Technopolis Development Authority",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-09 14:00",
       "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
+        "capability": 1,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 3
       },
       "total": 13,
-      "url": "https://tenders.go.ke/tenders/315274",
+      "url": "https://tenders.go.ke/tenders/315840",
       "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "county"
+      "sector": "other",
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 30,
+      "title": "PROVISION OF GUARDING SERVICES",
+      "buyer": "County Assembly Of Nakuru",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-10 10:59",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/315832",
+      "source": "ppip",
+      "sector": "security-facility",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 31,
       "title": "SUPPLY AND DELIVERY OF ICT EQUIPMENT (RETENDER)",
       "buyer": "Nairobi County Government",
       "category": "Goods",
@@ -601,7 +620,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "title": "PROPOSED PURCHASE OF BRAND NEW 51-SEATER COLLEGE BUS, ISUZU FTR90, 2026 MODEL.FOR THARAKA TECHNICAL AND VOCATIONAL COLLEGE",
       "buyer": "tharaka technical and vocational college",
       "category": "Goods",
@@ -620,7 +639,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "title": "Tender for the request for proposal on Environmental and Social Impact Assessment (ESIA) consultancy for proposed investments under the Financing Locally-Led Climate Action (FLLoCA) Programme in Nakuru County.",
       "buyer": "Nakuru County Government",
       "category": "Consultancy Services",
@@ -636,25 +655,6 @@
       "url": "https://tenders.go.ke/tenders/314867",
       "source": "ppip",
       "sector": "consultancy",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 33,
-      "title": "Framework Agreement for the supply & delivery of Public Address Systems (PAs)",
-      "buyer": "Nakuru County Government",
-      "category": "Goods",
-      "deadline": "2026-12-03 10:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 1,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/314886",
-      "source": "ppip",
-      "sector": "goods-supplies",
       "buyer_level": "county"
     },
     {
@@ -906,44 +906,6 @@
     },
     {
       "rank": 47,
-      "title": "STREET AND PUBLIC SPACES LIGHTING KAKUMA MUNICIPALITY",
-      "buyer": "Turkana County Government",
-      "category": "Works",
-      "deadline": "2026-12-07 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/315133",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 48,
-      "title": "STREET AND PUBLIC SPACES LIGHTING KAKUMA MUNICIPALITY",
-      "buyer": "Turkana County Government",
-      "category": "Works",
-      "deadline": "2026-12-07 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/315134",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 49,
       "title": "PROPOSED UPGRADING TO BITUMEN STANDARD OF THE HASHI PETROL STATION – FOOD DISTRIBUTION CENTRE 1 ROAD (2.0 KM) IN KAKUMA MUNICIPALITY, TURKANA COUNTY",
       "buyer": "Turkana County Government",
       "category": "Works",
@@ -962,7 +924,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 50,
+      "rank": 48,
       "title": "STREET AND PUBLIC SPACES LIGHTING KAKUMA MUNICIPALITY",
       "buyer": "Turkana County Government",
       "category": "Works",
@@ -976,6 +938,44 @@
       },
       "total": 12,
       "url": "https://tenders.go.ke/tenders/315137",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 49,
+      "title": "THE PROPOSED CONSTRUCTION OF KAKUMA MUNICIPALITY FIRE STATION AND SUPPLY OF FIRE ENGINE.",
+      "buyer": "Turkana County Government",
+      "category": "Works",
+      "deadline": "2026-12-07 11:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/315138",
+      "source": "ppip",
+      "sector": "works-infrastructure",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 50,
+      "title": "Provision of Hotel and Conference Services at Mombasa County-Re-Advert",
+      "buyer": "County Assembly Of Kitui",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-07 12:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/313914",
       "source": "ppip",
       "sector": "other",
       "buyer_level": "county"
