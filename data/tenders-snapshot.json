@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T03:01:55+03:00",
+  "generated_at": "2026-12-09T06:03:16+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 113.8,
-    "http_requests": 4,
+    "elapsed_seconds": 193.9,
+    "http_requests": 42,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 114s < 600s)"
+    "budget_status": "within cap (elapsed 194s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 508 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 577 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
@@ -26,7 +26,7 @@
       "source": "Kenya Gazette (kenyalaw.org archive)",
       "status": "failed",
       "records": 0,
-      "detail": "gazette index fetch failed (FetchError: failed after 3 attempt(s): https://kenyalaw.org/gazettes/ (<urlopen error [Errno -3] Temporary failure in name resolution>))"
+      "detail": "gazette index fetch failed (FetchError: disallowed by robots.txt: https://kenyalaw.org/gazettes/)"
     }
   ],
   "tenders": [
@@ -165,25 +165,6 @@
     },
     {
       "rank": 8,
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KARURI MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "buyer": "Kiambu County Government",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-09 03:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 1,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/315164",
-      "source": "ppip",
-      "sector": "consultancy",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 9,
       "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR LIMURU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
       "buyer": "Kiambu County Government",
       "category": "Consultancy Services",
@@ -202,7 +183,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KIKUYU MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
       "buyer": "Kiambu County Government",
       "category": "Consultancy Services",
@@ -221,7 +202,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "title": "PROVISION OF MEDICAL INSURANCE COVER FOR TECHNOPOLIS DEVELOPMENT AUTHORITY STAFF AND BOARD MEMBERS",
       "buyer": "Konza Technopolis Development Authority",
       "category": "Non Consultancy Services",
@@ -240,7 +221,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "title": "PROVISION OF GROUP LIFE, GPA (WIBA PLUS) AND WIBA INSURANCE COVER FOR ALL THE STAFF AND THE BOARD MEMBERS OF TECHNOPOLIS DEVELOPMENT AUTHORITY",
       "buyer": "Konza Technopolis Development Authority",
       "category": "Non Consultancy Services",
@@ -259,7 +240,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "TENDER FOR PROVISION OF ANNUAL SUPPORT AND MAINTENANCE SERVICE FOR ORACLE SUPERCLUSTER SOFTWARE",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Non Consultancy Services",
@@ -278,7 +259,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "title": "PROPOSED REMOVAL AND REPLACEMENT OF BROKEN CLAY TILES WITH IT 5 BOX PROFILES ON CLASSROOM BLOCK,ADMINISTRATION AND LABORATORY BLOCKS AT KAMITI SECONDARY SCHOOL IN ROYSAMBU CONSTITUENCY",
       "buyer": "ROYSAMBU NATIONAL GOVERNMENT CONSTITUENCIES DEVELOPMENT FUND",
       "category": "Works",
@@ -297,7 +278,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "title": "PROPOSED COMPLETION OF DIGITAL CONSTITUENCY INNOVATION HUB (PHASE 3) AT MAUA CHIEF'S GROUND",
       "buyer": "NG-CDF IGEMBE SOUTH",
       "category": "Works",
@@ -316,7 +297,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "title": "PROPOSED COMPLETION OF DIGITAL CONSTITUENCY INNOVATION HUB ( PHASE 3) AT ANTUBOCHIU CHIEF'S GROUND",
       "buyer": "NG-CDF IGEMBE SOUTH",
       "category": "Works",
@@ -335,7 +316,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "title": "PROPOSED COMPLETION OF DIGITAL CONSTITUENCY INNOVATION HUB ( PHASE 2) AT KAAMBINE GROUND",
       "buyer": "NG-CDF IGEMBE SOUTH",
       "category": "Works",
@@ -354,7 +335,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "title": "PROPOSED COMPLETION OF DIGITAL CONSTITUENCY INNOVATION HUB ( PHASE 2) AT KANUNI ASSISTANT COUNTY COMMISSIONER'S OFFICE GROUND",
       "buyer": "NG-CDF IGEMBE SOUTH",
       "category": "Works",
@@ -373,7 +354,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "title": "PROVISION OF ANNUAL MAINTENANCE OF UNINTERRUPTABLE POWER SUPPLIES (UPS), LV BOARD, AVR & ITS ACCESSORIES IN THE (DCR)DATA CENTRE , ELECTRICITY HOUSE, NAIROBI",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Non Consultancy Services",
@@ -392,7 +373,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "title": "PROVISION OF ENTERPRISE DIGITAL FORENSIC ACQUISTION, IMAGING AND EVIDENCE MANAGEMENT SOLUTION.",
       "buyer": "Independent Electoral and Boundaries Commission",
       "category": "Non Consultancy Services",
@@ -411,7 +392,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "title": "PROCUREMENT OF A SERVICE PROVIDER TO UNDERTAKE NON-CONSULTANCY SERVICE FOR FIVE COUNTY COMMUNITY RANGERS TRAINING ON SANKE HANDLING AND HUMAN -SNAKE CONFLICT MANAGEMENT",
       "buyer": "Kitui County Government",
       "category": "Non Consultancy Services",
@@ -430,7 +411,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "title": "RE-ADVERTISEMENT FOR PROVISION OF INSURANCE SERVICES",
       "buyer": "COAST INSTITUTE OF TECHNOLOGY",
       "category": "Non Consultancy Services",
@@ -449,7 +430,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "TENDER FOR PROVISION OF 9-5/8” CASED HOLE WHIPSTOCK AND SIDE-TRACKING SERVICES Citizen Contractors",
       "buyer": "Kenya Electricity  Generating Company",
       "category": "Goods",
@@ -468,7 +449,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "title": "PROVISION OF GUARDING SERVICES",
       "buyer": "County Assembly Of Nakuru",
       "category": "Non Consultancy Services",
@@ -487,7 +468,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "title": "DISPOSAL OF ASSETS, GOATS AND PRINTERS",
       "buyer": "MITUNGUU TECHNICAL TRAINING INSTITUTE",
       "category": "Disposal of assets",
@@ -506,7 +487,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "title": "Supply, Delivery, Installation and Testing of ICT Equipment LOT 1: Computing Devices, LOT 2: Printing, Scanning & Document Management Equipment, LOT 3: Specialized ICT, Design & Multimedia Equipment for the State Department for Roads and The Kenya Institute for Supplies Management",
       "buyer": "Infrastructure",
       "category": "Goods",
@@ -525,7 +506,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "title": "STREET AND PUBLIC SPACES LIGHTING KAKUMA MUNICIPALITY",
       "buyer": "Turkana County Government",
       "category": "Works",
@@ -544,7 +525,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "STREET AND PUBLIC SPACES LIGHTING KAKUMA MUNICIPALITY",
       "buyer": "Turkana County Government",
       "category": "Works",
@@ -563,7 +544,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "title": "PROPOSED COMPLETION OF VYAMBANI DISPENSARY IN JARIBUNI WARD",
       "buyer": "Kilifi County Government",
       "category": "Works",
@@ -582,7 +563,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "PROCUREMENT OF INDUSTRIAL GAS (OXYGEN AND ACETYLENE)",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Goods",
@@ -601,7 +582,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "title": "STREET AND PUBLIC SPACES LIGHTING KAKUMA MUNICIPALITY",
       "buyer": "Turkana County Government",
       "category": "Works",
@@ -620,7 +601,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "title": "PROPOSED CONSTRUCTION OF TUITION/COMPUTER LAB BLOCK FOR ST. PATRICKS IKONYERO SENIOR SCHOOL",
       "buyer": "ST. PATRICK'S IKONYERO SECONDARY SCHOOL",
       "category": "Works",
@@ -639,7 +620,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "title": "SUPPLY AND DELIVERY OF ICT EQUIPMENT (RETENDER)",
       "buyer": "Nairobi County Government",
       "category": "Goods",
@@ -658,7 +639,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "title": "PROVISION OF OUTSIDE CATERING SERVICES - 5 STAR HOTELS FOR A PERIOD OF TWO YEARS",
       "buyer": "Kenya National Entrepreneurs Savings Trust",
       "category": "Non Consultancy Services",
@@ -677,7 +658,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "title": "PROPOSED PURCHASE OF BRAND NEW 51-SEATER COLLEGE BUS, ISUZU FTR90, 2026 MODEL.FOR THARAKA TECHNICAL AND VOCATIONAL COLLEGE",
       "buyer": "tharaka technical and vocational college",
       "category": "Goods",
@@ -696,7 +677,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "title": "LEASING OF ONE (1) HIGH-PERFORMANCE LIQUID CHROMATOGRAPHY(HPLC) MACHINE FOR TWELVE (12) MONTHS",
       "buyer": "NATIONAL QUALITY CONTROL LABORATORY",
       "category": "Non Consultancy Services",
@@ -715,7 +696,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "title": "Supply and Delivery of One (1) 46 -Seater School Bus",
       "buyer": "WEST MUGIRANGO NATIONAL CONSTITUENCY DEVELOPMENT FUND",
       "category": "Works",
@@ -734,7 +715,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "title": "Supply and Delivery of One (1) 46 -Seater School Bus",
       "buyer": "WEST MUGIRANGO NATIONAL CONSTITUENCY DEVELOPMENT FUND",
       "category": "Works",
@@ -753,7 +734,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "title": "TENDER FOR PROVISION OF ANNUAL CONTRACT FOR MAINTENANCE SERVICE OF LOW VOLTAGE SWITCHGEAR, RISING MAINS, DISTRIBUTION BOARDS AND ASSOCIATED POWER INFRASTRUCTURE AT CENTRAL BANK OF KENYA, HEAD OFFICE, EXTELCOMS HOUSE, CBK IMS, MOMBASA, KISUMU AND ELDORET BRANCH FOR A PERIOD OF THREE YEARS (LOT 1: MAINTENANCE SERVICE; LOT 2: SPARE PARTS – FRAMEWORK CONTRACT)",
       "buyer": "Central Bank of Kenya",
       "category": "Non Consultancy Services",
@@ -772,7 +753,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "title": "TENDER FOR PROVISION OF ANNUAL COMPREHENSIVE MAINTENANCE SERVICE OF ALCATEL UC IP PABX (RELEASE 100.1) IN CENTRAL BANK OF KENYA HEAD OFFICE RENEWABLE FOR A PERIOD OF TWO YEARS",
       "buyer": "Central Bank of Kenya",
       "category": "Non Consultancy Services",
@@ -791,7 +772,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "title": "Request for Proposal for the Management, Operation and Maintenance Services of Green park Terminus Pedestrian Underpass Road Facilities at Haile Selassie Roundabout, Nairobi Central Business District (CBD)",
       "buyer": "Kenya National Highway Authority",
       "category": "Consultancy Services",
@@ -810,7 +791,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "title": "PROVISION OF CLEANING SERVICES AT TREASURY BUILDING, BIMA HOUSE, HERUFI HOUSE, RE – INSURANCE PLAZA, NATIONAL BANK BUILDING AND JUBILEE INSURANCE BUILDING",
       "buyer": "The National Treasury",
       "category": "Non Consultancy Services",
@@ -829,7 +810,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "title": "UPGRADING OF NGALASIA HEALTH CENTRE BOREHOLE AND PROMOTION OF NATURE BASED ENTERPRISE IN WEST NALONDO WARD",
       "buyer": "Bungoma County Government",
       "category": "Works",
@@ -848,7 +829,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "title": "UPGRADING AND EXTENSION OF NAPONG'O WATER PROJECT AND PROMOTION OF FRUIT TREE FARMING IN EAST SANG'ALO WARD",
       "buyer": "Bungoma County Government",
       "category": "Works",
@@ -867,7 +848,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "title": "UPGRADING OF KHAYO PRIMARY BOREHOLE AND PROMOTION OF NATURE BASED ENTERPRISE AND FRUIT TREE FARMING IN BUMULA WARD",
       "buyer": "Bungoma County Government",
       "category": "Works",
@@ -886,7 +867,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "title": "UPGRADING OF KITABISI BOREHOLE AND PROMOTION OF FRUIT TREE GROWING IN KIMAETI WARD",
       "buyer": "Bungoma County Government",
       "category": "Works",
@@ -905,7 +886,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "title": "UPGRADING OF KUYWA MARKET AND BUKHOLI POLICE POST BOREHOLES IN SITIKHO WARD",
       "buyer": "Bungoma County Government",
       "category": "Works",
@@ -924,7 +905,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "title": "UPGRADING OF LUKAALA PRIMARY BOREHOLE AND ESTABLISHMENT OF NATURE BASED ENTERPRISE IN MALAKISI/KULISIRU WARD",
       "buyer": "Bungoma County Government",
       "category": "Works",
@@ -943,7 +924,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "title": "TENDER FOR PROVISION OF GROUP MEDICAL INSURANCE COVER FOR THE UNIVERSITY OF NAIROBI-KAVI-ICR STAFF",
       "buyer": "University of Nairobi",
       "category": "Non Consultancy Services",
@@ -962,7 +943,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "title": "REQUEST FOR PROPOSAL FOR SUPPLY, DEPLOYMENT AND SUPPORT OF AN ENDPOINT DETECTION AND RESPONSE (EDR/XDR) SOLUTION",
       "buyer": "Development Bank Of Kenya Limited",
       "category": "Non Consultancy Services",
@@ -979,6 +960,25 @@
       "source": "ppip",
       "sector": "goods-supplies",
       "buyer_level": "other"
+    },
+    {
+      "rank": 50,
+      "title": "CONSTRUCTION TO COMPLETION WORKS OF FOUR CLASSROOMS AT BINGWA PRIMARY SCHOOL",
+      "buyer": "LAIKIPIA EAST NG-CDF",
+      "category": "Works",
+      "deadline": "2026-12-14 10:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 11,
+      "url": "https://tenders.go.ke/tenders/315652",
+      "source": "ppip",
+      "sector": "works-infrastructure",
+      "buyer_level": "ngcdf"
     }
   ],
   "top_picks": [],
