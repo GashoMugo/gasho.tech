@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:08:10+03:00",
+  "generated_at": "2026-12-10T03:03:22+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 484.8,
-    "http_requests": 40,
+    "elapsed_seconds": 199.4,
+    "http_requests": 18,
     "records_scored": 220,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 485s < 600s)"
+    "budget_status": "within cap (elapsed 199s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "degraded",
       "records": 220,
-      "detail": "page 23 failed: FetchError: failed after 3 attempt(s): https://tenders.go.ke/api/active-tenders?page=23 (HTTP Error 429: Too Many Requests) · fetched 22 page(s) of 767 active tenders (220 records parsed)"
+      "detail": "page 23 failed: FetchError: failed after 3 attempt(s): https://tenders.go.ke/api/active-tenders?page=23 (<urlopen error [Errno -3] Temporary failure in name resolution>) · fetched 22 page(s) of 767 active tenders (220 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
@@ -24,9 +24,9 @@
     },
     {
       "source": "Kenya Gazette (kenyalaw.org archive)",
-      "status": "failed",
+      "status": "degraded",
       "records": 0,
-      "detail": "gazette index fetch failed (FetchError: disallowed by robots.txt: https://kenyalaw.org/gazettes/)"
+      "detail": "index lists years; following current-year link https://kenyalaw.org/gazettes/2026 · gazette index fetched; 210 issue links found, monitoring latest 3 · issue page https://kenyalaw.org/akn/ke/officialGazette/2026-12-04/218/eng@2026-12-04 failed (FetchError: failed after 3 attempt(s): https://kenyalaw.org/akn/ke/officialGazette/2026-12-04/218/eng@2026-12-04 (HTTP 202 for https://kenyalaw.org/akn/ke/"
     }
   ],
   "tenders": [
