@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:02:37+03:00",
+  "generated_at": "2026-12-10T21:03:50+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 156.0,
-    "http_requests": 40,
+    "elapsed_seconds": 177.9,
+    "http_requests": 41,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 156s < 600s)"
+    "budget_status": "within cap (elapsed 178s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 721 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 723 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
@@ -203,6 +203,25 @@
     },
     {
       "rank": 10,
+      "title": "SUPPLY AND IMPLEMENTATION OF NETWORK ACCESS CONTROL (NAC) SOLUTION",
+      "buyer": "Development Bank Of Kenya Limited",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-14 12:00",
+      "scores": {
+        "capability": 2,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/317040",
+      "source": "ppip",
+      "sector": "ict-digital",
+      "buyer_level": "other"
+    },
+    {
+      "rank": 11,
       "title": "PRE-QUALIFICATION/REGISTRATION OF SUPPLIERS FOR PROVISION OF CONSULTANCY AND GENERAL SERVICES",
       "buyer": "School Equipment Production Unit",
       "category": "Non Consultancy Services",
@@ -221,7 +240,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "title": "REQUEST FOR EXPRESSION OF INTEREST FOR PROVISION OF ENTERPRISE RESOURCE PLANNING SYSTEM AND IMPLEMENTATION SERVICES FOR CENTRAL BANK OF KENYA",
       "buyer": "Central Bank of Kenya",
       "category": "Non Consultancy Services",
@@ -240,7 +259,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF DESKTOP COMPUTERS FOR A PERIOD OF TWO (2) YEARS",
       "buyer": "Kenya Revenue Authority",
       "category": "Non Consultancy Services",
@@ -259,7 +278,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "title": "PROVISION OF MEDICAL AND WIBA INSURANCE COVER FOR SEPU STAFF AND ELIGIBLE BOARD MEMBERS",
       "buyer": "School Equipment Production Unit",
       "category": "Non Consultancy Services",
@@ -278,7 +297,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "EXPRESSION OF INTEREST FOF INDIVIDUAL CONSULTANT TO DEVELOP NICHE PROGRAMME WEBSITE",
       "buyer": "STATE DEPARTMENT FOR CHILDREN SERVICES",
       "category": "Consultancy Services",
@@ -297,7 +316,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "title": "PROVISION OF WORK INJURY BENEFITS ACT (WIBA) COVER SERVICES FOR EMBU COUNTY GOVERNMENT STAFF",
       "buyer": "Embu County Government",
       "category": "Non Consultancy Services",
@@ -316,7 +335,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "title": "PROVISION OF STAFF MEDICAL INSURANCE COVER",
       "buyer": "Makueni County Government",
       "category": "Non Consultancy Services",
@@ -335,7 +354,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "title": "TENDER FOR PROVISION OF ANNUAL COMPREHENSIVE MAINTENANCE SERVICE OF ALCATEL UC IP PABX (RELEASE 100.1) IN CENTRAL BANK OF KENYA HEAD OFFICE RENEWABLE FOR A PERIOD OF TWO YEARS",
       "buyer": "Central Bank of Kenya",
       "category": "Non Consultancy Services",
@@ -354,7 +373,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "title": "SUPPLY, DELIVERY, INSTALLATION, COMMISSIONING AND USER TRAINING FOR MEDICAL EQUIPMENT FOR MOTHER AND CHILD UNIT AT KAPSABET COUNTY REFERRAL HOSPITAL (KCRH) FOR OPERATING THEATRE AND INTENSIVE CARE UNIT (ICU)",
       "buyer": "Nandi County Government",
       "category": "Non Consultancy Services",
@@ -373,7 +392,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "title": "PROVISION OF PENSION SCHEME ADMINISTRATION SERVICES FOR PUBLIC PROCUREMENT REGULATORY AUTHORITY STAFF PENSION SCHEME",
       "buyer": "Public Procurement Regulatory Authority",
       "category": "Consultancy Services",
@@ -392,7 +411,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "title": "PROVISION OF CLEANING SERVICES AT TREASURY BUILDING, BIMA HOUSE, HERUFI HOUSE, RE – INSURANCE PLAZA, NATIONAL BANK BUILDING AND JUBILEE INSURANCE BUILDING",
       "buyer": "The National Treasury",
       "category": "Non Consultancy Services",
@@ -411,7 +430,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "title": "PROVISION FOR THE UPGRADE AND ENHANCEMENT OF THE INTEGRATED POLITICAL PARTIES MANAGEMENT SYSTEM (IPPMS) IN PREPARATION FOR THE 2027 GENERAL ELECTIONS",
       "buyer": "Office of the Registrar of Political Parties",
       "category": "Consultancy Services",
@@ -430,7 +449,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "title": "TENDER FOR PROVISION OF MEDICAL INSURANCE COVER FOR COUNTY ASSEMBLY OF LAIKIPIA MEMBERS AND STAFF.",
       "buyer": "County Assembly of Laikipia",
       "category": "Non Consultancy Services",
@@ -449,7 +468,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "title": "SUPPLY, INSTALLATION, TESTING AND COMMISSIONING OF SERVERS",
       "buyer": "The Judiciary",
       "category": "Goods",
@@ -468,7 +487,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "title": "PROPOSED CONSTRUCTION OF ADMINISTRATION BLOCK AT RAYWER MIXED SECONDARY SCHOOL",
       "buyer": "AWENDO NGCDF",
       "category": "Works",
@@ -485,25 +504,6 @@
       "source": "ppip",
       "sector": "works-infrastructure",
       "buyer_level": "ngcdf"
-    },
-    {
-      "rank": 25,
-      "title": "PROVISION OF MEDICAL EQUIPMENT TO COUNTY HEALTH FACILITIES ON REAGENT – BASED PLACEMENT MODEL",
-      "buyer": "Mombasa County Government",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-18 10:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/315292",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "county"
     },
     {
       "rank": 26,
@@ -1011,7 +1011,7 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "EXPRESSION OF INTEREST FOF INDIVIDUAL CONSULTANT TO DEVELOP NICHE PROGRAMME WEBSITE",
       "buyer": "STATE DEPARTMENT FOR CHILDREN SERVICES",
       "deadline": "2026-12-16 11:00",
