@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:03:50+03:00",
+  "generated_at": "2026-12-11T00:00:43+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 177.9,
-    "http_requests": 41,
+    "elapsed_seconds": 35.8,
+    "http_requests": 1,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 178s < 600s)"
+    "budget_status": "within cap (elapsed 36s < 600s)"
   },
   "source_health": [
     {
@@ -20,7 +20,7 @@
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
       "status": "degraded",
       "records": 0,
-      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-11-10 · kajiado-county: category 'tenders' (8 posts), fetched 8, newest 2019-04-23, cutoff 2026-11-10"
+      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-11-11 · kajiado-county: category 'tenders' (8 posts), fetched 8, newest 2019-04-23, cutoff 2026-11-11"
     },
     {
       "source": "Kenya Gazette (kenyalaw.org archive)",
@@ -70,63 +70,6 @@
     },
     {
       "rank": 3,
-      "title": "PROVISION OF MEDICAL INSURANCE COVER",
-      "buyer": "NGCDF MVITA",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-17 10:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 14,
-      "url": "https://tenders.go.ke/tenders/316914",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "ngcdf"
-    },
-    {
-      "rank": 4,
-      "title": "DESIGN, SUPPLY, DELIVERY, INSTALLATION, TESTING AND COMMISSIONING OF GRID-TIED SOLAR POWER SYSTEM AND CHILLING ACCESSORIES AT MERU CENTRAL DAIRY CO OPERATIVE UNION LTD IN NTIMA EAST WARD, IMENTI NORTH SUBCOUNTY AND SIX COLLECTION CENTERS",
-      "buyer": "Meru County Government",
-      "category": "Works",
-      "deadline": "2026-12-17 11:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 14,
-      "url": "https://tenders.go.ke/tenders/311131",
-      "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 5,
-      "title": "Cosultancy services for the comprehensive assessment of the National land information system",
-      "buyer": "Ministry of Lands and Physical Planning",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-17 11:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 14,
-      "url": "https://tenders.go.ke/tenders/315539",
-      "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "national"
-    },
-    {
-      "rank": 6,
       "title": "SUPPLY, DELIVERY, INSTALLATION, AND COMMISSIONING OF CLOUD SERVERS AND STORAGE SOLUTION",
       "buyer": "The Judiciary",
       "category": "Goods",
@@ -145,7 +88,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "TENDER FOR PROCUREMENT OF SMALL NETWORK MANAGEMENT TOOLS",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Goods",
@@ -164,7 +107,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "Supply, Installation, Configuration and Training of Smart Classroom for LIPTON Tea Innovations and Technology Academy at University of Kabianga (Re-advertisement).",
       "buyer": "University of Kabianga",
       "category": "Goods",
@@ -183,7 +126,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "PROVISION OF CONFERENCE SERVICES",
       "buyer": "NGCDF MVITA",
       "category": "Consultancy Services",
@@ -202,7 +145,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "SUPPLY AND IMPLEMENTATION OF NETWORK ACCESS CONTROL (NAC) SOLUTION",
       "buyer": "Development Bank Of Kenya Limited",
       "category": "Non Consultancy Services",
@@ -221,7 +164,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "title": "PRE-QUALIFICATION/REGISTRATION OF SUPPLIERS FOR PROVISION OF CONSULTANCY AND GENERAL SERVICES",
       "buyer": "School Equipment Production Unit",
       "category": "Non Consultancy Services",
@@ -240,7 +183,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "title": "REQUEST FOR EXPRESSION OF INTEREST FOR PROVISION OF ENTERPRISE RESOURCE PLANNING SYSTEM AND IMPLEMENTATION SERVICES FOR CENTRAL BANK OF KENYA",
       "buyer": "Central Bank of Kenya",
       "category": "Non Consultancy Services",
@@ -259,7 +202,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF DESKTOP COMPUTERS FOR A PERIOD OF TWO (2) YEARS",
       "buyer": "Kenya Revenue Authority",
       "category": "Non Consultancy Services",
@@ -278,7 +221,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "title": "PROVISION OF MEDICAL AND WIBA INSURANCE COVER FOR SEPU STAFF AND ELIGIBLE BOARD MEMBERS",
       "buyer": "School Equipment Production Unit",
       "category": "Non Consultancy Services",
@@ -297,7 +240,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "title": "EXPRESSION OF INTEREST FOF INDIVIDUAL CONSULTANT TO DEVELOP NICHE PROGRAMME WEBSITE",
       "buyer": "STATE DEPARTMENT FOR CHILDREN SERVICES",
       "category": "Consultancy Services",
@@ -316,7 +259,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "title": "PROVISION OF WORK INJURY BENEFITS ACT (WIBA) COVER SERVICES FOR EMBU COUNTY GOVERNMENT STAFF",
       "buyer": "Embu County Government",
       "category": "Non Consultancy Services",
@@ -335,159 +278,64 @@
       "buyer_level": "county"
     },
     {
-      "rank": 17,
-      "title": "PROVISION OF STAFF MEDICAL INSURANCE COVER",
-      "buyer": "Makueni County Government",
-      "category": "Non Consultancy Services",
+      "rank": 14,
+      "title": "PROVISION OF MEDICAL INSURANCE COVER",
+      "buyer": "NGCDF MVITA",
+      "category": "Consultancy Services",
       "deadline": "2026-12-17 10:00",
       "scores": {
         "capability": 1,
-        "deadline_feasibility": 3,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/316914",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "ngcdf"
+    },
+    {
+      "rank": 15,
+      "title": "DESIGN, SUPPLY, DELIVERY, INSTALLATION, TESTING AND COMMISSIONING OF GRID-TIED SOLAR POWER SYSTEM AND CHILLING ACCESSORIES AT MERU CENTRAL DAIRY CO OPERATIVE UNION LTD IN NTIMA EAST WARD, IMENTI NORTH SUBCOUNTY AND SIX COLLECTION CENTERS",
+      "buyer": "Meru County Government",
+      "category": "Works",
+      "deadline": "2026-12-17 11:00",
+      "scores": {
+        "capability": 2,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
       "total": 13,
-      "url": "https://tenders.go.ke/tenders/315817",
+      "url": "https://tenders.go.ke/tenders/311131",
       "source": "ppip",
-      "sector": "other",
+      "sector": "ict-digital",
       "buyer_level": "county"
     },
     {
-      "rank": 18,
-      "title": "TENDER FOR PROVISION OF ANNUAL COMPREHENSIVE MAINTENANCE SERVICE OF ALCATEL UC IP PABX (RELEASE 100.1) IN CENTRAL BANK OF KENYA HEAD OFFICE RENEWABLE FOR A PERIOD OF TWO YEARS",
-      "buyer": "Central Bank of Kenya",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-17 10:30",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/315260",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "other"
-    },
-    {
-      "rank": 19,
-      "title": "SUPPLY, DELIVERY, INSTALLATION, COMMISSIONING AND USER TRAINING FOR MEDICAL EQUIPMENT FOR MOTHER AND CHILD UNIT AT KAPSABET COUNTY REFERRAL HOSPITAL (KCRH) FOR OPERATING THEATRE AND INTENSIVE CARE UNIT (ICU)",
-      "buyer": "Nandi County Government",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-17 10:30",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316724",
-      "source": "ppip",
-      "sector": "training-capacity",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 20,
-      "title": "PROVISION OF PENSION SCHEME ADMINISTRATION SERVICES FOR PUBLIC PROCUREMENT REGULATORY AUTHORITY STAFF PENSION SCHEME",
-      "buyer": "Public Procurement Regulatory Authority",
+      "rank": 16,
+      "title": "Cosultancy services for the comprehensive assessment of the National land information system",
+      "buyer": "Ministry of Lands and Physical Planning",
       "category": "Consultancy Services",
       "deadline": "2026-12-17 11:00",
       "scores": {
-        "capability": 1,
-        "deadline_feasibility": 3,
+        "capability": 2,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
       "total": 13,
-      "url": "https://tenders.go.ke/tenders/311490",
+      "url": "https://tenders.go.ke/tenders/315539",
       "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 21,
-      "title": "PROVISION OF CLEANING SERVICES AT TREASURY BUILDING, BIMA HOUSE, HERUFI HOUSE, RE – INSURANCE PLAZA, NATIONAL BANK BUILDING AND JUBILEE INSURANCE BUILDING",
-      "buyer": "The National Treasury",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-17 11:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/315548",
-      "source": "ppip",
-      "sector": "works-infrastructure",
+      "sector": "ict-digital",
       "buyer_level": "national"
     },
     {
-      "rank": 22,
-      "title": "PROVISION FOR THE UPGRADE AND ENHANCEMENT OF THE INTEGRATED POLITICAL PARTIES MANAGEMENT SYSTEM (IPPMS) IN PREPARATION FOR THE 2027 GENERAL ELECTIONS",
-      "buyer": "Office of the Registrar of Political Parties",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-17 11:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 4,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/315889",
-      "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "other"
-    },
-    {
-      "rank": 23,
-      "title": "TENDER FOR PROVISION OF MEDICAL INSURANCE COVER FOR COUNTY ASSEMBLY OF LAIKIPIA MEMBERS AND STAFF.",
-      "buyer": "County Assembly of Laikipia",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-17 11:30",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/315957",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 24,
-      "title": "SUPPLY, INSTALLATION, TESTING AND COMMISSIONING OF SERVERS",
-      "buyer": "The Judiciary",
-      "category": "Goods",
-      "deadline": "2026-12-17 14:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 4,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/315670",
-      "source": "ppip",
-      "sector": "goods-supplies",
-      "buyer_level": "other"
-    },
-    {
-      "rank": 25,
+      "rank": 17,
       "title": "PROPOSED CONSTRUCTION OF ADMINISTRATION BLOCK AT RAYWER MIXED SECONDARY SCHOOL",
       "buyer": "AWENDO NGCDF",
       "category": "Works",
@@ -506,7 +354,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 26,
+      "rank": 18,
       "title": "PROPOSED CONSTRUCTION OF ADMINISTRATION BLOCK AT OBAMA PRIMARY SCHOOL",
       "buyer": "AWENDO NGCDF",
       "category": "Works",
@@ -525,7 +373,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 27,
+      "rank": 19,
       "title": "PROVISION OF ANNUAL MAINTENANCE OF UNINTERRUPTABLE POWER SUPPLIES (UPS), LV BOARD, AVR & ITS ACCESSORIES IN THE (DCR)DATA CENTRE , ELECTRICITY HOUSE, NAIROBI",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Non Consultancy Services",
@@ -544,7 +392,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 28,
+      "rank": 20,
       "title": "PROVISION OF ENTERPRISE DIGITAL FORENSIC ACQUISTION, IMAGING AND EVIDENCE MANAGEMENT SOLUTION.",
       "buyer": "Independent Electoral and Boundaries Commission",
       "category": "Non Consultancy Services",
@@ -563,7 +411,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 29,
+      "rank": 21,
       "title": "PROCUREMENT OF A SERVICE PROVIDER TO UNDERTAKE NON-CONSULTANCY SERVICE FOR FIVE COUNTY COMMUNITY RANGERS TRAINING ON SANKE HANDLING AND HUMAN -SNAKE CONFLICT MANAGEMENT",
       "buyer": "Kitui County Government",
       "category": "Non Consultancy Services",
@@ -582,7 +430,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 30,
+      "rank": 22,
       "title": "RE-ADVERTISEMENT FOR PROVISION OF INSURANCE SERVICES",
       "buyer": "COAST INSTITUTE OF TECHNOLOGY",
       "category": "Non Consultancy Services",
@@ -601,7 +449,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 31,
+      "rank": 23,
       "title": "TENDER FOR PROVISION OF 9-5/8” CASED HOLE WHIPSTOCK AND SIDE-TRACKING SERVICES Citizen Contractors",
       "buyer": "Kenya Electricity  Generating Company",
       "category": "Goods",
@@ -620,7 +468,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 32,
+      "rank": 24,
       "title": "PROVISION OF GUARDING SERVICES",
       "buyer": "County Assembly Of Nakuru",
       "category": "Non Consultancy Services",
@@ -639,7 +487,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 33,
+      "rank": 25,
       "title": "DISPOSAL OF ASSETS, GOATS AND PRINTERS",
       "buyer": "MITUNGUU TECHNICAL TRAINING INSTITUTE",
       "category": "Disposal of assets",
@@ -658,7 +506,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 34,
+      "rank": 26,
       "title": "FRAMEWORK AGREEMENTS FOR PROVISION OF HOTEL CONFERENCE FACILITIES AND ACCOMMODATION SERVICES",
       "buyer": "National Social Security Fund",
       "category": "Non Consultancy Services",
@@ -677,7 +525,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 35,
+      "rank": 27,
       "title": "PROVISION OF CONFERENCE & ACCOMMODATION FACILITIES ON A THREE YEAR FRAMEWORK AGREEMENT",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Non Consultancy Services",
@@ -696,7 +544,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 36,
+      "rank": 28,
       "title": "SUPPLY AND DELIVERY OF JKUAT CARD CENTRE MATERIALS",
       "buyer": "Jomo Kenyatta University of Agriculture and Technology (JKUAT)",
       "category": "Goods",
@@ -715,7 +563,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 37,
+      "rank": 29,
       "title": "PROVISION OF CLEANING AND LANDSCAPING SERVICES (GENERAL)",
       "buyer": "Kenya Ports Authority",
       "category": "Non Consultancy Services",
@@ -734,7 +582,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 38,
+      "rank": 30,
       "title": "PROVISION OF HOUSEKEEPING/CLEANING SERVICES (PREFERENCE GROUPS)",
       "buyer": "Kenya Ports Authority",
       "category": "Non Consultancy Services",
@@ -753,7 +601,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 39,
+      "rank": 31,
       "title": "PROVISION OF HOUSEKEEPING/CLEANING SERVICES (GENERAL)",
       "buyer": "Kenya Ports Authority",
       "category": "Non Consultancy Services",
@@ -772,7 +620,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 40,
+      "rank": 32,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF HYUNDAI MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -791,7 +639,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 41,
+      "rank": 33,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF KOBELCO MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -810,7 +658,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 42,
+      "rank": 34,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR HYUNDAI MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -829,7 +677,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 43,
+      "rank": 35,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF DOOSAN MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -848,7 +696,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 44,
+      "rank": 36,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR CATERPILLAR MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -867,7 +715,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 45,
+      "rank": 37,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF HOWO SINO TRUCKS (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -886,7 +734,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 46,
+      "rank": 38,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF TOYOTA MOTOR VEHICLES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -905,7 +753,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 47,
+      "rank": 39,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF JCB MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -924,7 +772,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 48,
+      "rank": 40,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF ISUZU MOTOR VEHICLES(GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -943,7 +791,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 49,
+      "rank": 41,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR KOBELCO MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -962,7 +810,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 50,
+      "rank": 42,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR DOOSAN MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -978,6 +826,158 @@
       "url": "https://tenders.go.ke/tenders/316017",
       "source": "ppip",
       "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 43,
+      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR HOWO SINO TRUCKS",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316018",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 44,
+      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR SHANTUI MACHINES",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316019",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 45,
+      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR JCB MACHINES",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316020",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 46,
+      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVRY OF ASSORTED SPARE PARTS FOR ISUZU MOTOR VEHICLE",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316021",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 47,
+      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR TOYOTA MOTOR VEHICLE",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316023",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 48,
+      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED TYRES, TUBES AND BATTERIES",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316024",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 49,
+      "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF SHANTUI MACHINES (GARAGES)",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:31",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316000",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 50,
+      "title": "PROPOSED COMPLETION OF VYAMBANI DISPENSARY IN JARIBUNI WARD",
+      "buyer": "Kilifi County Government",
+      "category": "Works",
+      "deadline": "2026-12-16 11:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/315274",
+      "source": "ppip",
+      "sector": "works-infrastructure",
       "buyer_level": "county"
     }
   ],
@@ -997,7 +997,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 3,
       "title": "SUPPLY, DELIVERY, INSTALLATION, AND COMMISSIONING OF CLOUD SERVERS AND STORAGE SOLUTION",
       "buyer": "The Judiciary",
       "deadline": "2026-12-18 10:00",
@@ -1011,7 +1011,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 12,
       "title": "EXPRESSION OF INTEREST FOF INDIVIDUAL CONSULTANT TO DEVELOP NICHE PROGRAMME WEBSITE",
       "buyer": "STATE DEPARTMENT FOR CHILDREN SERVICES",
       "deadline": "2026-12-16 11:00",
