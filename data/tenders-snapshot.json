@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T18:00:33+03:00",
+  "generated_at": "2026-12-11T21:04:31+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 31.3,
-    "http_requests": 1,
+    "elapsed_seconds": 267.3,
+    "http_requests": 43,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 31s < 600s)"
+    "budget_status": "within cap (elapsed 267s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 660 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 684 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
@@ -32,6 +32,25 @@
   "tenders": [
     {
       "rank": 1,
+      "title": "SUPPLY, INSTALLATION, CONFIGURATION,INTEGRATION,TESTING,TRAINING AND COMMISSIONING OF COMPREHENSIVE DIGITAL PATIENT QUEUE AND FLOW MANAGEMENT SYSTEM,BIOMETRIC STAFF DATA CAPTURE,STAFF TIME AND ATTENDANCE MANAGEMENT SYSTEM AND IP CCTV SURVEILLANCE SYSTEM",
+      "buyer": "Kisii County Government",
+      "category": "Works",
+      "deadline": "2026-12-18 11:00",
+      "scores": {
+        "capability": 5,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 0
+      },
+      "total": 15,
+      "url": "https://tenders.go.ke/tenders/317110",
+      "source": "ppip",
+      "sector": "ict-digital",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 2,
       "title": "Merry Start- Grace App (G22508)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -50,7 +69,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "TENDER FOR PROCUREMENT OF SECURITY ORCHESTRATION, AUTOMATION AND RESPONSE (SOAR) SOLUTIONS",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Non Consultancy Services",
@@ -69,7 +88,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "SUPPLY OF FUEL, LUBRICANTS, PITSTOP SERVICES AND BASIC VEHICLE ACCESSORIES USING FUEL CARD SYSTEM FOR THREE YEARS FRAMEWORK CONTRACT",
       "buyer": "The National Assembly",
       "category": "Goods",
@@ -88,7 +107,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "SUPPLY, DELIVERY, INSTALLATION, AUTOMATION, TESTING & COMMISSIONING OF POWER BACK UP DIESEL GENERATOR",
       "buyer": "Meru University of Science and Technology",
       "category": "Goods",
@@ -107,7 +126,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "PROVISION OF CONFERENCE SERVICES",
       "buyer": "NGCDF MVITA",
       "category": "Consultancy Services",
@@ -124,25 +143,6 @@
       "source": "ppip",
       "sector": "other",
       "buyer_level": "ngcdf"
-    },
-    {
-      "rank": 6,
-      "title": "SUPPLY AND IMPLEMENTATION OF NETWORK ACCESS CONTROL (NAC) SOLUTION",
-      "buyer": "Development Bank Of Kenya Limited",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-14 12:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/317040",
-      "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "other"
     },
     {
       "rank": 7,
@@ -260,6 +260,25 @@
     },
     {
       "rank": 13,
+      "title": "SUPPLY AND IMPLEMENTATION OF NETWORK ACCESS CONTROL (NAC) SOLUTION",
+      "buyer": "Development Bank Of Kenya Limited",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 12:00",
+      "scores": {
+        "capability": 2,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/317040",
+      "source": "ppip",
+      "sector": "ict-digital",
+      "buyer_level": "other"
+    },
+    {
+      "rank": 14,
       "title": "PROVISION OF MEDICAL INSURANCE COVER",
       "buyer": "NGCDF MVITA",
       "category": "Consultancy Services",
@@ -278,7 +297,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "DESIGN, SUPPLY, DELIVERY, INSTALLATION, TESTING AND COMMISSIONING OF GRID-TIED SOLAR POWER SYSTEM AND CHILLING ACCESSORIES AT MERU CENTRAL DAIRY CO OPERATIVE UNION LTD IN NTIMA EAST WARD, IMENTI NORTH SUBCOUNTY AND SIX COLLECTION CENTERS",
       "buyer": "Meru County Government",
       "category": "Works",
@@ -297,7 +316,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "title": "Cosultancy services for the comprehensive assessment of the National land information system",
       "buyer": "Ministry of Lands and Physical Planning",
       "category": "Consultancy Services",
@@ -316,7 +335,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "title": "SUPPLY, DELIVERY, INSTALLATION, AND COMMISSIONING OF CLOUD SERVERS AND STORAGE SOLUTION",
       "buyer": "The Judiciary",
       "category": "Goods",
@@ -335,7 +354,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "title": "PROPOSED CONSTRUCTION OF ADMINISTRATION BLOCK AT RAYWER MIXED SECONDARY SCHOOL",
       "buyer": "AWENDO NGCDF",
       "category": "Works",
@@ -354,7 +373,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "title": "PROVISION OF MEDICAL EQUIPMENT TO COUNTY HEALTH FACILITIES THROUGH A LEASE–TO–OWN ARRANGEMENT",
       "buyer": "Mombasa County Government",
       "category": "Non Consultancy Services",
@@ -373,7 +392,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "title": "PROVISION OF MEDICAL EQUIPMENT TO COUNTY HEALTH FACILITIES ON REAGENT – BASED PLACEMENT MODEL",
       "buyer": "Mombasa County Government",
       "category": "Non Consultancy Services",
@@ -392,7 +411,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "title": "SUPPLY, INSTALLATION, TESTING AND COMMISSIONING OF SERVERS",
       "buyer": "The Judiciary",
       "category": "Goods",
@@ -411,7 +430,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "title": "PROPOSED CONSTRUCTION OF ADMINISTRATION BLOCK AT OBAMA PRIMARY SCHOOL",
       "buyer": "AWENDO NGCDF",
       "category": "Works",
@@ -430,7 +449,26 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 22,
+      "rank": 23,
+      "title": "PROVISION OF MEDICAL EQUIPMENT TO COUNTY HEALTH FACILITIES ON A FEE-FOR-SERVICE MODEL",
+      "buyer": "Mombasa County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-18 10:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/317134",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 24,
       "title": "PROPOSED CONSTRUCTION OF MULTIPURPOSE HALL",
       "buyer": "Galana Teachers Training College",
       "category": "Works",
@@ -449,7 +487,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 23,
+      "rank": 25,
       "title": "TENDER FOR DISPOSAL OF OBSOLETE ASSETS (RE-ADVERTISEMENT)",
       "buyer": "Engineers Board of Kenya",
       "category": "Disposal of assets",
@@ -468,7 +506,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 24,
+      "rank": 26,
       "title": "Leasing of Multi-Functional Printers (MFP) at Egerton University Main Campus and Nakuru City Campus College",
       "buyer": "Egerton University",
       "category": "Non Consultancy Services",
@@ -487,7 +525,45 @@
       "buyer_level": "education"
     },
     {
-      "rank": 25,
+      "rank": 27,
+      "title": "SUPPLY, INSTALLATION, CONFIGURATION, TESTING AND COMMISSIONING OF WIRELESS AND STRUCTURED NETWORK INFRASTRUCTURE AND ENDPOINT SECURITY AT KTRH",
+      "buyer": "Kisii County Government",
+      "category": "Works",
+      "deadline": "2026-12-18 11:00",
+      "scores": {
+        "capability": 3,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 0
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/317113",
+      "source": "ppip",
+      "sector": "ict-digital",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 28,
+      "title": "SUPPLY, DELIVERY, INSTALLATION, CONFIGURATION, TESTING AND COMMISSIONING OF ENTERPRISE SERVER INFRASTRUCTURE,SERVER VIRTUALIZATION SOLUTION,HEAVY_DUTY MULTIFUNCTIONAL PRINTING AND COPYING EQUIPMENT,AND ASSOCIATED ICT ACCESSORIES AT KISII TEACHING AND REFERRAL HOSPITAL",
+      "buyer": "Kisii County Government",
+      "category": "Works",
+      "deadline": "2026-12-18 11:00",
+      "scores": {
+        "capability": 3,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 0
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/317115",
+      "source": "ppip",
+      "sector": "ict-digital",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 29,
       "title": "REQUEST FOR PROPOSAL FOR PROVISION OF INTERNAL AND EXTERNAL SURVEY SERVICES",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -506,273 +582,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 26,
-      "title": "Bidii - Athi Rd (E1300)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316655",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 27,
-      "title": "Kangemi - Ngamba - Nyaani Rd(E1301)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316657",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 28,
-      "title": "Katulani - Kibauni Rd(G18138)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316659",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 29,
-      "title": "Konza-Msa Road-Kimutwa Road (C436)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316663",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "state-corporation"
-    },
-    {
       "rank": 30,
-      "title": "Mbuani Kali Road(C437)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316670",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 31,
-      "title": "Machakos Baptist Sec-Pry Link (P54_Machakos)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316672",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 32,
-      "title": "Kimutwa Mbembani Road (.P103_Machakos)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316673",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 33,
-      "title": "Kwa Kamukwa Tumba-Ikungu Road (P120_Machakos)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316674",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 34,
-      "title": "Miwongoni Pry-Manza Drift",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316675",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 35,
-      "title": "Kyua-Kisesini (C1198)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316676",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 36,
-      "title": "Ikombe-Katangi (C439)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316677",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 37,
-      "title": "Kitheuni-Ikombe (C439)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316678",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 38,
-      "title": "Makutano-Kikesa Road (C914)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316681",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 39,
-      "title": "Katangi-Yumbuni (E1304)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316682",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 40,
       "title": "Ikombe-Kenyatta (F1984)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -791,7 +601,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 41,
+      "rank": 31,
       "title": "Kalima Tuto-Katuteni (E1315)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -810,7 +620,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 42,
+      "rank": 32,
       "title": "Shell-Kiasa (K1_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -829,7 +639,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 43,
+      "rank": 33,
       "title": "Airport Fence-Muungano Police (P102_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -848,7 +658,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 44,
+      "rank": 34,
       "title": "Olnyori-Muiru Court (P42_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -867,7 +677,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 45,
+      "rank": 35,
       "title": "Seme Pri-Katani (P94_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -886,7 +696,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 46,
+      "rank": 36,
       "title": "Miti Muonza-Ngoleni (C1195)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -905,7 +715,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 47,
+      "rank": 37,
       "title": "Nzaikoni-Isuukoni-Kaviani-Kiene (C1196)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -924,7 +734,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 48,
+      "rank": 38,
       "title": "Kwa Kikelo-Kwa Kaa Road (E1302)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -943,7 +753,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 49,
+      "rank": 39,
       "title": "Kaliikya Kwa Muange Road (G20817)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -962,7 +772,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 50,
+      "rank": 40,
       "title": "Kwa Ngondi-Kwa Mama Road (G22072)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -979,11 +789,215 @@
       "source": "ppip",
       "sector": "works-infrastructure",
       "buyer_level": "state-corporation"
+    },
+    {
+      "rank": 41,
+      "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GROUP LIFE )FOR EGERTON UNIVERSITY",
+      "buyer": "Egerton University",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-21 11:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/316909",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "education"
+    },
+    {
+      "rank": 42,
+      "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GENERAL INSURANCE SERVICES) FOR EGERTON UNIVERSITY",
+      "buyer": "Egerton University",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-21 11:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 13,
+      "url": "https://tenders.go.ke/tenders/316910",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "education"
+    },
+    {
+      "rank": 43,
+      "title": "RE-ADVERTISEMENT FOR PROVISION OF INSURANCE SERVICES",
+      "buyer": "COAST INSTITUTE OF TECHNOLOGY",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-14 10:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/315434",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "education"
+    },
+    {
+      "rank": 44,
+      "title": "TENDER FOR PROVISION OF 9-5/8” CASED HOLE WHIPSTOCK AND SIDE-TRACKING SERVICES Citizen Contractors",
+      "buyer": "Kenya Electricity  Generating Company",
+      "category": "Goods",
+      "deadline": "2026-12-14 10:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/315847",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "other"
+    },
+    {
+      "rank": 45,
+      "title": "PROVISION OF GUARDING SERVICES",
+      "buyer": "County Assembly Of Nakuru",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-14 11:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/315832",
+      "source": "ppip",
+      "sector": "security-facility",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 46,
+      "title": "DISPOSAL OF ASSETS, GOATS AND PRINTERS",
+      "buyer": "MITUNGUU TECHNICAL TRAINING INSTITUTE",
+      "category": "Disposal of assets",
+      "deadline": "2026-12-14 11:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316484",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "other"
+    },
+    {
+      "rank": 47,
+      "title": "FRAMEWORK AGREEMENTS FOR PROVISION OF HOTEL CONFERENCE FACILITIES AND ACCOMMODATION SERVICES",
+      "buyer": "National Social Security Fund",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-15 11:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/315642",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "national"
+    },
+    {
+      "rank": 48,
+      "title": "PROVISION OF CONFERENCE & ACCOMMODATION FACILITIES ON A THREE YEAR FRAMEWORK AGREEMENT",
+      "buyer": "Kenya Power & Lighting Company",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-15 11:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/314048",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "other"
+    },
+    {
+      "rank": 49,
+      "title": "SUPPLY AND DELIVERY OF JKUAT CARD CENTRE MATERIALS",
+      "buyer": "Jomo Kenyatta University of Agriculture and Technology (JKUAT)",
+      "category": "Goods",
+      "deadline": "2026-12-15 11:30",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316735",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "education"
+    },
+    {
+      "rank": 50,
+      "title": "PROVISION OF CLEANING AND LANDSCAPING SERVICES (GENERAL)",
+      "buyer": "Kenya Ports Authority",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-15 22:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/313544",
+      "source": "ppip",
+      "sector": "security-facility",
+      "buyer_level": "state-corporation"
     }
   ],
   "top_picks": [
     {
-      "rank": 2,
+      "rank": 1,
+      "title": "SUPPLY, INSTALLATION, CONFIGURATION,INTEGRATION,TESTING,TRAINING AND COMMISSIONING OF COMPREHENSIVE DIGITAL PATIENT QUEUE AND FLOW MANAGEMENT SYSTEM,BIOMETRIC STAFF DATA CAPTURE,STAFF TIME AND ATTENDANCE MANAGEMENT SYSTEM AND IP CCTV SURVEILLANCE SYSTEM",
+      "buyer": "Kisii County Government",
+      "deadline": "2026-12-18 11:00",
+      "total": 15,
+      "url": "https://tenders.go.ke/tenders/317110",
+      "draft": {
+        "company_profile": "**GashoTech** — Nairobi, Kenya. AI, automation, cybersecurity and web/software\nengineering company.\n\n- Capabilities: custom software & web platforms, AI/ML solutions and\n  integrations, cybersecurity services (assessment, hardening, monitoring),\n  process automation, IT support and maintenance.\n- Delivery model: local team, agile sprints, documented handover, post-delivery\n  support.\n- [ ] Confirm current registration details (AGPO/PPRA, tax compliance, KRA PIN,\n  business registration) before submission — attach certificates.\n- [ ] Attach company profile document (PDF) and 2-3 reference letters.\n\n> TODO(human): paste the official registered company profile text here.",
+        "capability_mapping": "| GashoTech capability | Why it maps |\n|----------------------|-------------|\n| Custom software & data systems (GashoTech core) | tender text matches /software|application|system|erp|database|data/ |\n| Cybersecurity & security systems services | tender text matches /cyber|security|surveillance|cctv/ |\n| IT consultancy & training | tender text matches /training|consultanc/ |\n| Supply, delivery & installation management | tender text matches /supply|delivery|installation/ |\n\n> TODO(human): open the tender document, list each stated requirement\n> verbatim, and map it to a concrete GashoTech deliverable + reference.",
+        "compliance_checklist": "- [ ] Bid validity period: 8 days (from source record)\n- [ ] Submission venue: KTRH CONFERENCE HALL\n- [ ] Tender document(s) attached at source: https://tenders.go.ke/storage/Documents/1796990706706-tender-notice.pdf, https://tenders.go.ke/storage/Documents/1796990706757-tender-document.pdf\n- [ ] Signed tender form / bid submission form (as per tender document)\n- [ ] Certificate of registration / incorporation\n- [ ] KRA Tax Compliance Certificate (valid)\n- [ ] AGPO/PPRA registration certificate where applicable\n- [ ] Bid security of the stated amount/form (see tender details above), if required\n- [ ] Proof of financial capacity (bank statement / credit line) if requested\n- [ ] Technical specification compliance matrix (Section 2 of this skeleton)\n- [ ] Manufacturer's authorization letters for quoted products, if applicable\n- [ ] Signed confidentiality / non-collusion declaration\n- [ ] Contact sheet: company address, phone, email (organisation-level contacts only)",
+        "pricing": "| Line item | Qty | Unit price (KSh) | Total (KSh) |\n|-----------|-----|------------------|-------------|\n| TODO — item 1 from tender BoQ | | | |\n| TODO — item 2 | | | |\n| **Total bid sum** | | | |\n\n- [ ] Prices exclusive/inclusive of VAT as the tender requires (confirm)\n- [ ] Bid security arranged and attached\n- [ ] Priced schedule matches the tender's BoQ line-for-line"
+      }
+    },
+    {
+      "rank": 3,
       "title": "TENDER FOR PROCUREMENT OF SECURITY ORCHESTRATION, AUTOMATION AND RESPONSE (SOAR) SOLUTIONS",
       "buyer": "Kenya Power & Lighting Company",
       "deadline": "2026-12-15 10:00",
@@ -1007,20 +1021,6 @@
         "company_profile": "**GashoTech** — Nairobi, Kenya. AI, automation, cybersecurity and web/software\nengineering company.\n\n- Capabilities: custom software & web platforms, AI/ML solutions and\n  integrations, cybersecurity services (assessment, hardening, monitoring),\n  process automation, IT support and maintenance.\n- Delivery model: local team, agile sprints, documented handover, post-delivery\n  support.\n- [ ] Confirm current registration details (AGPO/PPRA, tax compliance, KRA PIN,\n  business registration) before submission — attach certificates.\n- [ ] Attach company profile document (PDF) and 2-3 reference letters.\n\n> TODO(human): paste the official registered company profile text here.",
         "capability_mapping": "| GashoTech capability | Why it maps |\n|----------------------|-------------|\n| Web platform design, development & hosting (GashoTech core) | tender text matches /web|website|portal|online/ |\n\n> TODO(human): open the tender document, list each stated requirement\n> verbatim, and map it to a concrete GashoTech deliverable + reference.",
         "compliance_checklist": "- [ ] Bid validity period: 119 days (from source record)\n- [ ] Submission venue: NSSF BUILDING (ANNEX) 7TH FLOOR\n- [ ] Tender document(s) attached at source: https://tenders.go.ke/storage/Documents/1796131240158-advert.pdf, https://tenders.go.ke/storage/Documents/1796131240195-tors.pdf\n- [ ] Signed tender form / bid submission form (as per tender document)\n- [ ] Certificate of registration / incorporation\n- [ ] KRA Tax Compliance Certificate (valid)\n- [ ] AGPO/PPRA registration certificate where applicable\n- [ ] Bid security of the stated amount/form (see tender details above), if required\n- [ ] Proof of financial capacity (bank statement / credit line) if requested\n- [ ] Technical specification compliance matrix (Section 2 of this skeleton)\n- [ ] Manufacturer's authorization letters for quoted products, if applicable\n- [ ] Signed confidentiality / non-collusion declaration\n- [ ] Contact sheet: company address, phone, email (organisation-level contacts only)",
-        "pricing": "| Line item | Qty | Unit price (KSh) | Total (KSh) |\n|-----------|-----|------------------|-------------|\n| TODO — item 1 from tender BoQ | | | |\n| TODO — item 2 | | | |\n| **Total bid sum** | | | |\n\n- [ ] Prices exclusive/inclusive of VAT as the tender requires (confirm)\n- [ ] Bid security arranged and attached\n- [ ] Priced schedule matches the tender's BoQ line-for-line"
-      }
-    },
-    {
-      "rank": 16,
-      "title": "SUPPLY, DELIVERY, INSTALLATION, AND COMMISSIONING OF CLOUD SERVERS AND STORAGE SOLUTION",
-      "buyer": "The Judiciary",
-      "deadline": "2026-12-17 14:00",
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/315669",
-      "draft": {
-        "company_profile": "**GashoTech** — Nairobi, Kenya. AI, automation, cybersecurity and web/software\nengineering company.\n\n- Capabilities: custom software & web platforms, AI/ML solutions and\n  integrations, cybersecurity services (assessment, hardening, monitoring),\n  process automation, IT support and maintenance.\n- Delivery model: local team, agile sprints, documented handover, post-delivery\n  support.\n- [ ] Confirm current registration details (AGPO/PPRA, tax compliance, KRA PIN,\n  business registration) before submission — attach certificates.\n- [ ] Attach company profile document (PDF) and 2-3 reference letters.\n\n> TODO(human): paste the official registered company profile text here.",
-        "capability_mapping": "| GashoTech capability | Why it maps |\n|----------------------|-------------|\n| Networks & infrastructure | tender text matches /network|broadband|internet|server/ |\n| Supply, delivery & installation management | tender text matches /supply|delivery|installation/ |\n\n> TODO(human): open the tender document, list each stated requirement\n> verbatim, and map it to a concrete GashoTech deliverable + reference.",
-        "compliance_checklist": "- [ ] Bid validity period: 120 days (from source record)\n- [ ] Submission venue: Supreme Court Building, 2nd Floor, Room No.74\n- [ ] Tender document(s) attached at source: https://tenders.go.ke/storage/Documents/1796146706026-blank-tender-document.pdf\n- [ ] Signed tender form / bid submission form (as per tender document)\n- [ ] Certificate of registration / incorporation\n- [ ] KRA Tax Compliance Certificate (valid)\n- [ ] AGPO/PPRA registration certificate where applicable\n- [ ] Bid security of the stated amount/form (see tender details above), if required\n- [ ] Proof of financial capacity (bank statement / credit line) if requested\n- [ ] Technical specification compliance matrix (Section 2 of this skeleton)\n- [ ] Manufacturer's authorization letters for quoted products, if applicable\n- [ ] Signed confidentiality / non-collusion declaration\n- [ ] Contact sheet: company address, phone, email (organisation-level contacts only)",
         "pricing": "| Line item | Qty | Unit price (KSh) | Total (KSh) |\n|-----------|-----|------------------|-------------|\n| TODO — item 1 from tender BoQ | | | |\n| TODO — item 2 | | | |\n| **Total bid sum** | | | |\n\n- [ ] Prices exclusive/inclusive of VAT as the tender requires (confirm)\n- [ ] Bid security arranged and attached\n- [ ] Priced schedule matches the tender's BoQ line-for-line"
       }
     }
