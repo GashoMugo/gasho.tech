@@ -172,7 +172,7 @@ export default function TendersPage() {
                           {pick.total} / 25
                         </span>
                       </div>
-                      <h3 className="font-semibold leading-snug mb-1">{pick.title}</h3>
+                      <h3 className="font-semibold leading-snug mb-1 [overflow-wrap:anywhere]">{pick.title}</h3>
                       <p className="text-sm text-muted-foreground mb-3">{pick.buyer}</p>
                       <div className="mb-4">
                         <DeadlineCell deadline={pick.deadline} now={now} />
