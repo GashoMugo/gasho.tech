@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:00:32+03:00",
+  "generated_at": "2026-12-12T12:04:42+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 31.0,
-    "http_requests": 1,
+    "elapsed_seconds": 280.8,
+    "http_requests": 43,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 31s < 600s)"
+    "budget_status": "within cap (elapsed 281s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 682 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 695 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
@@ -355,25 +355,6 @@
     },
     {
       "rank": 18,
-      "title": "Makutano-Kikesa Road (C914)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316681",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 19,
       "title": "Katangi-Yumbuni (E1304)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -392,7 +373,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "title": "Ikombe-Kenyatta (F1984)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -411,7 +392,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "title": "Kalima Tuto-Katuteni (E1315)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -430,7 +411,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "title": "Shell-Kiasa (K1_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -449,7 +430,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "Airport Fence-Muungano Police (P102_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -468,7 +449,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "title": "Olnyori-Muiru Court (P42_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -487,7 +468,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "title": "Seme Pri-Katani (P94_Mavoko)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -506,7 +487,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "title": "Miti Muonza-Ngoleni (C1195)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -525,7 +506,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "title": "Nzaikoni-Isuukoni-Kaviani-Kiene (C1196)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -544,7 +525,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "Kwa Kikelo-Kwa Kaa Road (E1302)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -563,7 +544,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "title": "Kaliikya Kwa Muange Road (G20817)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -582,7 +563,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "Kwa Ngondi-Kwa Mama Road (G22072)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -601,7 +582,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GROUP LIFE )FOR EGERTON UNIVERSITY",
       "buyer": "Egerton University",
       "category": "Non Consultancy Services",
@@ -620,7 +601,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GENERAL INSURANCE SERVICES) FOR EGERTON UNIVERSITY",
       "buyer": "Egerton University",
       "category": "Non Consultancy Services",
@@ -639,7 +620,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "title": "PROVISION OF CONFERENCE SERVICES",
       "buyer": "NGCDF MVITA",
       "category": "Consultancy Services",
@@ -658,7 +639,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "title": "FRAMEWORK AGREEMENTS FOR PROVISION OF HOTEL CONFERENCE FACILITIES AND ACCOMMODATION SERVICES",
       "buyer": "National Social Security Fund",
       "category": "Non Consultancy Services",
@@ -677,7 +658,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "title": "PROVISION OF CONFERENCE & ACCOMMODATION FACILITIES ON A THREE YEAR FRAMEWORK AGREEMENT",
       "buyer": "Kenya Power & Lighting Company",
       "category": "Non Consultancy Services",
@@ -696,7 +677,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "title": "SUPPLY AND DELIVERY OF JKUAT CARD CENTRE MATERIALS",
       "buyer": "Jomo Kenyatta University of Agriculture and Technology (JKUAT)",
       "category": "Goods",
@@ -715,7 +696,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "title": "PROVISION OF CLEANING AND LANDSCAPING SERVICES (GENERAL)",
       "buyer": "Kenya Ports Authority",
       "category": "Non Consultancy Services",
@@ -734,7 +715,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "title": "PROVISION OF HOUSEKEEPING/CLEANING SERVICES (PREFERENCE GROUPS)",
       "buyer": "Kenya Ports Authority",
       "category": "Non Consultancy Services",
@@ -753,7 +734,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "title": "PROVISION OF HOUSEKEEPING/CLEANING SERVICES (GENERAL)",
       "buyer": "Kenya Ports Authority",
       "category": "Non Consultancy Services",
@@ -772,7 +753,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF HYUNDAI MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -791,7 +772,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF KOBELCO MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -810,7 +791,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR HYUNDAI MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -829,7 +810,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF DOOSAN MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -848,7 +829,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR CATERPILLAR MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -867,7 +848,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF HOWO SINO TRUCKS (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -886,7 +867,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF TOYOTA MOTOR VEHICLES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -905,7 +886,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF JCB MACHINES (GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -924,7 +905,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "title": "FRAMEWORK CONTRACT FOR PROVISION OF MAINTENANCE, REPAIR AND SERVICING OF ISUZU MOTOR VEHICLES(GARAGES)",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -943,7 +924,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR KOBELCO MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -962,7 +943,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR DOOSAN MACHINES",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -976,6 +957,25 @@
       },
       "total": 12,
       "url": "https://tenders.go.ke/tenders/316017",
+      "source": "ppip",
+      "sector": "goods-supplies",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 50,
+      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF ASSORTED SPARE PARTS FOR HOWO SINO TRUCKS",
+      "buyer": "Uasin Gishu County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2026-12-16 10:30",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/316018",
       "source": "ppip",
       "sector": "goods-supplies",
       "buyer_level": "county"
