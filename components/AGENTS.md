@@ -12,6 +12,7 @@ Reusable React components used across routes. Organised by domain (analytics, la
 - `layout/` — Header, footer, navigation
 - `sections/` — Page sections (hero, services grid, testimonials)
 - `projects/` — Projects showcase card + link row (see the Local Contracts below)
+- `tenders/` — `/tenders` dashboard pieces: `tender-explorer.tsx` (filterable ranked table), `bid-draft.tsx` (native `<details>` sections per top pick, server component), `draft-markdown.tsx` (renders each draft section from `lib/draft-markdown.ts` as React elements — never HTML strings; long unbroken tokens wrap via `overflow-wrap:anywhere`)
 - `analytics/` — Tracking and analytics components
 - `effects/` — Visual effects (mouse trail, background animations)
 - `chat-widget.tsx` / `chat-widget-wrapper.tsx` — Embedded chat widget
