@@ -611,11 +611,11 @@ export const projects: Project[] = [
     liveUrl: "https://gashotech.com/tenders",
     linkLabels: { live: "Tender dashboard" },
     hosting: { provider: "Self-hosted script", plan: "n/a", region: "n/a", url: "" },
-    // Repo is not public: a link nobody can open helps nobody, so it stays empty and hidden
-    // until the repo is actually made public.
-    githubUrl: "",
-    // The architecture README lives inside that repo: nothing public to link yet.
-    readmeUrl: "",
+    // Repo made PUBLIC 2026-12-13 on @user's call, after a full-history scan (every blob of
+    // every commit) found zero credentials, zero third-party PII and zero infra details.
+    githubUrl: "https://github.com/GashoMugo/tender-finder",
+    // The 5-minute architecture + scoring rubric lives in the repo README.
+    readmeUrl: "https://github.com/GashoMugo/tender-finder/blob/main/README.md",
     // Explainer video still pending. Empty renders as nothing; dropping the URL in here is a
     // data-only edit — no code change needed. It sits in the slot right after the live demo,
     // so it shows whenever this project is not hosted.
@@ -624,7 +624,7 @@ export const projects: Project[] = [
     tier1: {
       readme5min: true, // 5-minute architecture + scoring rubric in README (verifier item 12, 2026-10-07)
       demoVideo60s: false,
-      publicGithub: false,
+      publicGithub: true, // 2026-12-13: repo public after a clean full-history secret/PII scan
       promptsVersioned: false,
       modelCallsLogged: false,
       toolOutputsValidated: true, // every parsed record schema-validated (tf/schema.py; tests + verifier item 3)
@@ -632,9 +632,76 @@ export const projects: Project[] = [
       secretsStripped: true, // zero credentials in code/outputs — env-sourced config only (verifier item 10)
       humanApprovalOnMoneyEmailDelete: false,
       streamingResponses: false,
-      repeatQueriesCached: false,
+      repeatQueriesCached: true, // 2026-12-13: sha256-keyed fetch cache with TTL (tf/http_client.py _cache_get); logs/last-run.log shows thousands of "CACHE HIT" lines across cron runs
       budgetCap: true, // per-run time/request/cost caps enforced (tf/http_client.py Budget.check; verifier item 9)
     },
+  },
+
+  /**
+   * Project #3: ICDL Revision App (revision.gashotech.com). Added 2026-12-13 on @user's call
+   * as a `preview` teaser — the app is live in production, but its own Tier 1 is far from
+   * 12/12, so it follows the release format like the tender entry did.
+   *
+   * Copy stays at category level (roadmap rule: never publish the real internal wiring).
+   * Facts behind it, read from GashoMugo/icdl-revision-app @ 407ee35: six module question
+   * banks under content/questions/ (606 questions), timed quizzes, revision notes, a
+   * per-module AI tutor (convex/ai.ts) behind a per-user daily question limit
+   * (chat.checkAndIncrementUsage), progress + achievements, guest sessions.
+   */
+  {
+    slug: "icdl-revision-app",
+    title: "ICDL Revision App",
+    tagline: "Exam prep for all six ICDL modules: timed practice quizzes, a revision mode and an AI tutor per module.",
+    problem:
+      "ICDL candidates revise from static notes and a handful of past papers, so they rarely " +
+      "know which topics they are weak in until exam day. Timed, marked practice is hard to come " +
+      "by, and a concept that confuses a student late at night waits for the next class.",
+    workflow:
+      "1. The student picks one of the six ICDL modules — Computer Essentials, Online Essentials, Documents, Spreadsheets, Presentations or IT Security.\n" +
+      "2. Revision mode steps through the module section by section and tracks which questions have been reviewed.\n" +
+      "3. A timed practice quiz draws from a bank of 600+ exam-style questions and marks every answer instantly.\n" +
+      "4. Stuck on a concept, the student asks the module's AI tutor, which answers in plain language and keeps the conversation on the ICDL syllabus.\n" +
+      "5. Progress and achievements track scores per module, so weak topics surface long before exam day.",
+    agentArchitecture: {
+      models: ["An open chat model via a model gateway powers the per-module tutor"],
+      tools: [
+        "Identity — a hosted sign-in provider, plus guest sessions for trying it without an account",
+        "Real-time backend — a managed reactive database for quizzes, progress, chat history and achievements",
+        "Curated question bank — versioned JSON per module, seeded into the backend",
+      ],
+      memory:
+        "Quiz attempts, per-module progress, achievements and tutor conversations are stored per user, so revision resumes on any device.",
+      routing:
+        "Quizzes and notes run with no model at all; only tutor questions reach the model, and each student gets a daily question allowance.",
+    },
+    liveUrl: "https://revision.gashotech.com",
+    hosting: {
+      provider: "Vercel",
+      plan: "Hobby",
+      region: "US East (edge)",
+      url: "https://revision.gashotech.com",
+    },
+    // Private repo: a link nobody can open helps nobody, so repo + README stay empty.
+    githubUrl: "",
+    readmeUrl: "",
+    demoVideoUrl: "",
+    status: "preview",
+    tier1: {
+      readme5min: false,
+      demoVideo60s: false,
+      publicGithub: false,
+      promptsVersioned: true, // tutor system prompt lives in versioned code (convex/ai.ts), reviewed through PRs
+      modelCallsLogged: false,
+      toolOutputsValidated: false,
+      retriesWithBackoff: false,
+      secretsStripped: false,
+      humanApprovalOnMoneyEmailDelete: false,
+      streamingResponses: false,
+      repeatQueriesCached: false,
+      budgetCap: true, // per-user daily AI question limit enforced server-side before any model call (convex/ai.ts step 3)
+    },
+    // No `publishedAt` while in preview (same as the tender entry): the grid sorts newest
+    // first, and a dated preview would outrank the live flagship.
   },
 ];
 
