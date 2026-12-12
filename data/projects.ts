@@ -611,8 +611,8 @@ export const projects: Project[] = [
     liveUrl: "https://gashotech.com/tenders",
     linkLabels: { live: "Tender dashboard" },
     hosting: { provider: "Self-hosted script", plan: "n/a", region: "n/a", url: "" },
-    // Repo made PUBLIC 2026-12-13 on @user's call, after a full-history scan (every blob of
-    // every commit) found zero credentials, zero third-party PII and zero infra details.
+    // Repo made PUBLIC 2026-12-13 on @user's call, after a full-history scan found no
+    // credentials or keys in any blob of any commit (independently re-checked by AEGIS).
     githubUrl: "https://github.com/GashoMugo/tender-finder",
     // The 5-minute architecture + scoring rubric lives in the repo README.
     readmeUrl: "https://github.com/GashoMugo/tender-finder/blob/main/README.md",
@@ -643,10 +643,8 @@ export const projects: Project[] = [
    * 12/12, so it follows the release format like the tender entry did.
    *
    * Copy stays at category level (roadmap rule: never publish the real internal wiring).
-   * Facts behind it, read from GashoMugo/icdl-revision-app @ 407ee35: six module question
-   * banks under content/questions/ (606 questions), timed quizzes, revision notes, a
-   * per-module AI tutor (convex/ai.ts) behind a per-user daily question limit
-   * (chat.checkAndIncrementUsage), progress + achievements, guest sessions.
+   * Facts were read from the private app repo at review time; the inventory lives in
+   * private notes, not in this public file.
    */
   {
     slug: "icdl-revision-app",
@@ -690,7 +688,7 @@ export const projects: Project[] = [
       readme5min: false,
       demoVideo60s: false,
       publicGithub: false,
-      promptsVersioned: true, // tutor system prompt lives in versioned code (convex/ai.ts), reviewed through PRs
+      promptsVersioned: true, // tutor system prompt lives in versioned code, reviewed through PRs
       modelCallsLogged: false,
       toolOutputsValidated: false,
       retriesWithBackoff: false,
@@ -698,7 +696,7 @@ export const projects: Project[] = [
       humanApprovalOnMoneyEmailDelete: false,
       streamingResponses: false,
       repeatQueriesCached: false,
-      budgetCap: true, // per-user daily AI question limit enforced server-side before any model call (convex/ai.ts step 3)
+      budgetCap: true, // per-user daily AI question limit enforced server-side before any model call
     },
     // No `publishedAt` while in preview (same as the tender entry): the grid sorts newest
     // first, and a dated preview would outrank the live flagship.
