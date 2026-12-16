@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T15:00:34+03:00",
+  "generated_at": "2026-12-16T18:04:14+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 31.6,
-    "http_requests": 1,
+    "elapsed_seconds": 251.9,
+    "http_requests": 42,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 32s < 600s)"
+    "budget_status": "within cap (elapsed 252s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 745 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 767 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
@@ -127,6 +127,25 @@
     },
     {
       "rank": 6,
+      "title": "PROVISION OF CONSULTANCY SERVICES TO DEVELOP A MONITORING & EVALUATION (M&E) FRAMEWORK",
+      "buyer": "The National Treasury",
+      "category": "Consultancy Services",
+      "deadline": "2026-12-23 11:00",
+      "scores": {
+        "capability": 2,
+        "deadline_feasibility": 3,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 14,
+      "url": "https://tenders.go.ke/tenders/317475",
+      "source": "ppip",
+      "sector": "consultancy",
+      "buyer_level": "national"
+    },
+    {
+      "rank": 7,
       "title": "SUPPLY, INSTALLATION, CONFIGURATION,INTEGRATION,TESTING,TRAINING AND COMMISSIONING OF COMPREHENSIVE DIGITAL PATIENT QUEUE AND FLOW MANAGEMENT SYSTEM,BIOMETRIC STAFF DATA CAPTURE,STAFF TIME AND ATTENDANCE MANAGEMENT SYSTEM AND IP CCTV SURVEILLANCE SYSTEM",
       "buyer": "Kisii County Government",
       "category": "Works",
@@ -145,7 +164,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "SUPPLY, INSTALLATION, COMMISSIONING AND MAINTENANCE OF CUSTOMER RELATIONSHIP MANAGEMENT (CRM) SYSTEM",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -164,7 +183,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "REQUEST FOR PROPOSAL FOR PROVISION OF CONSULTANCY SERVICES FOR CORPORATE CULTURE TRANSFORMATION AND CHANGE MANAGEMENT",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -183,7 +202,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "SUPPLY, IMPLEMENTATION AND MAINTENANCE OF A CLOUD-BASED AML/CFT/CPF SCREENING SOLUTION",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -202,7 +221,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "title": "PROVISION OF MEDICAL INSURANCE,E (GLA),(GPA),(WIBA) COVER FOR STAFF AND MEMBERS OF COUNTY ASSEMBLY OF TURKANA",
       "buyer": "County Assembly Of Turkana",
       "category": "Non Consultancy Services",
@@ -221,7 +240,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "title": "PROVISION OF MEDICAL INSURANCE COVER",
       "buyer": "NGCDF MVITA",
       "category": "Consultancy Services",
@@ -240,7 +259,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "DESIGN, SUPPLY, DELIVERY, INSTALLATION, TESTING AND COMMISSIONING OF GRID-TIED SOLAR POWER SYSTEM AND CHILLING ACCESSORIES AT MERU CENTRAL DAIRY CO OPERATIVE UNION LTD IN NTIMA EAST WARD, IMENTI NORTH SUBCOUNTY AND SIX COLLECTION CENTERS",
       "buyer": "Meru County Government",
       "category": "Works",
@@ -259,7 +278,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "title": "Cosultancy services for the comprehensive assessment of the National land information system",
       "buyer": "Ministry of Lands and Physical Planning",
       "category": "Consultancy Services",
@@ -278,7 +297,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "SUPPLY, DELIVERY, INSTALLATION, AND COMMISSIONING OF CLOUD SERVERS AND STORAGE SOLUTION",
       "buyer": "The Judiciary",
       "category": "Goods",
@@ -297,7 +316,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "title": "SUPPLY OF FUEL, LUBRICANTS, PITSTOP SERVICES AND BASIC VEHICLE ACCESSORIES USING FUEL CARD SYSTEM FOR THREE YEARS FRAMEWORK CONTRACT",
       "buyer": "The National Assembly",
       "category": "Goods",
@@ -316,7 +335,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "title": "SUPPLY, DELIVERY, INSTALLATION, AUTOMATION, TESTING & COMMISSIONING OF POWER BACK UP DIESEL GENERATOR",
       "buyer": "Meru University of Science and Technology",
       "category": "Goods",
@@ -335,7 +354,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "title": "REQUEST FOR PROPOSAL FOR PROVISION OF INTERNAL AND EXTERNAL SURVEY SERVICES",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -354,7 +373,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "title": "Inyaanzani-Miangeni-(C421)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -373,7 +392,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "title": "Ekalakala Wamboo(C424)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -392,7 +411,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "title": "Masinga-Kitangani (C438)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -411,7 +430,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "title": "Iiani-Kyondoni (E1468)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -430,7 +449,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "title": "Manyata - Miu - Kitheuni Rd (C1193)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -449,7 +468,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "title": "Kakuyuni - Kawethei - Matetani Rd (E1325)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -468,7 +487,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "title": "Kivaani - Kamanzi - Katheka Rd (C451)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -487,7 +506,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "title": "Gatanga - Gikomba Rd (F1975)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -506,7 +525,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "title": "Kitwii- Kivulini-Kaseve Rd (G21751)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -525,7 +544,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "title": "Nguluni - Maisha Mazuri Rd(C1194)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -544,7 +563,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "title": "Kayata Ulaani Rd(C1199)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -563,7 +582,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "title": "Oldonyo Sabuk - Kayata Rd(C1199)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -582,7 +601,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "title": "Tala - Kinyui Rd(C445)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -601,7 +620,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "title": "Yatan – Banisa",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -620,7 +639,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "title": "Kantafu - Ndovoini Rd(F2010)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -639,7 +658,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "title": "Kithangathini - Vyulya Rd (C451)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -658,7 +677,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "title": "Masii -Tawa Rd(C453)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -677,7 +696,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "title": "Bidii - Athi Rd (E1300)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -696,7 +715,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "title": "Kangemi - Ngamba - Nyaani Rd(E1301)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -715,7 +734,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "title": "Katulani - Kibauni Rd(G18138)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -734,7 +753,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "title": "Konza-Msa Road-Kimutwa Road (C436)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -753,7 +772,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "title": "Mbuani Kali Road(C437)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -772,7 +791,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "title": "Machakos Baptist Sec-Pry Link (P54_Machakos)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -791,7 +810,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "title": "Kimutwa Mbembani Road (.P103_Machakos)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -810,7 +829,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "title": "Kwa Kamukwa Tumba-Ikungu Road (P120_Machakos)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -829,7 +848,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "title": "Miwongoni Pry-Manza Drift",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -848,7 +867,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "title": "Kyua-Kisesini (C1198)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -867,7 +886,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "title": "Ikombe-Katangi (C439)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -886,7 +905,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "title": "Kitheuni-Ikombe (C439)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -905,7 +924,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "title": "Makutano-Kikesa Road (C914)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -924,7 +943,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "title": "Katangi-Yumbuni (E1304)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -943,7 +962,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "title": "Ikombe-Kenyatta (F1984)",
       "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
@@ -957,25 +976,6 @@
       },
       "total": 12,
       "url": "https://tenders.go.ke/tenders/316683",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 50,
-      "title": "Kalima Tuto-Katuteni (E1315)",
-      "buyer": "Kenya Rural Roads Authority",
-      "category": "Works",
-      "deadline": "2026-12-21 11:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/316685",
       "source": "ppip",
       "sector": "other",
       "buyer_level": "state-corporation"
