@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { FadeIn } from "@/components/effects/fade-in";
 import {
   Carousel,
@@ -65,6 +66,15 @@ export function Testimonials() {
           <CarouselPrevious className="text-[#1abc9c] border-[#1abc9c] hover:bg-[#1abc9c] hover:text-white" />
           <CarouselNext className="text-[#1abc9c] border-[#1abc9c] hover:bg-[#1abc9c] hover:text-white" />
         </Carousel>
+
+        <p className="mt-8 text-center text-sm">
+          <Link
+            href="/review"
+            className="text-[#1abc9c] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1abc9c] focus-visible:ring-offset-2 rounded-sm"
+          >
+            Worked with us? Leave a review
+          </Link>
+        </p>
       </div>
     </section>
   );
