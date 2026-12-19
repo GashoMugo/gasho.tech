@@ -62,8 +62,12 @@ test("the Contact section is wired to the round trip", () => {
   // state from the sent flag, point formsubmit.io back at it, and keep the success message.
   const src = readFileSync(new URL("../components/sections/contact.tsx", import.meta.url), "utf8")
   assert.match(src, /isContactSentReturn\(window\.location\.search\)\)\s*\{[^}]*setStatus\("success"\)/)
-  assert.match(src, /contactRedirectUrl\(window\.location\.href\)/)
-  assert.match(src, /name="_redirect" defaultValue=\{DEFAULT_CONTACT_REDIRECT\}/)
+  assert.match(src, /setRedirectUrl\(contactRedirectUrl\(window\.location\.href\)\)/)
+  assert.match(src, /useState\(DEFAULT_CONTACT_REDIRECT\)/)
+  assert.match(src, /name="_redirect" value=\{redirectUrl\}/)
+  // Writing the hidden input's DOM value in onSubmit does not survive: the setStatus re-render
+  // resets it before the browser collects the fields (seen in a real browser on the preview).
+  assert.doesNotMatch(src, /\.value\s*=\s*contactRedirectUrl/)
   assert.match(src, /Message sent successfully!/)
   assert.equal(CONTACT_SENT_PARAM, "sent")
 })

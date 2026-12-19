@@ -3,7 +3,6 @@
 import { FadeIn } from "@/components/effects/fade-in"
 import { MapPin, Phone, Mail } from "lucide-react"
 import { contactInfo } from "@/data/social-links"
-import type { FormEvent } from "react"
 import { useEffect, useState } from "react"
 import {
   DEFAULT_CONTACT_REDIRECT,
@@ -14,6 +13,12 @@ import {
 
 export default function Contact() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle")
+  // Where formsubmit.io sends the browser back to. The server render (and a browser without
+  // JavaScript) uses the gashotech.com default; once mounted it points at the page the form
+  // is actually on, so www and preview hosts return to themselves. This must be React state:
+  // writing the input's DOM value in onSubmit is undone by the re-render that setStatus
+  // triggers before the browser reads the form fields.
+  const [redirectUrl, setRedirectUrl] = useState(DEFAULT_CONTACT_REDIRECT)
 
   useEffect(() => {
     // Back from formsubmit.io's 303 after an accepted submission (see lib/contact-form.ts):
@@ -23,6 +28,8 @@ export default function Contact() {
       setStatus("success")
       window.history.replaceState(window.history.state, "", stripContactSentParam(window.location.href))
     }
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- same one-shot read of the URL on mount
+    setRedirectUrl(contactRedirectUrl(window.location.href))
 
     // Back button after submitting restores this page from the bfcache with "Sending..."
     // still on the button; reset it so the form is usable again.
@@ -33,13 +40,9 @@ export default function Contact() {
     return () => window.removeEventListener("pageshow", onPageShow)
   }, [])
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-    // Native POST (no preventDefault): formsubmit.io does not allow reading its response
-    // cross-origin, so the confirmation is shown when its redirect brings the user back here.
-    const redirect = e.currentTarget.elements.namedItem("_redirect")
-    if (redirect instanceof HTMLInputElement) {
-      redirect.value = contactRedirectUrl(window.location.href)
-    }
+  // Native POST (no preventDefault): formsubmit.io does not allow reading its response
+  // cross-origin, so the confirmation is shown when its redirect brings the user back here.
+  const handleSubmit = () => {
     setStatus("loading")
   }
 
@@ -80,7 +83,7 @@ export default function Contact() {
                 onSubmit={handleSubmit}
                 className="space-y-4"
               >
-                <input type="hidden" name="_redirect" defaultValue={DEFAULT_CONTACT_REDIRECT} />
+                <input type="hidden" name="_redirect" value={redirectUrl} />
                 <input type="hidden" name="_captcha" value="false" />
                 <input type="hidden" name="_subject" value="from gashotech website info" />
 
