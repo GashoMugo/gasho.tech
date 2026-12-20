@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T06:04:33+03:00",
+  "generated_at": "2026-12-20T09:05:27+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 270.7,
-    "http_requests": 31,
+    "elapsed_seconds": 326.2,
+    "http_requests": 44,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 271s < 600s)"
+    "budget_status": "within cap (elapsed 326s < 600s)"
   },
   "source_health": [
     {
