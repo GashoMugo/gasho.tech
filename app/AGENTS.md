@@ -18,6 +18,7 @@ Root of the Next.js App Router. Contains route segments, server components, layo
 - `review/` — Client review form (`/review`, posts to formsubmit.io, no API route) and its noindex `/review/thanks` landing page
 - `services/` — Services showcase pages
 - `terms/` — Terms of service page
+- `thank-you/` — Post-submit landing page for the hero subscribe form (noindex, kept out of the sitemap)
 
 ## Local Contracts
 
@@ -25,6 +26,7 @@ Root of the Next.js App Router. Contains route segments, server components, layo
 - Use `next/image` for all images, never raw `<img>` tags
 - Sitemap and robots routes are dynamically generated from `data/`
 - Page-level metadata goes via `metadata` export, not `<head>`
+- Every on-site form `_redirect` URL in `components/` must resolve to a page here (`test/form-redirects.test.ts` enforces it)
 - Site deployment: Vercel. Git author must be `GashoMugo <denismugo101@gmail.com>` or Vercel deploys will fail.
 
 ## Child DOX Index
