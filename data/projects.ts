@@ -704,12 +704,11 @@ export const projects: Project[] = [
 
   /**
    * Project #4: ClinePass OAuth Bridge (open-source tool). Added 2026-12-21 on @user's call
-   * ("also add the other projects to the page") as a `preview`: a localhost tool has no live
-   * URL and no demo video yet, so it cannot clear Tier 1.
+   * as a `preview`: a localhost tool has no live URL and no demo video yet, so it cannot
+   * clear Tier 1.
    *
-   * Copy is taken from the public repo README only. Deliberately left out of public copy:
-   * the opencode Zen free-tier section (it replays another client's attestation) and the
-   * README's throughput multiplier (not measured by us).
+   * Copy is taken from the public repo README only. The README's opencode Zen section and its
+   * throughput multiplier are left out of public copy on purpose.
    */
   {
     slug: "cline-pass-hermes-bridge",
@@ -726,7 +725,7 @@ export const projects: Project[] = [
       "3. Before each request it checks the access token, refreshes it shortly before it expires, and writes the new token back so the Cline CLI stays in sync.\n" +
       "4. With several ClinePass accounts it takes turns between them. An account that hits a sign-in or rate-limit error sits out for a cooldown, and the next healthy account takes the request.\n" +
       "5. Replies stream straight back to the client, tool calls included.\n" +
-      "6. A health endpoint and a setup test check the whole chain, and every failed check prints its own fix.",
+      "6. A health endpoint reports every account's state, and Hermes can fall back to another provider if the bridge is down.",
     agentArchitecture: {
       models: [
         "No model of its own — it relays requests to the models included in a ClinePass subscription (for example Kimi K3 and GLM-5.2)",
@@ -735,10 +734,10 @@ export const projects: Project[] = [
         "Cline's OAuth sign-in — tokens refreshed automatically and written back to Cline's own token file",
         "Cline's chat completions API — requests forwarded unchanged, streaming and tool calls included",
         "Python 3.8+ standard library only — nothing to install",
-        "A watchdog script restarts the bridge and can start it at logon on Windows; Linux runs it as a user service",
+        "A watchdog script health-checks the bridge and relaunches it on Windows; on Linux it runs as a systemd user service",
       ],
       memory:
-        "Keeps nothing of its own. The only thing it writes is the refreshed sign-in token, back into the Cline CLI's own token file, with a backup kept on every refresh.",
+        "Stores no data of its own. On every refresh it writes the new sign-in token back into the Cline CLI's own token file and keeps a dated backup of that file, so those backups hold sign-in tokens too and are yours to clear.",
       routing:
         "Round-robin across every signed-in ClinePass account. An account that returns a sign-in or rate-limit error sits out for 60 seconds, a revoked one for an hour, and Hermes can fall back to another provider if the bridge itself is down.",
     },
@@ -750,7 +749,7 @@ export const projects: Project[] = [
     demoVideoUrl: "",
     status: "preview",
     tier1: {
-      readme5min: true, // README "## How It Works" (diagram + 6 steps, 264 words) + "## Failure handling" table, read 2026-12-21
+      readme5min: false,
       demoVideo60s: false,
       publicGithub: true, // 2026-12-21: GitHub API private=false, logged-out repo page HTTP 200
       promptsVersioned: false,
