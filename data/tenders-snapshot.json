@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:00:33+03:00",
+  "generated_at": "2026-12-21T18:06:42+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 31.3,
-    "http_requests": 1,
+    "elapsed_seconds": 400.3,
+    "http_requests": 43,
     "records_scored": 300,
-    "records_excluded": 16,
-    "budget_status": "within cap (elapsed 31s < 600s)"
+    "records_excluded": 8,
+    "budget_status": "within cap (elapsed 400s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 776 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 784 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
       "status": "degraded",
       "records": 0,
-      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-11-21 · kajiado-county: category 'tenders' (8 posts), fetched 8, newest 2019-04-23, cutoff 2026-11-21"
+      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-11-21 · kajiado-county: category discovery failed (FetchError: failed after 3 attempt(s): https://kajiado.go.ke/wp-json/wp/v2/categories?search=tender&per_page=20 (The read operation timed out))"
     },
     {
       "source": "Kenya Gazette (kenyalaw.org archive)",
@@ -127,6 +127,25 @@
     },
     {
       "rank": 6,
+      "title": "Supply and Installation of Data Network structured cabling",
+      "buyer": "Kenya Power & Lighting Company",
+      "category": "Works",
+      "deadline": "2026-12-22 10:00",
+      "scores": {
+        "capability": 3,
+        "deadline_feasibility": 1,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 14,
+      "url": "https://tenders.go.ke/tenders/317909",
+      "source": "ppip",
+      "sector": "ict-digital",
+      "buyer_level": "other"
+    },
+    {
+      "rank": 7,
       "title": "INSTALLATION, TESTING AND COMMISSIONING OF CCTV SURVEILLANCE ALONG GALANA CATHOLIC ROAD",
       "buyer": "Makueni County Government",
       "category": "Works",
@@ -145,7 +164,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "CONSULTANCY SERVICE FOR DESIGN & CONSTRUCTION SUPERVISION OF INFRASTRUCTURE AT KENYA SCHOOL OF GOVERNMENT: KSG MASTER PLAN",
       "buyer": "Kenya School Of Government",
       "category": "Consultancy Services",
@@ -164,7 +183,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "CONSTRUCTION OF SONYO- CHESTA- KAKITOGHIN GRAVITY WATER SUPPLY PROJECT, COMPRISING OF PIPELINE WORKS, CONSTRUCTION OF A STORAGE WATER TANK AT KOKWOLILWO AND EXTENSION OF THE DISTRIBUTION NETWORK TO CHESTA, KAKITOGHIN AND SIRON (10KMs)",
       "buyer": "West Pokot County Government",
       "category": "Works",
@@ -183,7 +202,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "PROPOSEDPROVISION OF TRAINING OF SHORT COURSES(PLUMBING ,ELECTREICAL, COSMETOLOGY AND HOSPITALY COURSE) MUKURWE-INI CONSTITUENCY APPLICANTS",
       "buyer": "MUKURWEINI NGCDF",
       "category": "Consultancy Services",
@@ -202,7 +221,7 @@
       "buyer_level": "ngcdf"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "title": "PROVISION OF CONSULTANCY SERVICES FOR INDEPENDENT RECRUITMENT AGENCY FOR THE RECRUITMENT OF A SUBSTANTIVE CHIEF EXECUTIVE OFFICER",
       "buyer": "Kenyatta National Hospital",
       "category": "Consultancy Services",
@@ -221,7 +240,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "title": "TENDER FOR UPGRADE, SUPPLY, INSTALLATION, CONFIGURATION, INTEGRATION, TESTING AND COMMISSIONING OF THE DATA CENTRE NETWORK FABRIC (CISCO ACI) FOR THE CBK TIER IV DATA CENTRE.",
       "buyer": "Central Bank of Kenya",
       "category": "Goods",
@@ -240,7 +259,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "PROVISION OF AGENCY MODEL SERVICES FOR SHIF CONTRIBUTION MOBILISATION (LOT 1: AGENT AGGREGATOR / AGENT AGGREGATOR; LOT 2: INSTITUTIONAL AGENTS; LOT 3: PUBLICITY, MARKETING AND BEHAVIOUR CHANGE COMMUNICATION SERVICES)",
       "buyer": "Social Health Authority (SHA)",
       "category": "Non Consultancy Services",
@@ -259,7 +278,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "title": "PROVISION OF HOSTEL SERVICES",
       "buyer": "BONDO TECHNICAL TRAINING INSTITUTE",
       "category": "Non Consultancy Services",
@@ -278,7 +297,7 @@
       "buyer_level": "other"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "SUPPLY, INSTALLATION, CONFIGURATION, TESTING AND COMMISSIONING OF WIRELESS AND STRUCTURED NETWORK INFRASTRUCTURE AND ENDPOINT SECURITY AT KTRH",
       "buyer": "Kisii County Government",
       "category": "Works",
@@ -297,7 +316,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "title": "SUPPLY, DELIVERY, INSTALLATION, CONFIGURATION, TESTING AND COMMISSIONING OF ENTERPRISE SERVER INFRASTRUCTURE,SERVER VIRTUALIZATION SOLUTION,HEAVY_DUTY MULTIFUNCTIONAL PRINTING AND COPYING EQUIPMENT,AND ASSOCIATED ICT ACCESSORIES AT KISII TEACHING AND REFERRAL HOSPITAL",
       "buyer": "Kisii County Government",
       "category": "Works",
@@ -316,7 +335,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "title": "PROCUREMENT OF PROPERTY MANAGEMENT AGENT FOR SHA BUILDINGS AND PROVISION OF PARKING MANAGEMENT SERVICES UNDER FRAMEWORK AGREEMENT.",
       "buyer": "Social Health Authority (SHA)",
       "category": "Non Consultancy Services",
@@ -335,7 +354,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "title": "ROUTINE MAINTENANCE OF BURNT FOREST TOWNSHIP, PIPELINE ESTATE AND KEWAMDI PRIMARY ROADS IN AINABKOI/OLARE WARD, KAPBLUE AND CHESOGOR ROADS IN KAPTAGAT WARD",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -354,7 +373,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "title": "ROUTINE MAINTENANCE OF TURBO CENTRE-CEREAL & PEFA CHURCH TO MARK JUNCTION ROAD IN TAPSAGOI WARD, CHEPSAITA-KUNGUNA ROAD IN NG'ENYILEL WARD, AINAPNGETIK, KAPTUAI-KAPKINA, MAKUTI-KUKU JOINT & KAPLELACH-KAPRONO ROAD IN KAMAGUT WARD, KATANIN_ UMOJA AND AMANI ROADS IN KAPSAOS WARD, SIGOWET - AINAMOI-KWA SILAS ROADS IN KIPLOMBE WARD AND CHERAMEI CENTRE ROADS",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -373,7 +392,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "title": "ROVISION OF CENTRAL BUSINESS DISTRICT (CBD) STREET CLEANING, SWEEPING, ACCESSIBLE SURFACE DRAINAGE CLEANING AND GREEN SPACE MAINTENANCE SERVICE",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -392,7 +411,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "title": "ROUTINE MAINTENANCE OF CHELABAL CENTRE-ALI -REV. SAINA, LEGETET- KERENGUTSDA- KAPSANGA, KAMOSON-ATUREI-NDEMU, SAINA ESTATE AND MILIMANI-SHAMBA KUBWA ROADS IN KAPSERET SUBCOUNTY.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -411,7 +430,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "title": "ROUTINE MAINTENANCE OF ASURURIET-CHEMAKAL ROAD IN TULWET/CHUIYAT WARD NDUNGULU-BARKEIWO & BARKEIWO-KAMUYU ROAD IN TARAKWA WARD KAPSAWEKNANDET-KIPSANO FOOTBRIDGE ROAD IN CHEPTIRET/KIPCHAMO WARD & CHEPTIRET TOWNSHIP IN CHEPTIRET/KIPCHAMO WARD",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -430,7 +449,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT KAPKURES-SACH 4-SASITWO ROAD IN KARUNA/MEIBEKI WARD, KAPKORIO-PHILEMON-RCEA KIPNYIGEI ROAD IN SERGOIT WARD, MANYIM AND SOMEEK-KAPCHAKIR ROADS IN TEMBELIO WARD, AND ST. MARYS JUNCTION-TACHASIS DIP-BOMBO WATER POINT,SESIA PRY.-SIKOTWO JUNCTION, KAPGIDION CENTRE-KIPSAYA-KAPCHEMALUK JUNCTION AND MOIBEN CENTER ROADS IN MOIBEN WARD.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -449,7 +468,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "title": "ROUTINE MAINTENANCE OF CHUNGA MALI-AIC MAJALIWA-KIBOROKWO, NUKIAT PRIMARY-MENGECH AND SPUR LINKS, SAISI-CHUKURA-KAPSUMBEIYWET, KAPSUMBEIYWET PRIMARY, MOSES KIPTANUI, BONDENI & RUNGUI, ZIWA MACHINE - CENTER BRIDGE IN ZIWA WARD & FEEDER ROADS-ROYAL MARKET AND UMOJA ESTATE AND NYARU-CHEMIMA-KAME ROADS IN SOY SUBCOUNTY",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -468,7 +487,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF NYALILBEI PRIMARY STREET, KABENES - RECHO ROAD_1, KABENES-RECHO ROAD_2, NYALILBEI-KAPROGONY IN ZIWA WARD.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -487,7 +506,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF MUSTARD SEED ACADEMY-JNC C50 IN KAPKURES WARD.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -506,7 +525,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF BLUE HILLS ACADEMY ECD-AIC SINENDET PRIMARY SCHOOL ROAD_1 IN KIPSOMBA WARD.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -525,7 +544,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF KAPKUIS - ITIGO_ROAD_2 IN KUINET/KAPSUSWA WARD",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -544,7 +563,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF ST. PETER’S KIPSISEI ECD-SOIN PRIMARY SCHOOL IN NGENYILEL WARD ROADS IN KAPSAOS WARD, SIGOWET -AINAMOIKWA SILAS ROADS IN KIPLOMBE WARD AND CHERAMEI CENTRE ROADS",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -563,7 +582,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF ST. JAMES LEBERIO PRIMARY SCHOOL-CHEPKATET-AIRPORT STREET_2 IN KAPSERET WARD",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -582,7 +601,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF PLANET ACADEMY ECDKAPKENDUIYWA-KASARANI-UNITY HOMES-GOODHOPE PRIMARY SCHOOL, PLANET ACADEMY ECD-KAPKENDUIYWA-ELDORET ACHIEVER’S ECD-KASARANI-UNITY HOMES, PLANET ACADEMY ECD-KAPKENDUIYWA-KASARANI-UNITY HOMES ROADS",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -601,7 +620,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF KAPLELACH SHOPPING CENTRE-TUMOIGE PRI SCH ROAD IN TULWET/CHUIYAT WARD",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -620,7 +639,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF JERUSALEM BAPTIST ECD - KIPKABUS IN AINABKOI/OLARE WARD.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -639,7 +658,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "title": "OUTINE MAINTENANCE AND SPOT IMPROVEMENT OF TACHASIS PATH IN MOIBEN WARD.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -658,7 +677,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF CHEPKANGA ROAD 4CHEPKANGA ROAD 3CHEPKANGA ROAD 6 CHEPKANGA ROAD2 IN SERGOIT WARD.",
       "buyer": "Uasin Gishu County Government",
       "category": "Works",
@@ -677,7 +696,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "title": "PROVISION OF DRIVING SCHOOL LESSONS TO YOUTHS IN UASIN GISHU COUNTY",
       "buyer": "Uasin Gishu County Government",
       "category": "Non Consultancy Services",
@@ -696,7 +715,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "title": "Provision of conference facilities and outside catering services to SHA offices under Framework agreement.",
       "buyer": "Social Health Authority (SHA)",
       "category": "Non Consultancy Services",
@@ -715,7 +734,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "title": "SUPPLY, INSTALLATION, COMMISSIONING AND MAINTENANCE OF CUSTOMER RELATIONSHIP MANAGEMENT (CRM) SYSTEM",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -734,7 +753,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "title": "REQUEST FOR PROPOSAL FOR PROVISION OF CONSULTANCY SERVICES FOR CORPORATE CULTURE TRANSFORMATION AND CHANGE MANAGEMENT",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -753,7 +772,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "title": "SUPPLY, IMPLEMENTATION AND MAINTENANCE OF A CLOUD-BASED AML/CFT/CPF SCREENING SOLUTION",
       "buyer": "Kenya Reinsurance Corporation Ltd",
       "category": "Consultancy Services",
@@ -772,7 +791,7 @@
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "title": "PROVISION OF MEDICAL INSURANCE,E (GLA),(GPA),(WIBA) COVER FOR STAFF AND MEMBERS OF COUNTY ASSEMBLY OF TURKANA",
       "buyer": "County Assembly Of Turkana",
       "category": "Non Consultancy Services",
@@ -791,7 +810,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "title": "PROVISION OF CONSULTANCY SERVICES TO DEVELOP A MONITORING & EVALUATION (M&E) FRAMEWORK",
       "buyer": "The National Treasury",
       "category": "Consultancy Services",
@@ -810,7 +829,7 @@
       "buyer_level": "national"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "title": "PROPOSED COMPLETION OF DISPENSARY BLOCK AND 2NO. CUBICLE PIT LATRINE AT KWA JUAJE DISPENSARY IN MWAWESA WARD",
       "buyer": "Kilifi County Government",
       "category": "Works",
@@ -829,7 +848,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "title": "PROPOSED COMPLETION OF DISPENSARY BLOCK AND 2NO. CUBICLE PIT LATRINE AT JIMBA DISPENSARY IN RURUMA WARD",
       "buyer": "Kilifi County Government",
       "category": "Works",
@@ -848,7 +867,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "title": "PROVISION OF PORTABLE 5G ROUTERS, SIM CONNECTIVITY AND AIRTIME PACKAGE",
       "buyer": "Nairobi County Government",
       "category": "Non Consultancy Services",
@@ -867,7 +886,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "title": "EVALUATION OF PROGRESS TOWARDS TRANSITION TO COMPETENCY BASED EDUCATION AND TRAINING IN PUBLIC AND PRIVATE UNIVERSITIES IN KENYA",
       "buyer": "State Department of University Education & Research",
       "category": "Consultancy Services",
@@ -886,7 +905,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "title": "SUSTAINING REFORMS- EVALUATION OF UNIVERSITY PROGRAMS FOR COMPETENCY- BASED EDUCATION AND TRAINING KENYA",
       "buyer": "State Department of University Education & Research",
       "category": "Consultancy Services",
@@ -905,7 +924,7 @@
       "buyer_level": "education"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "title": "PROPOSED CONSTRUCTION OF OPERATING THEATRES AT MSAMBWENI COUNTY REFERRAL HOSPITAL IN RAMISI WARD",
       "buyer": "Kwale County Government",
       "category": "Works",
@@ -924,7 +943,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "title": "PROPOSED CONSTRUCTION OF WORKS AT NTHANGATHIN ECDE CENTRE IN ILIMA WARD",
       "buyer": "Makueni County Government",
       "category": "Works",
@@ -943,7 +962,7 @@
       "buyer_level": "county"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "title": "PROPOSED CONSTRUCTION TO COMPLETION OF 1NO. CLASSROOM AT CHEPKURMUM MIXED DAY SECONDARY SCHOOL",
       "buyer": "NG-CDF AINABKOI",
       "category": "Works",
@@ -957,25 +976,6 @@
       },
       "total": 12,
       "url": "https://tenders.go.ke/tenders/317845",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "ngcdf"
-    },
-    {
-      "rank": 50,
-      "title": "PROPOSED CONSTRUCTION TO COMPLETION OF 1NO. CLASSROOM AT BERUR PRIMARY SCHOOL",
-      "buyer": "NG-CDF AINABKOI",
-      "category": "Works",
-      "deadline": "2026-12-28 10:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 3,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/317846",
       "source": "ppip",
       "sector": "works-infrastructure",
       "buyer_level": "ngcdf"
@@ -1011,7 +1011,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "INSTALLATION, TESTING AND COMMISSIONING OF CCTV SURVEILLANCE ALONG GALANA CATHOLIC ROAD",
       "buyer": "Makueni County Government",
       "deadline": "2026-12-24 10:00",
