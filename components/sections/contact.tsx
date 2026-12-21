@@ -3,13 +3,46 @@
 import { FadeIn } from "@/components/effects/fade-in"
 import { MapPin, Phone, Mail } from "lucide-react"
 import { contactInfo } from "@/data/social-links"
-import type { FormEvent } from "react"
-import { useState } from "react"
+import { useEffect, useState } from "react"
+import {
+  DEFAULT_CONTACT_REDIRECT,
+  contactRedirectUrl,
+  isContactSentReturn,
+  stripContactSentParam,
+} from "@/lib/contact-form"
 
 export default function Contact() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle")
+  // Where formsubmit.io sends the browser back to. The server render (and a browser without
+  // JavaScript) uses the gashotech.com default; once mounted it points at the page the form
+  // is actually on, so www and preview hosts return to themselves. This must be React state:
+  // writing the input's DOM value in onSubmit is undone by the re-render that setStatus
+  // triggers before the browser reads the form fields.
+  const [redirectUrl, setRedirectUrl] = useState(DEFAULT_CONTACT_REDIRECT)
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  useEffect(() => {
+    // Back from formsubmit.io's 303 after an accepted submission (see lib/contact-form.ts):
+    // show the confirmation, then drop the flag so a reload does not show it again.
+    if (isContactSentReturn(window.location.search)) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-shot read of the URL on mount; the server render cannot know it
+      setStatus("success")
+      window.history.replaceState(window.history.state, "", stripContactSentParam(window.location.href))
+    }
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- same one-shot read of the URL on mount
+    setRedirectUrl(contactRedirectUrl(window.location.href))
+
+    // Back button after submitting restores this page from the bfcache with "Sending..."
+    // still on the button; reset it so the form is usable again.
+    const onPageShow = (event: PageTransitionEvent) => {
+      if (event.persisted) setStatus((current) => (current === "loading" ? "idle" : current))
+    }
+    window.addEventListener("pageshow", onPageShow)
+    return () => window.removeEventListener("pageshow", onPageShow)
+  }, [])
+
+  // Native POST (no preventDefault): formsubmit.io does not allow reading its response
+  // cross-origin, so the confirmation is shown when its redirect brings the user back here.
+  const handleSubmit = () => {
     setStatus("loading")
   }
 
@@ -50,7 +83,7 @@ export default function Contact() {
                 onSubmit={handleSubmit}
                 className="space-y-4"
               >
-                <input type="hidden" name="_redirect" value="https://gashotech.com" />
+                <input type="hidden" name="_redirect" value={redirectUrl} />
                 <input type="hidden" name="_captcha" value="false" />
                 <input type="hidden" name="_subject" value="from gashotech website info" />
 
@@ -95,10 +128,10 @@ export default function Contact() {
                 </div>
 
                 {status === "success" && (
-                  <p className="text-[#1abc9c]">Message sent successfully!</p>
+                  <p role="status" className="text-[#1abc9c]">Message sent successfully!</p>
                 )}
                 {status === "error" && (
-                  <p className="text-destructive">Something went wrong. Please try again.</p>
+                  <p role="alert" className="text-destructive">Something went wrong. Please try again.</p>
                 )}
               </form>
             </div>
