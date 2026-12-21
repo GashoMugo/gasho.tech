@@ -15,6 +15,7 @@ Root of the Next.js App Router. Contains route segments, server components, layo
 - `privacy/` — Privacy policy page
 - `profile/` — Founder profile page
 - `projects/` — Projects showcase pages (grid + detail, from `data/projects.ts`)
+- `review/` — Client review form (`/review`, posts to formsubmit.io, no API route) and its noindex `/review/thanks` landing page
 - `services/` — Services showcase pages
 - `terms/` — Terms of service page
 - `thank-you/` — Post-submit landing page for the hero subscribe form (noindex, kept out of the sitemap)

@@ -16,6 +16,7 @@ Single source of truth for content that lives in JSON/TS but is consumed at buil
   - **`projectLinks(project, kinds)`** is the one ordered projection every surface renders: cards pass `CARD_LINK_KINDS` (live, video, repo), the detail page passes the default (all five). Missing slots are simply absent, so the order doubles as the fallback (an unhosted project shows its video demo in the live slot); identical destinations collapse to the highest-priority slot. Never build a project link href in a component.
   - `demoVideoUrl` exists on every entry. It is required on `live` entries (`validateProjects()`), and only the tender preview has `""` today; adding a video URL there is a data-only edit.
 - `solutions.ts` — Solutions/use-cases data
-- `testimonials.ts` — Customer testimonials
+- `testimonials.ts` — Real client quotes only. Attribution is role + sector + city unless the client consented to a name (then first name + surname initial, company only with a second yes). Never invent names, companies, numbers or details; `test/testimonials-review.test.ts` guards the old invented ones.
+- `review-form.ts` — Options for the `/review` form (services, credit choices, 600-char limit, consent text). Reviews arrive by email via formsubmit.io; nothing auto-publishes, the owner copies a chosen review into `testimonials.ts`.
 - `social-links.ts` — Social media links
 - `image-prompts.json` — AI image generation prompts for blog visuals
