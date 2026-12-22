@@ -50,7 +50,9 @@ page, rendered per request (the share-link gate reads `?k=` at request time).
   entry with an empty `liveUrl` / `githubUrl` / `readmeUrl` / `demoVideoUrl` also fails)
 - `npm run check:tier1-gate` — failing-case guard for the Tier 1 and share-link gates
 - `npm test` — `test/project-links.test.ts` proves link order, video fallback, repo-only,
-  nothing-at-all, placeholder/hostile-URL rejection, dedupe, aria labels and the shipped data
+  nothing-at-all, placeholder/hostile-URL rejection, dedupe, aria labels and the shipped data;
+  `test/projects-grid.test.ts` pins the grid inventory and order (a new public entry must be
+  added there) and keeps the open-source tool previews out of the sitemap and llms.txt
 - After deploy: `/projects` and `/projects/<slug>` return 200 for public entries; an
   `internal` slug returns 404 without a valid share key and is absent from `sitemap.xml` and
   llms.txt

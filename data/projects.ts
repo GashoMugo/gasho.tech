@@ -701,6 +701,127 @@ export const projects: Project[] = [
     // No `publishedAt` while in preview (same as the tender entry): the grid sorts newest
     // first, and a dated preview would outrank the live flagship.
   },
+
+  /**
+   * Project #4: ClinePass OAuth Bridge (open-source tool). Added 2026-12-21 on @user's call
+   * as a `preview`: a localhost tool has no live URL and no demo video yet, so it cannot
+   * clear Tier 1.
+   *
+   * Copy is taken from the public repo README only. The README's opencode Zen section and its
+   * throughput multiplier are left out of public copy on purpose.
+   */
+  {
+    slug: "cline-pass-hermes-bridge",
+    title: "ClinePass OAuth Bridge",
+    tagline: "Use a ClinePass subscription from Hermes or any OpenAI-compatible client through your Cline sign-in, not an API key.",
+    problem:
+      "A ClinePass subscription is built to be used inside Cline's own tools. Hermes and other " +
+      "OpenAI-compatible clients expect an API key and a standard endpoint, and a subscription " +
+      "gives you neither. Cline's sign-in tokens also expire after an hour, so a hand-made " +
+      "workaround stops working almost as soon as it starts.",
+    workflow:
+      "1. You sign in once with the Cline CLI or the VS Code Cline extension. The bridge reuses that session from your machine; no API key is created, copied or stored.\n" +
+      "2. It serves a standard OpenAI-compatible endpoint on localhost, which Hermes (or any OpenAI-style client) uses as a custom provider.\n" +
+      "3. Before each request it checks the access token, refreshes it shortly before it expires, and writes the new token back so the Cline CLI stays in sync.\n" +
+      "4. With several ClinePass accounts it takes turns between them. An account that hits a sign-in or rate-limit error sits out for a cooldown, and the next healthy account takes the request.\n" +
+      "5. Replies stream straight back to the client, tool calls included.\n" +
+      "6. A health endpoint reports every account's state, and Hermes can fall back to another provider if the bridge is down.",
+    agentArchitecture: {
+      models: [
+        "No model of its own — it relays requests to the models included in a ClinePass subscription (for example Kimi K3 and GLM-5.2)",
+      ],
+      tools: [
+        "Cline's OAuth sign-in — tokens refreshed automatically and written back to Cline's own token file",
+        "Cline's chat completions API — requests forwarded unchanged, streaming and tool calls included",
+        "Python 3.8+ standard library only — nothing to install",
+        "A watchdog script health-checks the bridge and relaunches it on Windows; on Linux it runs as a systemd user service",
+      ],
+      memory:
+        "Stores no data of its own. On every refresh it writes the new sign-in token back into the Cline CLI's own token file and keeps a dated backup of that file, so those backups hold sign-in tokens too and are yours to clear.",
+      routing:
+        "Round-robin across every signed-in ClinePass account. An account that returns a sign-in or rate-limit error sits out for 60 seconds, a revoked one for an hour, and Hermes can fall back to another provider if the bridge itself is down.",
+    },
+    // A localhost tool: nothing is hosted publicly, so there is no live demo to link.
+    liveUrl: "",
+    hosting: { provider: "Self-hosted (runs on your own machine)", plan: "n/a", region: "n/a", url: "" },
+    githubUrl: "https://github.com/GashoMugo/cline-pass-hermes-bridge",
+    readmeUrl: "https://github.com/GashoMugo/cline-pass-hermes-bridge/blob/main/README.md",
+    demoVideoUrl: "",
+    status: "preview",
+    tier1: {
+      readme5min: false,
+      demoVideo60s: false,
+      publicGithub: true, // 2026-12-21: GitHub API private=false, logged-out repo page HTTP 200
+      promptsVersioned: false,
+      modelCallsLogged: false,
+      toolOutputsValidated: false,
+      retriesWithBackoff: true, // cline_pass_bridge.py: MAX_RETRIES=3, RETRY_BACKOFF=(1,2,4)s on 429/5xx + 60s per-account cooldown failover
+      secretsStripped: false,
+      humanApprovalOnMoneyEmailDelete: false,
+      streamingResponses: true, // cline_pass_bridge.py do_POST relays text/event-stream chunk by chunk with a flush per chunk
+      repeatQueriesCached: false,
+      budgetCap: false,
+    },
+  },
+
+  /**
+   * Project #5: Kenya Project Researcher (open-source tool). Added 2026-12-21 on @user's
+   * call as a `preview`: a command-line tool with no live URL and no demo video yet. It is
+   * the research stage of this very pipeline — the tool that scored the tender idea above.
+   *
+   * Copy is taken from the public repo README only.
+   */
+  {
+    slug: "kenya-project-research",
+    title: "Kenya Project Researcher",
+    tagline: "Scores Kenyan project ideas against a 7-point viability rubric and writes a ranked, deduplicated backlog.",
+    problem:
+      "GashoTech picks what to build next from a steady stream of Kenyan workflow ideas. Scored " +
+      "by gut feel, those ideas are hard to compare, weak ones slip through, and the same idea " +
+      "comes back a few weeks later as if it were new.",
+    workflow:
+      "1. Each week a research agent finds Kenyan workflow-pain ideas, scores each one 0–5 on seven dimensions — pain, market, payments, data, buildability, differentiation and showcase — and records it with at least two real source links.\n" +
+      "2. One command validates every idea strictly: a missing field, a score outside 0–5 or fewer than two distinct sources stops the run, and nothing is half-written.\n" +
+      "3. It applies the gate — at least 25 of 35 overall, pain at least 4, buildability at least 3 — and can check that every source link still answers.\n" +
+      "4. The top five ideas above the gate are proposed; the rest are held for later, and ideas below the gate are listed with their scores.\n" +
+      "5. An idea proposed in the last 30 days is not proposed again, so each run brings new ideas rather than repeats.\n" +
+      "6. It writes the shared project backlog and can post a short digest to Telegram.",
+    agentArchitecture: {
+      models: [
+        "No model in this code — the judgment (finding and scoring ideas) is done by the weekly research agent; everything after that is deterministic Python",
+      ],
+      tools: [
+        "Strict schema validation of every idea before anything is scored",
+        "Parallel reachability check of the source links",
+        "Telegram digest delivery, retried with backoff",
+        "Python standard library only, with a 26-test suite that needs no network",
+      ],
+      memory:
+        "An append-only history of past proposals and runs drives the 30-day dedup window. It lives outside the repo, so it survives rebuilds.",
+      routing:
+        "One command: validate → score → gate → dedup → backlog. Each run proposes at most five ideas, ranked by total score, then pain, then newest.",
+    },
+    liveUrl: "",
+    hosting: { provider: "Self-hosted script", plan: "n/a", region: "n/a", url: "" },
+    githubUrl: "https://github.com/GashoMugo/kenya-project-research",
+    readmeUrl: "https://github.com/GashoMugo/kenya-project-research/blob/main/README.md",
+    demoVideoUrl: "",
+    status: "preview",
+    tier1: {
+      readme5min: true, // README "## Architecture (5-minute read)" section (module map + data flow, 222 words)
+      demoVideo60s: false,
+      publicGithub: true, // 2026-12-21: GitHub API private=false, logged-out repo page HTTP 200
+      promptsVersioned: true, // docs/CRON-PROMPT.md: the weekly research prompt, committed in 7925d6a and reviewed like code
+      modelCallsLogged: false,
+      toolOutputsValidated: true, // researcher/schema.py validates every agent-written idea strictly; invalid input fails the run (tests green 26/26, 2026-12-21)
+      retriesWithBackoff: true, // researcher/notify.py: 3 attempts with 1/2/4s backoff (time.sleep(2 ** attempt))
+      secretsStripped: true, // env-sourced creds only; notify._redact strips the token from errors (test_redaction); full-history scan 2026-12-21: 0 credential hits
+      humanApprovalOnMoneyEmailDelete: false,
+      streamingResponses: false,
+      repeatQueriesCached: false,
+      budgetCap: false,
+    },
+  },
 ];
 
 // Gate arm 2 fires at module load: `next build` (and any import of this module) throws on a
