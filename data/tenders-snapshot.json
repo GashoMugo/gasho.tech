@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:00:33+03:00",
+  "generated_at": "2026-12-23T18:03:58+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 30.9,
-    "http_requests": 1,
+    "elapsed_seconds": 236.6,
+    "http_requests": 42,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 31s < 600s)"
+    "budget_status": "within cap (elapsed 237s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 845 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 847 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
