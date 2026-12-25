@@ -616,10 +616,8 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/GashoMugo/tender-finder",
     // The 5-minute architecture + scoring rubric lives in the repo README.
     readmeUrl: "https://github.com/GashoMugo/tender-finder/blob/main/README.md",
-    // Explainer video still pending. Empty renders as nothing; dropping the URL in here is a
-    // data-only edit — no code change needed. It sits in the slot right after the live demo,
-    // so it shows whenever this project is not hosted.
-    demoVideoUrl: "",
+    // The explainer follows the tender dashboard link.
+    demoVideoUrl: "https://gashotech.com/videos/tender-rfq-finder.mp4",
     status: "preview",
     tier1: {
       readme5min: true, // 5-minute architecture + scoring rubric in README (verifier item 12, 2026-10-07)
@@ -682,7 +680,7 @@ export const projects: Project[] = [
     // Private repo: a link nobody can open helps nobody, so repo + README stay empty.
     githubUrl: "",
     readmeUrl: "",
-    demoVideoUrl: "",
+    demoVideoUrl: "https://gashotech.com/videos/icdl-revision-app.mp4",
     status: "preview",
     tier1: {
       readme5min: false,
@@ -704,8 +702,7 @@ export const projects: Project[] = [
 
   /**
    * Project #4: ClinePass OAuth Bridge (open-source tool). Added 2026-12-21 on @user's call
-   * as a `preview`: a localhost tool has no live URL and no demo video yet, so it cannot
-   * clear Tier 1.
+   * as a `preview`: the explainer leads because the tool runs locally without a live URL.
    *
    * Copy is taken from the public repo README only. The README's opencode Zen section and its
    * throughput multiplier are left out of public copy on purpose.
@@ -746,7 +743,7 @@ export const projects: Project[] = [
     hosting: { provider: "Self-hosted (runs on your own machine)", plan: "n/a", region: "n/a", url: "" },
     githubUrl: "https://github.com/GashoMugo/cline-pass-hermes-bridge",
     readmeUrl: "https://github.com/GashoMugo/cline-pass-hermes-bridge/blob/main/README.md",
-    demoVideoUrl: "",
+    demoVideoUrl: "https://gashotech.com/videos/cline-pass-hermes-bridge.mp4",
     status: "preview",
     tier1: {
       readme5min: false,
@@ -766,7 +763,7 @@ export const projects: Project[] = [
 
   /**
    * Project #5: Kenya Project Researcher (open-source tool). Added 2026-12-21 on @user's
-   * call as a `preview`: a command-line tool with no live URL and no demo video yet. It is
+   * call as a `preview`: a command-line tool with an explainer but no live URL. It is
    * the research stage of this very pipeline — the tool that scored the tender idea above.
    *
    * Copy is taken from the public repo README only.
@@ -805,7 +802,7 @@ export const projects: Project[] = [
     hosting: { provider: "Self-hosted script", plan: "n/a", region: "n/a", url: "" },
     githubUrl: "https://github.com/GashoMugo/kenya-project-research",
     readmeUrl: "https://github.com/GashoMugo/kenya-project-research/blob/main/README.md",
-    demoVideoUrl: "",
+    demoVideoUrl: "https://gashotech.com/videos/kenya-project-research.mp4",
     status: "preview",
     tier1: {
       readme5min: true, // README "## Architecture (5-minute read)" section (module map + data flow, 222 words)
