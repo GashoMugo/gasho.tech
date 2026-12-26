@@ -76,16 +76,38 @@ test("empty and odd input never throws", () => {
   assert.doesNotThrow(() => parseDraftMarkdown("|\n|---|\n- \n> \n**"))
 })
 
-test("every draft in the shipped snapshot parses with no raw markers left", () => {
-  const snapshot = JSON.parse(readFileSync(new URL("../data/tenders-snapshot.json", import.meta.url), "utf8"))
-  const drafts = (snapshot.top_picks ?? []).map((pick: { draft?: Record<string, string> }) => pick.draft).filter(Boolean)
-  assert.ok(drafts.length > 0, "snapshot must carry at least one draft for this test to mean anything")
-  for (const draft of drafts) {
-    for (const [section, body] of Object.entries(draft as Record<string, string>)) {
-      const rendered = JSON.stringify(parseDraftMarkdown(body))
-      assert.ok(!rendered.includes("[ ]"), `${section}: '[ ]' leaked into rendered text`)
-      assert.ok(!rendered.includes("**"), `${section}: '**' leaked into rendered text`)
-      assert.ok(!/"text":"\s*\|/.test(rendered), `${section}: a table pipe leaked into rendered text`)
-    }
+const readJson = (path: string) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"))
+
+const SECTIONS = ["company_profile", "capability_mapping", "compliance_checklist", "pricing"]
+
+function assertParsesClean(draft: Record<string, string>) {
+  assert.deepEqual(Object.keys(draft).sort(), [...SECTIONS].sort())
+  for (const [section, body] of Object.entries(draft)) {
+    assert.ok(body.trim(), `${section}: empty`)
+    const rendered = JSON.stringify(parseDraftMarkdown(body))
+    assert.ok(!rendered.includes("[ ]"), `${section}: '[ ]' leaked into rendered text`)
+    assert.ok(!rendered.includes("**"), `${section}: '**' leaked into rendered text`)
+    assert.ok(!/"text":"\s*\|/.test(rendered), `${section}: a table pipe leaked into rendered text`)
   }
+}
+
+// Recorded drafter output, so the parser is checked even on a day with no top picks.
+test("a real drafter draft parses with no raw markers left", () => {
+  assertParsesClean(readJson("./support/tender-draft.json"))
+})
+
+/**
+ * A run can legitimately have no top picks: the drafter only drafts tenders with capability
+ * fit >= 3 and deadline feasibility >= 2 (3+ days left). No picks while such a tender exists
+ * is a producer fault.
+ */
+test("the shipped snapshot has a complete draft for every pick, and picks when a tender qualifies", () => {
+  const { tenders, top_picks: picks } = readJson("../data/tenders-snapshot.json")
+  assert.ok(Array.isArray(tenders) && Array.isArray(picks), "tenders and top_picks must be arrays")
+  const qualifying = tenders.filter(
+    (t: { scores: { capability: number; deadline_feasibility: number } }) =>
+      t.scores.capability >= 3 && t.scores.deadline_feasibility >= 2,
+  )
+  if (qualifying.length > 0) assert.ok(picks.length > 0, `${qualifying.length} tenders qualify but none was drafted`)
+  for (const pick of picks) assertParsesClean(pick.draft)
 })
