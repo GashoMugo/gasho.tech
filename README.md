@@ -71,7 +71,6 @@ gashotech-next/
 │   └── navigation.ts
 ├── lib/                     # Utilities
 │   ├── utils.ts             # cn() helper
-│   ├── email.ts             # Resend integration
 │   └── validations.ts       # Zod schemas
 └── public/
     └── images/              # Static images
@@ -91,8 +90,7 @@ gashotech-next/
 | `/terms` | Terms of Service | Static |
 | `/privacy` | Privacy Policy | Static |
 | `/profile` | Company Profile | Static |
-| `/api/contact` | Contact form endpoint | Dynamic |
-| `/api/subscribe` | Newsletter endpoint | Dynamic |
+| `/contact` | Phone, email and contact form | Static |
 
 ## Features
 
@@ -129,8 +127,6 @@ gashotech-next/
 ```
 NEXT_PUBLIC_GA_ID=G-C1V1G33QVD
 NEXT_PUBLIC_FB_PIXEL_ID=1479801696585443
-RESEND_API_KEY=your_resend_api_key
-CONTACT_EMAIL=contact@gashotech.com
 ```
 
 Vercel auto-detects Next.js — no configuration needed.

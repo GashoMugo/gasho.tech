@@ -13,6 +13,12 @@ export const socialLinks: SocialLink[] = [
   { name: "TikTok", url: "https://www.tiktok.com/@gashotech", icon: "tiktok" },
 ]
 
+/**
+ * The number that is on WhatsApp: international format, digits only, no "+" (2547XXXXXXXX).
+ * Leave empty until the owner confirms it. While it is empty no WhatsApp button is shown.
+ */
+export const WHATSAPP_NUMBER: string = ""
+
 export const contactInfo = {
   location: "Nairobi, Kenya",
   phones: ["+254 792329179", "+254 788467652"],

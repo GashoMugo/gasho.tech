@@ -1,13 +1,21 @@
 "use client"
 
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { SocialIcons } from "@/components/social-icons";
 import { FadeIn } from "@/components/effects/fade-in";
+import { WHATSAPP_NUMBER, contactInfo } from "@/data/social-links";
+import { telHref, whatsappHref } from "@/lib/contact-links";
 
 const CosmicCanvas = dynamic(
   () => import("@/components/effects/cosmic-canvas").then((mod) => mod.CosmicCanvas),
   { ssr: false }
 );
+
+const actionClass =
+  "w-full max-w-xs rounded-lg px-8 py-3 text-sm font-semibold tracking-wide shadow-md transition-all duration-300 hover:shadow-lg sm:w-auto";
+
+const whatsapp = whatsappHref(WHATSAPP_NUMBER);
 
 export default function Hero() {
   return (
@@ -40,30 +48,20 @@ export default function Hero() {
             THE BEST EXPERIENCE WITH ICT
           </p>
 
-          {/* Subscribe form — properly proportioned input + button */}
-          <form
-            action="https://formsubmit.io/send/contact@gashotech.com"
-            method="POST"
-            className="mx-auto flex w-full max-w-xl flex-col items-center gap-4 sm:flex-row sm:items-stretch"
-          >
-            <input type="hidden" name="_redirect" value="https://gashotech.com/thank-you" />
-            <input type="hidden" name="_subject" value="gashotech website leads" />
-
-            <input
-              type="email"
-              name="emailadr"
-              placeholder="Enter your email"
-              required
-              className="w-full flex-1 rounded-md border border-gray-300 bg-white px-4 py-2.5 text-gray-700 placeholder-gray-400 focus:border-[#1abc9c] focus:outline-none focus:ring-1 focus:ring-[#1abc9c] transition-all duration-300 text-sm"
-            />
-
-            <button
-              type="submit"
-              className="w-auto rounded-lg px-8 py-2.5 font-semibold text-sm tracking-wide transition-all duration-300 bg-[#094d3e] dark:bg-[#555555] text-white hover:bg-[#06382d] dark:hover:bg-[#666666] hover:shadow-lg hover:scale-[1.02] active:scale-[0.98] border-2 border-white/30 dark:border-[#555555] shadow-md"
-            >
-              Subscribe
-            </button>
-          </form>
+          {/* Quick ways to enquire */}
+          <div className="mx-auto flex w-full max-w-xl flex-col items-center justify-center gap-4 sm:flex-row">
+            <Link href="/contact" className={`${actionClass} bg-[#094d3e] text-white hover:bg-[#06382d] dark:bg-[#555555] dark:hover:bg-[#666666]`}>
+              Get a quote
+            </Link>
+            <a href={telHref(contactInfo.phones[0])} className={`${actionClass} bg-white text-[#094d3e] hover:bg-gray-100`}>
+              Call {contactInfo.phones[0]}
+            </a>
+            {whatsapp && (
+              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className={`${actionClass} bg-white text-[#094d3e] hover:bg-gray-100`}>
+                WhatsApp us
+              </a>
+            )}
+          </div>
         </FadeIn>
       </div>
     </section>
