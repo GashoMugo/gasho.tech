@@ -11,6 +11,7 @@ Root of the Next.js App Router. Contains route segments, server components, layo
 - `api/` — Route handlers (REST endpoints)
 - `blogs/` — Blog routes (index, post pages, admin panel, studio) over `data/blogs.json`
 - `feed.xml/` — RSS feed route
+- `imagine/` — `/imagine`, the four other home page designs (list in `data/imagine.ts`)
 - `llms.txt/` — `/llms.txt` route (LLM discovery file)
 - `privacy/` — Privacy policy page
 - `profile/` — Founder profile page
@@ -27,6 +28,7 @@ Root of the Next.js App Router. Contains route segments, server components, layo
 - Sitemap and robots routes are dynamically generated from `data/`
 - Page-level metadata goes via `metadata` export, not `<head>`
 - Every on-site form `_redirect` URL in `components/` must resolve to a page here (`test/form-redirects.test.ts` enforces it)
+- The default theme is dark (`layout.tsx`); a stored choice of light is kept. Do not restyle the existing pages without the owner asking: they prefer the current design.
 - Site deployment: Vercel. Git author must be `GashoMugo <denismugo101@gmail.com>` or Vercel deploys will fail.
 
 ## Child DOX Index

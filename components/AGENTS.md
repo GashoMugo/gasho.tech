@@ -14,6 +14,7 @@ Reusable React components used across routes. Organised by domain (analytics, la
 - `projects/` — Projects showcase card + link row (see the Local Contracts below)
 - `analytics/` — Tracking and analytics components
 - `effects/` — Visual effects (mouse trail, background animations)
+- `imagine/` — The "Surprise me" button on `/imagine`
 - `chat-widget.tsx` / `chat-widget-wrapper.tsx` — Embedded chat widget
 
 ## Local Contracts

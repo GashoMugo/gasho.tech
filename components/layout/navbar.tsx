@@ -61,11 +61,13 @@ export function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50">
       <nav
         className={cn(
-          "flex items-center justify-between px-4 md:px-8 transition-all duration-300",
+          "flex items-center justify-between px-4 lg:px-8 transition-all duration-300",
+          // Seven items: tighter between 768 and 1279 px so they stay on one line.
+          "tracking-[1px] lg:tracking-[2px] xl:tracking-[4px]",
           "bg-[#1abc9c] dark:bg-[#1a1a1a] dark:shadow-md",
           isScrolled && "shadow-md"
         )}
-        style={{ fontFamily: "Montserrat, sans-serif", letterSpacing: "4px", fontSize: "12px" }}
+        style={{ fontFamily: "Montserrat, sans-serif", fontSize: "12px" }}
       >
         <Link
           href="/"
@@ -88,7 +90,7 @@ export function Navbar() {
                         href={link.href}
                         onClick={(e) => handleAnchorClick(e, link.href)}
                         className={cn(
-                          "group inline-flex h-10 w-max items-center justify-center px-4 py-2",
+                          "group inline-flex h-10 w-max items-center justify-center px-2 lg:px-3 xl:px-4 py-2",
                           "text-white hover:text-[#1abc9c] hover:bg-white transition-colors rounded-md",
                           "font-medium cursor-pointer"
                         )}
@@ -99,7 +101,7 @@ export function Navbar() {
                       <NavigationMenuLink
                         href={link.href}
                         className={cn(
-                          "group inline-flex h-10 w-max items-center justify-center px-4 py-2",
+                          "group inline-flex h-10 w-max items-center justify-center px-2 lg:px-3 xl:px-4 py-2",
                           "text-white hover:text-[#1abc9c] hover:bg-white transition-colors rounded-md",
                           "font-medium"
                         )}

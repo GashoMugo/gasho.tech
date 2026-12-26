@@ -94,5 +94,5 @@ Default section order:
 - [data/](./data/AGENTS.md) — Static content data (blogs, services, testimonials)
 - [lib/](./lib/AGENTS.md) — Shared library code (auth, API clients, utils)
 - [images/](./images/AGENTS.md) — Static site images
-- [public/](./public/AGENTS.md) — Public static assets
+- [public/](./public/AGENTS.md) — Public static assets, including the designs on `/imagine`
 - [MyProfile/](./MyProfile/AGENTS.md) — Founder profile page (legacy HTML+CSS+JS)
