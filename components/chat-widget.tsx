@@ -29,6 +29,7 @@ export default function ChatWidget() {
   const [messages, setMessages] = useState<Message[]>([])
   const [input, setInput] = useState("")
   const [typing, setTyping] = useState(false)
+  const [announcement, setAnnouncement] = useState<{ id: number; reply: ChatReply } | null>(null)
   const listRef = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLInputElement>(null)
   const widgetRef = useRef<HTMLDivElement>(null)
@@ -39,6 +40,7 @@ export default function ChatWidget() {
   const add = useCallback((sender: Message["sender"], reply: ChatReply) => {
     const id = nextId.current++
     setMessages((prev) => [...prev, { id, sender, reply, time: getTime() }])
+    if (sender === "bot") setAnnouncement({ id, reply })
   }, [])
 
   // The chat button only exists while the window is closed, so focus it after the next render.
@@ -48,6 +50,12 @@ export default function ChatWidget() {
   }, [])
 
   useEffect(() => () => clearTimeout(replyTimer.current), [])
+
+  // Closing forgets what was read out, so reopening reads only a reply that came in meanwhile.
+  useEffect(() => {
+    if (!isOpen) return
+    return () => setAnnouncement(null)
+  }, [isOpen])
 
   // Scrolls the message list only, so the page behind the widget never moves.
   useEffect(() => {
@@ -96,13 +104,25 @@ export default function ChatWidget() {
 
   return (
     <div ref={widgetRef} className="fixed bottom-6 right-6 z-[10000]">
+      {/* Screen readers only announce changes to a live region that already exists, so this stays mounted. */}
+      <div aria-live="polite" className="sr-only">
+        {isOpen && announcement && (
+          <div key={announcement.id}>
+            <p>Assistant: {announcement.reply.title}</p>
+            <p>{announcement.reply.text}</p>
+            {announcement.reply.bullets?.map((bullet) => <p key={bullet}>{bullet}</p>)}
+            {announcement.reply.links && <p>Links: {announcement.reply.links.map(({ label }) => label).join(", ")}</p>}
+          </div>
+        )}
+      </div>
+
       {/* Chat toggle button */}
       {!isOpen && (
         <button
           ref={toggleRef}
           type="button"
           onClick={open}
-          className="relative w-14 h-14 rounded-full bg-gradient-to-br from-[#1abc9c] to-[#16a085] text-white flex items-center justify-center cursor-pointer
+          className="relative w-14 h-14 rounded-full bg-gradient-to-br from-[#0e7c67] to-[#0b6b57] text-white flex items-center justify-center cursor-pointer
             shadow-lg shadow-[#1abc9c]/25 hover:shadow-xl hover:shadow-[#1abc9c]/40 hover:scale-110 active:scale-95
             transition-all duration-300 ease-out group"
           aria-label="Open chat"
@@ -150,7 +170,7 @@ export default function ChatWidget() {
           </div>
 
           {/* Messages */}
-          <div ref={listRef} aria-live="polite" className="flex-1 overflow-y-auto p-4 space-y-3 bg-gray-50/80 dark:bg-[#141414]">
+          <div ref={listRef} className="flex-1 overflow-y-auto p-4 space-y-3 bg-gray-50/80 dark:bg-[#141414]">
             {messages.map(({ id, sender, reply, time }) => (
               <div key={id} className={`flex gap-2 ${sender === "bot" ? "" : "flex-row-reverse"}`}>
                 {/* Avatar */}
@@ -231,13 +251,13 @@ export default function ChatWidget() {
 
           {/* Suggestions, only next to the welcome message */}
           {messages.length <= 1 && !typing && (
-            <div className="px-4 pb-2 pt-1 flex flex-wrap gap-1.5 border-t border-gray-100 dark:border-gray-800">
+            <div className="px-4 pb-2 pt-1 flex flex-wrap gap-1.5 shrink-0 [@media(max-height:500px)]:flex-nowrap [@media(max-height:500px)]:overflow-x-auto border-t border-gray-100 dark:border-gray-800">
               {CHAT_SUGGESTIONS.map((suggestion) => (
                 <button
                   key={suggestion}
                   type="button"
                   onClick={() => send(suggestion)}
-                  className="text-xs px-3 py-1.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-[#1abc9c] hover:text-white dark:hover:bg-[#1abc9c] dark:hover:text-white transition-colors border border-gray-200 dark:border-gray-700"
+                  className="shrink-0 text-xs px-3 py-1.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-[#0e7c67] hover:text-white dark:hover:bg-[#0e7c67] dark:hover:text-white transition-colors border border-gray-200 dark:border-gray-700"
                 >
                   {suggestion}
                 </button>
@@ -267,7 +287,7 @@ export default function ChatWidget() {
               <button
                 type="submit"
                 disabled={!input.trim() || typing}
-                className="w-10 h-10 rounded-full bg-[#1abc9c] hover:bg-[#16a085] hover:scale-110 active:scale-95 disabled:bg-gray-300 dark:disabled:bg-gray-700 text-white flex items-center justify-center transition-all duration-200 shrink-0 disabled:cursor-not-allowed disabled:hover:scale-100"
+                className="w-10 h-10 rounded-full bg-[#0e7c67] hover:bg-[#0b6b57] hover:scale-110 active:scale-95 disabled:bg-gray-300 dark:disabled:bg-gray-700 text-white flex items-center justify-center transition-all duration-200 shrink-0 disabled:cursor-not-allowed disabled:hover:scale-100"
                 aria-label="Send message"
               >
                 <Send className="w-4 h-4" />
