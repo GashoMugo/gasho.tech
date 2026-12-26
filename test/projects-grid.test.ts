@@ -48,19 +48,20 @@ test("the open-source tools present as previews and stay out of the sitemap and 
   }
 })
 
-test("the tools' cards link only to their public repos; the detail page adds the README", () => {
+test("the tools' cards show the video before GitHub; the detail page adds the README", () => {
   for (const slug of TOOLS) {
     const project = getProject(slug)
     assert.ok(project)
     const repo = `https://github.com/GashoMugo/${slug}`
+    const video = `https://gashotech.com/videos/${slug}.mp4`
     assert.deepEqual(
       projectLinks(project, CARD_LINK_KINDS).map((link) => [link.kind, link.href]),
-      [["repo", repo]],
-      `${slug}: no live demo or video yet, so the card shows the GitHub link alone`,
+      [["video", video], ["repo", repo]],
     )
     assert.deepEqual(
       projectLinks(project).map((link) => [link.kind, link.href]),
       [
+        ["video", video],
         ["repo", repo],
         ["readme", `${repo}/blob/main/README.md`],
       ],

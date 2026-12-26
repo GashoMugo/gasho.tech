@@ -198,6 +198,15 @@ test("a slot label can be overridden, and the override reaches the accessible na
   assert.match(links[0].ariaLabel, /Tender dashboard/, "aria-label must contain the visible label")
 })
 
+test("Tender and ICDL previews link to their own explainers", () => {
+  for (const slug of ["tender-rfq-finder", "icdl-revision-app"]) {
+    const project = projects.find((entry) => entry.slug === slug)
+    assert.ok(project, slug)
+    const video = projectLinks(project).find((link) => link.kind === "video")
+    assert.equal(video?.href, `https://gashotech.com/videos/${slug}.mp4`)
+  }
+})
+
 test("the tender dashboard is labelled for what it is, not 'Live demo'", () => {
   const tender = projects.find((project) => project.slug === "tender-rfq-finder")
   assert.ok(tender, "tender-rfq-finder must exist in the shipped data")
