@@ -200,7 +200,7 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
 
         <div
-          className="max-w-none"
+          className="max-w-none break-words [&_a]:underline [&_a]:underline-offset-2 [&_a]:text-[#0f7a65] dark:[&_a]:text-[#1abc9c]"
           dangerouslySetInnerHTML={{ __html: formatContent(bodyWithoutRepeatedTitle(post)) }}
         />
 

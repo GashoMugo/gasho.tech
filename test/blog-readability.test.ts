@@ -16,8 +16,9 @@ test("a table has a header row and separate cells", () => {
   assert.doesNotMatch(html, /\|/)
 })
 
-test("links are underlined", () => {
-  assert.match(renderMarkdown("See [our services](/services)."), /<a [^>]*class="underline[^"]*">our services<\/a>/)
+test("links in a post body are underlined", () => {
+  const page = readFileSync(new URL("../app/blogs/[slug]/page.tsx", import.meta.url), "utf8")
+  assert.match(page, /\[&_a\]:underline/)
 })
 
 test("a first heading that repeats the title is left out of the body", () => {

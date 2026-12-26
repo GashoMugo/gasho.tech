@@ -323,7 +323,7 @@ export function renderMarkdown(md: string): string {
   html = html.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match, text: string, href: string) => {
     const safe = safeLinkHref(href)
     if (!safe) return match
-    return `<a href="${safe}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 break-words text-[#0f7a65] dark:text-[#1abc9c]">${text}</a>`
+    return `<a href="${safe}" target="_blank" rel="noopener noreferrer">${text}</a>`
   })
 
   // Code blocks
