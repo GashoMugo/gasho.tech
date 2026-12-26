@@ -6,7 +6,7 @@ import type { BlogPost } from "@/lib/blogs"
 import { renderMarkdown } from "@/lib/studio-api"
 import { safeJsonLd } from "@/lib/escape"
 import { BlogUnavailable } from "@/components/blogs/blog-unavailable"
-import { authorFor, descriptionFor, heroPath, heroUrl } from "@/lib/blog-display"
+import { authorFor, bodyWithoutRepeatedTitle, descriptionFor, heroPath, heroUrl, pageTitleFor } from "@/lib/blog-display"
 import { Calendar, Tag, ArrowLeft } from "lucide-react"
 
 interface Props {
@@ -69,7 +69,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = descriptionFor(post)
 
   return {
-    title: post.title,
+    title: pageTitleFor(post),
     description,
     alternates: {
       canonical: `https://gashotech.com/blogs/${post.slug}`,
@@ -201,7 +201,7 @@ export default async function BlogPostPage({ params }: Props) {
 
         <div
           className="max-w-none"
-          dangerouslySetInnerHTML={{ __html: formatContent(post.content) }}
+          dangerouslySetInnerHTML={{ __html: formatContent(bodyWithoutRepeatedTitle(post)) }}
         />
 
         <div className="mt-12 p-8 bg-grey rounded-2xl text-center">

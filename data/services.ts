@@ -38,7 +38,7 @@ export const services: Service[] = [
       "Custom AI systems — NLP, machine learning, computer vision, and generative AI, built by our Nairobi team for businesses across East Africa.",
     icon: Cog,
     slug: "ai",
-    seoTitle: "AI Consulting Kenya — Custom AI Agents, ML & NLP for Business",
+    seoTitle: "AI Consulting in Kenya for Business",
     seoKeywords: [
       "AI consulting Kenya",
       "AI consulting company Nairobi",
@@ -78,7 +78,7 @@ export const services: Service[] = [
       "RPA, workflow orchestration, and cloud automation that cuts costs and boosts productivity.",
     icon: RefreshCw,
     slug: "automation",
-    seoTitle: "AI Automation Agency Kenya — RPA, Workflow & M-Pesa Integrations",
+    seoTitle: "AI Automation Agency in Kenya",
     seoKeywords: [
       "AI automation agency Kenya",
       "business automation Kenya",
@@ -118,7 +118,7 @@ export const services: Service[] = [
       "SOC, EDR, MDR, AI-driven threat detection, vulnerability management, and 24/7 monitoring to protect your business.",
     icon: Lock,
     slug: "cybersecurity",
-    seoTitle: "Cybersecurity Company in Kenya — SOC, EDR & MDR Services",
+    seoTitle: "Cybersecurity Company in Kenya",
     seoKeywords: [
       "cybersecurity company Kenya",
       "SOC Nairobi",
@@ -158,7 +158,7 @@ export const services: Service[] = [
       "Cloud solutions, infrastructure management, custom software, IT consulting, and technical support.",
     icon: Cloud,
     slug: "ict",
-    seoTitle: "ICT Services in Nairobi — Cloud, Infrastructure & IT Consulting",
+    seoTitle: "ICT Services in Nairobi: Cloud and IT Consulting",
     seoKeywords: [
       "ICT services Nairobi",
       "IT consulting Kenya",
@@ -190,7 +190,7 @@ export const services: Service[] = [
     icon: PenTool,
     slug: "blog-studio",
     internal: true,
-    seoTitle: "Blog Content Studio — AI Blog Research, Writing & Images",
+    seoTitle: "Blog Content Studio: AI Research and Writing",
     seoKeywords: [
       "AI blog writer",
       "blog content studio",
@@ -215,7 +215,7 @@ export const services: Service[] = [
       "AI agent setup for businesses: we deploy Hermes, Claude, Codex, and DeepSeek agent harnesses, wire them into your daily workflows, and train your team to run them. Ongoing support after launch.",
     icon: Bot,
     slug: "agents",
-    seoTitle: "AI Agent Setup for Business - Deploy Working AI Agents",
+    seoTitle: "AI Agent Setup for Business in Kenya",
     seoKeywords: [
       "AI agent setup Kenya",
       "AI agents for business",

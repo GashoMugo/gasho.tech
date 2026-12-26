@@ -8,6 +8,7 @@
 export interface BlogPostShape {
   slug: string
   title: string
+  searchTitle?: string
   excerpt: string
   content: string
   author: string
