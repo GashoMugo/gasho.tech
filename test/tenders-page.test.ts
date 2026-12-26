@@ -111,3 +111,16 @@ test("drafting notes and placeholder pricing are not on the public page", () => 
   assert.ok(!html.includes("TODO"), "drafting note or placeholder row on the page")
   assert.ok(!/pricing placeholder|Total bid sum|Unit price/i.test(html), "placeholder pricing on the page")
 })
+
+test("a services notice with no keyword match is not listed as a match", () => {
+  const html = render({ tenders: [tender("Network switches", { capability: 2 }), tender("Street cleaning", { capability: 1 })] })
+  assert.ok(html.includes("Network switches"))
+  assert.ok(!html.includes("Street cleaning"), "a capability-1 tender is still listed")
+  assert.ok(!html.includes("match at least one ICT"))
+})
+
+test("a run where no tender reaches capability 2 says so, not that they closed", () => {
+  const html = render({ tenders: [tender("Driving lessons", { capability: 1 })] })
+  assert.match(html, /No tender in this run mentions an ICT or consultancy keyword/)
+  assert.ok(!html.includes("has closed"))
+})

@@ -51,9 +51,9 @@ export default function TendersPage() {
 
   const renderedAt = now.toISOString()
   const topPicks: TopPick[] = state === "ready" ? snapshot.top_picks.slice(0, 3) : []
-  // Capability 0 means nothing in the notice matches what an ICT team can deliver.
+  // Capability 2+ means the notice mentions a scored keyword. 1 is only "a services notice".
   const ranked: TenderRecord[] =
-    state === "ready" ? snapshot.tenders.filter((t) => t.scores.capability > 0).slice(0, 50) : []
+    state === "ready" ? snapshot.tenders.filter((t) => t.scores.capability >= 2).slice(0, 50) : []
   const scored = state === "ready" ? snapshot.totals.scored : 0
   const workingSources = state === "ready" ? snapshot.source_health.filter((s) => s.records > 0) : []
 
@@ -183,9 +183,11 @@ export default function TendersPage() {
               <section id="ranked-tenders" className="scroll-offset mb-14">
                 <h2 className="text-2xl font-bold mb-2">Ranked tenders</h2>
                 <p className="text-muted-foreground mb-6 max-w-3xl leading-relaxed">
-                  The highest-ranked open tenders in this run that match at least one ICT
-                  capability; the rest are left out, so rank numbers can skip. Filter by
-                  sector and buyer level, or narrow to what&apos;s closing soon. The five dim columns
+                  The highest-ranked open tenders in this run whose notice mentions at least one
+                  ICT or consultancy keyword, such as software, network or system; the rest are
+                  left out, so rank numbers can skip. A keyword match is only a first filter, so
+                  read the notice before judging fit. Filter by sector and buyer level, or narrow
+                  to what&apos;s closing soon. The five dim columns
                   are the individual axis scores (0–5 each); the deadline column colours the
                   time left — red within 3 days, amber within 7, green beyond.
                 </p>

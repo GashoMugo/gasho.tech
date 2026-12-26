@@ -145,8 +145,9 @@ export default function TenderExplorer({
   if (tenders.length === 0) {
     return (
       <p className="bg-card border border-border/50 rounded-xl p-6 text-muted-foreground max-w-3xl leading-relaxed">
-        No open tenders to show. Those from the last refresh have closed or did not match an
-        ICT capability.
+        {allTenders.length === 0
+          ? "No tender in this run mentions an ICT or consultancy keyword, so none is listed here. Check tenders.go.ke for the full list."
+          : "No open tenders to show. Every tender listed at the last refresh has closed."}
       </p>
     )
   }
