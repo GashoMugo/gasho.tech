@@ -331,24 +331,22 @@ export function renderMarkdown(md: string): string {
   html = html.replace(/`(.+?)`/g, '<code>$1</code>')
 
   // Tables
-  html = html.replace(/^\|(.+)\|$/gm, (match: string) => {
-    // Check if it's a header separator row (|---|)
-    if (/^\|[\s-:]+\|$/.test(match)) return match // skip separator rows, they'll be handled below
-    const cells = match.split('|').filter((_, i, arr) => i > 0 && i < arr.length - 1 || (arr.length > 2 && i === arr.length - 1))
-      .map(c => c.trim())
-    if (cells.length === 0) return match
-    return `<td>${cells.join('</td><td>')}</td>`
+  html = html.replace(/(?:^\|.+\|[ \t]*(?:\n|$))+/gm, (block: string) => {
+    const isRule = (r?: string) => r !== undefined && /^\|[\s:|-]+\|\s*$/.test(r)
+    const lines = block.trim().split('\n')
+    const hasHeader = isRule(lines[1])
+    const rows = lines.filter((r) => !isRule(r))
+      .map((r) => r.trim().slice(1, -1).split('|').map((c) => c.trim()))
+    const row = (cells: string[], tag: string) => '<tr>' + cells.map((c) => `<${tag} class="border border-border px-3 py-2 text-sm text-left">${c}</${tag}>`).join('') + '</tr>'
+    return '<table class="w-full border-collapse my-4">' + rows.map((r, i) => row(r, hasHeader && i === 0 ? 'th' : 'td')).join('') + '</table>\n'
   })
-  // Wrap consecutive <td> rows in <tr> and then <table>
-  html = html.replace(/((?:<td>.*?<\/td>\n?)+)/g, '<tr>$1</tr>')
-  html = html.replace(/((?:<tr>.*?<\/tr>\n?)+)/g, '<table class="w-full border-collapse border border-border my-4">$1</table>')
-  // Style table cells
-  html = html.replace(/<td>/g, '<td class="border border-border px-3 py-2 text-sm">')
+
+  // Horizontal rules
+  html = html.replace(/^-{3,}$/gm, '<hr class="my-6 border-border">')
 
   // Lists
-  html = html.replace(/^- (.+)$/gm, '<li>$1</li>')
-  html = html.replace(/^(\d+)\. (.+)$/gm, '<li>$2</li>')
-  html = html.replace(/(<li>.*<\/li>\n?)+/g, '<ul>$&</ul>')
+  html = html.replace(/(?:^- .+(?:\n|$))+/gm, (m: string) => '<ul class="list-disc pl-6 space-y-2">' + m.trim().split('\n').map((l) => `<li>${l.slice(2)}</li>`).join('') + '</ul>\n')
+  html = html.replace(/(?:^\d+\. .+(?:\n|$))+/gm, (m: string) => `<ol start="${parseInt(m, 10)}" class="list-decimal pl-6 space-y-2">` + m.trim().split('\n').map((l) => `<li>${l.replace(/^\d+\. /, '')}</li>`).join('') + '</ol>\n')
 
   // Line breaks
   html = html.replace(/\n\n/g, '<br><br>')

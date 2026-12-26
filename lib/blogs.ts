@@ -10,6 +10,8 @@
 export interface BlogPost {
   slug: string
   title: string
+  /** Optional short title for search results. The page heading stays `title`. */
+  searchTitle?: string
   excerpt: string
   content: string
   author: string

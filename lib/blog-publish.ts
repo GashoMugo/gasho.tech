@@ -191,6 +191,7 @@ export function upsertPost(posts: readonly BlogPost[], post: BlogPost): BlogPost
     ...post,
     tags: post.tags ?? existing.tags,
     readTime: post.readTime ?? existing.readTime,
+    ...(existing.searchTitle && !post.searchTitle ? { searchTitle: existing.searchTitle } : {}),
   }
   return merged
 }
