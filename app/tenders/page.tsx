@@ -99,7 +99,7 @@ export default function TendersPage() {
           can actually win, with a first-draft response ready for the top picks.
         </p>
         <div className="mt-4 flex justify-center">
-          {state === "ready" && snapshot ? (
+          {snapshot ? (
             <RelativeTime iso={snapshot.generated_at} />
           ) : (
             <p className="text-sm text-white/80">First refresh pending</p>
@@ -131,7 +131,26 @@ export default function TendersPage() {
 
       <div className="bg-grey py-12">
         <div className="container mx-auto px-4 max-w-6xl">
-          {state === "pending" ? (
+          {state === "empty" ? (
+            /* ── The last run read nothing ── */
+            <div className="text-center bg-card border border-border/50 rounded-xl p-12 max-w-2xl mx-auto mb-14">
+              <Radio className="w-8 h-8 text-[#1abc9c] mx-auto mb-4" />
+              <h2 className="text-xl font-semibold mb-3">No tenders in the latest run</h2>
+              <p className="text-muted-foreground max-w-xl mx-auto leading-relaxed">
+                The last refresh could not get any tenders, so there is nothing to rank right
+                now. This does not mean there are no open tenders: check{" "}
+                <a
+                  href="https://tenders.go.ke/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#1abc9c] hover:text-[#16a085] font-medium"
+                >
+                  tenders.go.ke
+                </a>{" "}
+                directly.
+              </p>
+            </div>
+          ) : state === "pending" ? (
             /* ── First-refresh-pending state (missing snapshot file or empty run) ── */
             <div className="text-center bg-card border border-border/50 rounded-xl p-12 max-w-2xl mx-auto">
               <Radio className="w-8 h-8 text-[#1abc9c] mx-auto mb-4" />
@@ -153,11 +172,20 @@ export default function TendersPage() {
               {/* ── Top picks ─────────────────────────────────────────────────── */}
               <section id="top-picks" className="scroll-offset mb-14">
                 <h2 className="text-2xl font-bold mb-2">Top picks</h2>
-                <p className="text-muted-foreground mb-6 max-w-3xl leading-relaxed">
-                  The three highest-scoring tenders in this run. Each one comes with a
-                  first-draft bid response — open the sections to see the company profile,
-                  capability mapping, compliance checklist and pricing placeholder.
-                </p>
+                {topPicks.length === 0 ? (
+                  <p className="bg-card border border-border/50 rounded-xl p-6 text-muted-foreground max-w-3xl leading-relaxed">
+                    No top picks in this run. A tender gets a bid draft only if its capability
+                    fit is 3 or more and there are at least 3 days left to prepare, and none in
+                    this run meets both.
+                  </p>
+                ) : (
+                  <p className="text-muted-foreground mb-6 max-w-3xl leading-relaxed">
+                    The highest-scoring tenders in this run that fit and still leave time to
+                    prepare. Each one comes with a first-draft bid response — open the sections
+                    to see the company profile, capability mapping, compliance checklist and
+                    pricing placeholder.
+                  </p>
+                )}
                 <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                   {topPicks.map((pick) => (
                     <article

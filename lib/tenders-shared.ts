@@ -72,6 +72,8 @@ export interface TendersSnapshot {
 
 export type SnapshotLoad =
   | { state: "ready"; snapshot: TendersSnapshot }
+  /** The pipeline ran but read no tenders (every source down or empty). */
+  | { state: "empty"; snapshot: TendersSnapshot }
   | { state: "pending"; snapshot: null }
 
 /* ── Display helpers (shared by server render and the client clock) ─────────────── */
