@@ -17,6 +17,8 @@ mkdirSync(join(workdir, "data"))
 process.chdir(workdir) // the loader reads data/tenders-snapshot.json from the cwd
 const { default: TendersPage } = await import("../app/tenders/page.tsx")
 
+const { getProject } = await import("../data/projects.ts")
+
 const DAY = 86_400_000
 /** "YYYY-MM-DD HH:MM" in East Africa Time, `days` from now. */
 const eat = (days: number) =>
@@ -123,4 +125,8 @@ test("a run where no tender reaches capability 2 says so, not that they closed",
   const html = render({ tenders: [tender("Driving lessons", { capability: 1 })] })
   assert.match(html, /No tender in this run mentions an ICT or consultancy keyword/)
   assert.ok(!html.includes("has closed"))
+})
+
+test("the project page does not advertise a pricing section", () => {
+  assert.doesNotMatch(getProject("tender-rfq-finder")!.workflow!, /pricing/i)
 })

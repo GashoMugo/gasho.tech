@@ -595,7 +595,7 @@ export const projects: Project[] = [
       "credibility, value attractiveness and competition. Deterministic rubric — same input, " +
       "same scores, and every number traces back to a real source URL.\n" +
       "3. Flag the top picks and write a first-draft bid response for each: company profile, " +
-      "capability mapping to the tender's requirements, compliance checklist, pricing placeholder.\n" +
+      "capability mapping to the tender's requirements and a compliance checklist.\n" +
       "4. Ship one ranked report, deadline-aware and ready to work from.",
     agentArchitecture: {
       models: ["Deterministic Python pipeline — no model in the scoring path"],
