@@ -20,6 +20,17 @@ test("every page shows the chat widget", () => {
   assert.doesNotMatch(read("components/chat-widget.tsx"), /dangerouslySetInnerHTML=/)
 })
 
+test("the chat announces replies and keeps its contrast and short-screen layout", () => {
+  const widget = read("components/chat-widget.tsx")
+  // The live region sits outside the closed/open branches.
+  assert.ok(widget.indexOf('aria-live="polite"') < widget.indexOf("{!isOpen && ("))
+  assert.equal(widget.match(/aria-live=/g)?.length, 1)
+  assert.match(widget, /Links: \{announcement\.reply\.links/)
+  assert.match(widget, /if \(!isOpen\) return\s+return \(\) => setAnnouncement\(null\)/)
+  assert.doesNotMatch(widget, /(hover:bg|from)-\[#1abc9c\](?!\/)|bg-\[#1abc9c\] hover:bg/)
+  assert.match(widget, /max-height:500px\)\]:flex-nowrap/)
+})
+
 test("chat questions get the matching answer", async () => {
   const { getChatReply, CHAT_SUGGESTIONS } = await import("../lib/chat-replies.ts")
   const title = (question: string) => getChatReply(question).title
