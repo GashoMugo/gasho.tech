@@ -12,7 +12,7 @@ export function Footer() {
   }
 
   return (
-    <footer className="container-fluid text-center py-8 bg-white dark:bg-[#1a1a1a] dark:shadow-inner border-t border-border/50">
+    <footer className="container-fluid text-center py-8 bg-white dark:bg-[#1a1a1a] dark:shadow-inner border-t border-border/50 pb-24 md:pb-8">
       <button
         onClick={scrollToTop}
         className="mb-4 inline-flex items-center justify-center w-10 h-10 text-[#1abc9c] hover:text-[#16a085] transition-colors cursor-pointer bg-transparent border-none"

@@ -1,7 +1,12 @@
+"use client"
+
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { MessageSquare } from "lucide-react"
 
+/** Hidden on /contact: it would link to the page it is on and cover the form on phones. */
 export function ContactButton() {
+  if (usePathname() === "/contact") return null
   return (
     <Link
       href="/contact"

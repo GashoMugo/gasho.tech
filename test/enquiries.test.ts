@@ -80,3 +80,8 @@ test("the unused form routes and mail helper are gone", () => {
 test("the unused chat route is gone", () => {
   assert.equal(exists("app/api/chat/route.ts"), false)
 })
+
+test("the floating contact button stays off the contact page and clear of the footer", () => {
+  assert.match(read("components/contact-button.tsx"), /usePathname\(\) === "\/contact"\) return null/)
+  assert.match(read("components/layout/footer.tsx"), /<footer[^>]*\bpb-24\b/)
+})
