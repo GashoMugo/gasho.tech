@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { CircleCheck } from "lucide-react"
 
-// Landing page for the hero subscribe form: formsubmit.io redirects here after a
+// Landing page for the footer subscribe form: formsubmit.io redirects here after a
 // successful submission (components/sections/hero.tsx `_redirect`).
 export const metadata: Metadata = {
   title: "Thank You",

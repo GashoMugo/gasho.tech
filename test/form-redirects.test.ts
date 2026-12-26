@@ -8,8 +8,8 @@ import { CONTACT_ANCHOR, DEFAULT_CONTACT_REDIRECT, contactRedirectUrl } from "..
 
 /**
  * Forms on the site post to formsubmit.io, which sends the visitor to the form's `_redirect`
- * URL afterwards. The hero form pointed at /thank-you before that route existed, so every
- * subscriber landed on a 404 (issue #83). There are three such forms: hero subscribe, contact
+ * URL afterwards. The subscribe form (then in the hero) pointed at /thank-you before that route existed, so every
+ * subscriber landed on a 404 (issue #83). There are three such forms: footer subscribe, contact
  * (JSX `value={redirectUrl}`, default in lib/contact-form.ts) and /review.
  *
  * Every `_redirect` target must resolve to a real App Router page. The scan reads the source
@@ -25,8 +25,8 @@ const SCANNED_DIRS = ["app", "components"]
 /** Every formsubmit.io form on the site: file -> number of forms (each needs one `_redirect`). */
 const FORMS: Record<string, number> = {
   "components/sections/contact.tsx": 1,
-  "components/sections/hero.tsx": 1,
   "components/sections/review-form.tsx": 1,
+  "components/sections/subscribe-form.tsx": 1,
 }
 
 /** Total forms the scan must find, so a form the regexes stop recognising fails loudly. */
@@ -41,7 +41,11 @@ const EXPRESSION_REDIRECTS: Record<string, { expression: string; source: RegExp;
     expression: "redirectUrl",
     // Server render / no-JavaScript default, then the on-mount value (lib/contact-form.ts).
     source: /useState\(DEFAULT_CONTACT_REDIRECT\)/,
-    urls: [DEFAULT_CONTACT_REDIRECT, contactRedirectUrl("https://gashotech.com/")],
+    urls: [
+      DEFAULT_CONTACT_REDIRECT,
+      contactRedirectUrl("https://gashotech.com/"),
+      contactRedirectUrl("https://gashotech.com/contact"),
+    ],
   },
 }
 
@@ -127,9 +131,10 @@ test("the scan finds exactly the expected number of forms and _redirect fields",
   )
 })
 
-test("the hero subscribe form still redirects to /thank-you", () => {
-  const hero = redirectFields().filter(({ file }) => file === "components/sections/hero.tsx")
-  assert.deepEqual(hero, [{ file: "components/sections/hero.tsx", literal: "https://gashotech.com/thank-you" }])
+test("the subscribe form still redirects to /thank-you", () => {
+  const file = "components/sections/subscribe-form.tsx"
+  const subscribe = redirectFields().filter((field) => field.file === file)
+  assert.deepEqual(subscribe, [{ file, literal: "https://gashotech.com/thank-you" }])
 })
 
 test("the /review form still redirects to /review/thanks", () => {
