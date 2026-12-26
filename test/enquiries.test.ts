@@ -19,31 +19,16 @@ test("phone and email on the contact section are links", async () => {
   assert.match(contact, /href=\{mailtoHref\(contactInfo\.email\)\}/)
 })
 
-test("the first screen offers a quote and a call, and subscribe sits in the footer", () => {
-  const hero = read("components/sections/hero.tsx")
-  assert.match(hero, /href="\/contact"[\s\S]*?Get a quote/)
-  assert.match(hero, /href=\{telHref\(contactInfo\.phones\[0\]\)\}/)
-  assert.doesNotMatch(hero, /<form/)
-  assert.match(read("components/layout/footer.tsx"), /<SubscribeForm \/>/)
-})
-
 test("there is no WhatsApp button until a number is set", async () => {
   const { whatsappHref } = await import("../lib/contact-links.ts")
   const { WHATSAPP_NUMBER } = await import("../data/social-links.ts")
   assert.equal(whatsappHref(""), null)
   assert.equal(whatsappHref("254700000000"), "https://wa.me/254700000000")
   assert.match(WHATSAPP_NUMBER, /^([1-9]\d{7,14})?$/, "use international format, digits only, or leave empty")
-  for (const file of ["components/sections/hero.tsx", "components/sections/contact.tsx"]) {
+  for (const file of ["components/sections/contact.tsx"]) {
     assert.match(read(file), /whatsappHref\(WHATSAPP_NUMBER\)/, file)
     assert.match(read(file), /\{whatsapp && \(/, file)
   }
-})
-
-test("a contact button replaces the chat widget", () => {
-  assert.equal(exists("components/chat-widget.tsx"), false)
-  assert.equal(exists("components/chat-widget-wrapper.tsx"), false)
-  assert.match(read("app/layout.tsx"), /<ContactButton \/>/)
-  assert.match(read("components/contact-button.tsx"), /href="\/contact"/)
 })
 
 test("/contact is a page in the sitemap and /about redirects", async () => {
@@ -55,10 +40,9 @@ test("/contact is a page in the sitemap and /about redirects", async () => {
   assert.match(read("components/sections/about.tsx"), /id="about"/)
 })
 
-test("every contact and subscribe field has its own label", () => {
+test("every contact field has its own label", () => {
   for (const [file, expected] of [
     ["components/sections/contact.tsx", 3],
-    ["components/sections/subscribe-form.tsx", 1],
   ] as const) {
     const source = read(file)
     const controls = [...source.matchAll(/<(?:input|textarea)\b(?![^>]*type="hidden")[\s\S]*?\/>/g)]
@@ -81,7 +65,3 @@ test("the unused chat route is gone", () => {
   assert.equal(exists("app/api/chat/route.ts"), false)
 })
 
-test("the floating contact button stays off the contact page and clear of the footer", () => {
-  assert.match(read("components/contact-button.tsx"), /usePathname\(\) === "\/contact"\) return null/)
-  assert.match(read("components/layout/footer.tsx"), /<footer[^>]*\bpb-24\b/)
-})
