@@ -45,6 +45,15 @@ test("pipe tables become header + rows, separator row dropped", () => {
   assert.deepEqual(block.rows[1][0], [{ text: "Total bid sum", bold: true }])
 })
 
+test("a '|' inside a cell does not add columns", () => {
+  const { capability_mapping } = JSON.parse(readFileSync(new URL("./support/tender-draft.json", import.meta.url), "utf8"))
+  const table = parseDraftMarkdown(capability_mapping).find((block) => block.kind === "table")
+  assert.ok(table && table.kind === "table")
+  assert.equal(table.header.length, 2)
+  for (const row of table.rows) assert.equal(row.length, 2, `row split into ${row.length} cells`)
+  assert.equal(textOf(table.rows[0][1]), "tender text matches /software|application|system|erp|database|data/")
+})
+
 test("bold is split out; an unmatched ** stays literal", () => {
   assert.deepEqual(parseInline("**GashoTech** — Nairobi"), [
     { text: "GashoTech", bold: true },
