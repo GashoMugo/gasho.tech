@@ -3,6 +3,7 @@ import Link from "next/link"
 import { ArrowLeft, ExternalLink, Radio } from "lucide-react"
 import BidDraftPanel from "@/components/tenders/bid-draft"
 import TenderExplorer from "@/components/tenders/tender-explorer"
+import HeroSummary from "@/components/tenders/hero-summary"
 import RelativeTime from "@/components/tenders/relative-time"
 import TopPicks, { LiveDeadline } from "@/components/tenders/top-picks"
 import {
@@ -62,14 +63,10 @@ export default function TendersPage() {
       {/* Hero */}
       <div className="jumbotron text-center">
         <h1 className="text-4xl md:text-5xl font-bold mb-6">Kenyan Tender Radar</h1>
-        <p className="text-lg text-white/90 max-w-3xl mx-auto">
-          {scored > 0 ? `${scored} open tenders` : "Open tenders"} from Kenya&apos;s national
-          procurement portal, scored on five plain axes and ranked, so a small bidding team
-          can see what to read first, with a first-draft response for the top picks.
-        </p>
+        <HeroSummary scored={scored} generatedAt={snapshot?.generated_at ?? null} renderedAt={renderedAt} />
         <div className="mt-4 flex justify-center">
           {snapshot ? (
-            <RelativeTime iso={snapshot.generated_at} />
+            <RelativeTime iso={snapshot.generated_at} renderedAt={renderedAt} />
           ) : (
             <p className="text-sm text-white/80">First refresh pending</p>
           )}

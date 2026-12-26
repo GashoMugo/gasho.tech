@@ -110,6 +110,13 @@ export function isOpen(deadline: string, now: Date): boolean {
   return ms === null || ms > 0
 }
 
+/** Refreshes run every 3 hours; one missed run is slack, two means the figures are old. */
+const STALE_AFTER_MS = 6 * 3_600_000
+
+export function isStale(generatedAt: string, now: Date): boolean {
+  return !(now.getTime() - new Date(generatedAt).getTime() <= STALE_AFTER_MS)
+}
+
 export type DeadlineTone = "closed" | "urgent" | "soon" | "open"
 
 /** Colour buckets for the days-left column: red ≤ 3 days, amber ≤ 7, green beyond. */

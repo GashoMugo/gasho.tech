@@ -176,3 +176,22 @@ test("the browser clock keeps ticking while the page is open", () => {
   assert.equal(cleared, 7)
   delete browser.window
 })
+
+test("a fresh page calls the tenders open and states the refresh schedule", () => {
+  const html = render()
+  assert.match(html, /300 open tenders/)
+  assert.ok(html.includes("refreshes every 3 hours</span>"))
+})
+
+test("once refreshes stop, the count and refresh wording follow the visitor's clock", () => {
+  const stale = [
+    render({ generated_at: new Date(Date.now() - 7 * DAY).toISOString() }), // old when rendered
+    visitLater(7, {}), // fresh when rendered, then cached
+  ]
+  for (const html of stale) {
+    assert.ok(!html.includes("300 open tenders"), "still calls them open")
+    assert.ok(!html.includes("refreshes every 3 hours</span>"), "still promises a refresh")
+    assert.match(html, /300 tenders read at the last refresh/)
+    assert.match(html, /a refresh is overdue/)
+  }
+})
