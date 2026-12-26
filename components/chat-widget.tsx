@@ -41,12 +41,18 @@ export default function ChatWidget() {
     setMessages((prev) => [...prev, { id, sender, reply, time: getTime() }])
   }, [])
 
+  // The chat button only exists while the window is closed, so focus it after the next render.
+  const closeAndFocus = useCallback(() => {
+    setIsOpen(false)
+    setTimeout(() => toggleRef.current?.focus(), 0)
+  }, [])
+
   useEffect(() => () => clearTimeout(replyTimer.current), [])
 
   // Scrolls the message list only, so the page behind the widget never moves.
   useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight, behavior: "smooth" })
-  }, [messages, typing])
+  }, [messages, typing, isOpen])
 
   useEffect(() => {
     if (!isOpen) return
@@ -61,9 +67,7 @@ export default function ChatWidget() {
       if (widgetRef.current && !e.composedPath().includes(widgetRef.current)) setIsOpen(false)
     }
     function onKeyDown(e: KeyboardEvent) {
-      if (e.key !== "Escape") return
-      setIsOpen(false)
-      setTimeout(() => toggleRef.current?.focus(), 0)
+      if (e.key === "Escape") closeAndFocus()
     }
     document.addEventListener("click", onClickOutside)
     document.addEventListener("keydown", onKeyDown)
@@ -71,7 +75,7 @@ export default function ChatWidget() {
       document.removeEventListener("click", onClickOutside)
       document.removeEventListener("keydown", onKeyDown)
     }
-  }, [isOpen])
+  }, [isOpen, closeAndFocus])
 
   const open = () => {
     setIsOpen(true)
@@ -123,22 +127,21 @@ export default function ChatWidget() {
           style={{ animation: "chatSlideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1)" }}
         >
           {/* Header */}
-          <div className="bg-gradient-to-r from-[#1abc9c] via-[#18b893] to-[#0e8c75] text-white px-5 py-4 flex items-center justify-between shrink-0">
+          <div className="bg-gradient-to-r from-[#0e7c67] to-[#0b6b57] text-white px-5 py-4 flex items-center justify-between shrink-0">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-sm">
                 <Sparkles className="w-4.5 h-4.5" />
               </div>
               <div>
                 <p className="font-semibold text-sm tracking-normal leading-tight">GashoTech Assistant</p>
-                <p className="text-[11px] text-white/75 flex items-center gap-1.5 mt-0.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-green-300 inline-block" />
-                  Online now
+                <p className="text-[11px] text-white mt-0.5">
+                  Automated answers
                 </p>
               </div>
             </div>
             <button
               type="button"
-              onClick={() => setIsOpen(false)}
+              onClick={closeAndFocus}
               className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors"
               aria-label="Close chat"
             >
@@ -171,6 +174,7 @@ export default function ChatWidget() {
                         : "bg-[#0e7c67] text-white rounded-2xl rounded-tr-md shadow-sm"
                     }`}
                   >
+                    <span className="sr-only">{sender === "bot" ? "Assistant: " : "You: "}</span>
                     {reply.title && <p className="font-bold mb-1.5">{reply.title}</p>}
                     <p>{reply.text}</p>
                     {reply.bullets && (
@@ -258,7 +262,7 @@ export default function ChatWidget() {
                 maxLength={300}
                 aria-label="Your question"
                 placeholder="Ask me anything..."
-                className="min-w-0 flex-1 px-4 py-2.5 rounded-full bg-gray-100 dark:bg-gray-800 border border-transparent text-sm text-gray-800 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 outline-none focus:border-[#1abc9c]/40 focus:ring-2 focus:ring-[#1abc9c]/20 transition-all duration-200"
+                className="min-w-0 flex-1 px-4 py-2.5 rounded-full bg-gray-100 dark:bg-gray-800 border border-transparent text-base sm:text-sm text-gray-800 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 outline-none focus:border-[#1abc9c]/40 focus:ring-2 focus:ring-[#1abc9c]/20 transition-all duration-200"
               />
               <button
                 type="submit"

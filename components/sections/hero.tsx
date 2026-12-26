@@ -52,10 +52,11 @@ export default function Hero() {
             <input
               type="email"
               name="emailadr"
+              autoComplete="email"
               placeholder="Enter your email"
               aria-label="Your email address, for our updates"
               required
-              className="w-full flex-1 rounded-md border border-gray-300 bg-white px-4 py-2.5 text-gray-700 placeholder-gray-400 focus:border-[#1abc9c] focus:outline-none focus:ring-1 focus:ring-[#1abc9c] transition-all duration-300 text-sm"
+              className="w-full flex-1 rounded-md border border-gray-300 bg-white px-4 py-2.5 text-gray-700 placeholder-gray-400 focus:border-[#1abc9c] focus:outline-none focus:ring-1 focus:ring-[#1abc9c] transition-all duration-300 text-base sm:text-sm"
             />
 
             <button

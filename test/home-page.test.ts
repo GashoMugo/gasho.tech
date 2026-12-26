@@ -30,6 +30,16 @@ test("chat questions get the matching answer", async () => {
   assert.equal(title("what is cybersecurity"), "Cybersecurity")
   assert.equal(title("Can you automate my invoices?"), "AI Automation")
   assert.equal(title("I was hacked"), "Cybersecurity")
+  // The specific topic wins over a broad word in the same question.
+  assert.equal(title("I got a phishing email"), "Cybersecurity")
+  assert.equal(title("What cybersecurity services do you offer?"), "Cybersecurity")
+  assert.equal(title("Can you automate my email replies?"), "AI Automation")
+  assert.equal(title("Do you build WhatsApp chatbots?"), "AI Solutions")
+  assert.equal(title("Can I pay with M-Pesa?"), "Pricing")
+  assert.equal(title("How can I contact you?"), "Contact GashoTech")
+  assert.equal(title("Tell me about GashoTech"), "About GashoTech")
+  assert.match(getChatReply("Hi, do you build websites?").text, /our team does/)
+  assert.match(getChatReply("Can you build a website for my company?").text, /our team does/)
   assert.match(getChatReply("hi").text, /^Hello!/)
   // Words that only contain a keyword must not trigger it.
   assert.match(getChatReply("I paid for training last month").text, /our team does/)
@@ -41,7 +51,7 @@ test("chat links open real pages", async () => {
   const { getChatReply } = await import("../lib/chat-replies.ts")
   const { services } = await import("../data/services.ts")
   const slugs = services.map((service) => service.slug)
-  for (const question of ["contact", "price", "tender", "services", "security", "automation", "ai", "about", "zzz"]) {
+  for (const question of ["contact", "price", "tender", "services", "security", "automation", "ai", "about us", "zzz"]) {
     for (const { href } of getChatReply(question).links ?? []) {
       if (href.startsWith("mailto:") || href === "/#about") continue
       const slug = href.match(/^\/services\/(.+)$/)?.[1]

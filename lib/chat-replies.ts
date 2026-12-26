@@ -42,18 +42,10 @@ const SERVICES = [
   "AI Agent Setup: working AI agents for your business",
 ]
 
-/** Checked in order; the first rule with a matching word answers. */
+/** Checked in order; the first match answers, so specific topics come before broad words like "email". */
 const RULES: { words: RegExp; reply: ChatReply }[] = [
   {
-    words: /\b(contact|phone|call|email|e-mail|reach|whatsapp|talk to|speak to|human)\b/,
-    reply: {
-      title: "Contact GashoTech",
-      text: "Send us a message on the contact page or email contact@gashotech.com. We're in Nairobi, Kenya, and we reply within 24 hours.",
-      links: [CONTACT_LINK, { label: "Email us", href: "mailto:contact@gashotech.com" }],
-    },
-  },
-  {
-    words: /\b(prices?|costs?|pricing|quotes?|quotation|how much|charges?|budget)\b/,
+    words: /\b(prices?|costs?|pricing|quotes?|quotation|how much|charges?|budget|(can|do|could) (i|we) pay|payment (methods?|options?))\b/,
     reply: {
       title: "Pricing",
       text: "Our pricing depends on what you need. Tell us about your project for a free consultation and a personal quote.",
@@ -67,10 +59,6 @@ const RULES: { words: RegExp; reply: ChatReply }[] = [
       text: "Tender Radar reads Kenya's national tender portal and ranks the ICT tenders a small team could win.",
       links: [{ label: "Open Tender Radar", href: "/tenders" }],
     },
-  },
-  {
-    words: /\b(services?|offer|offerings?|what do you do|list all)\b/,
-    reply: { title: "Our services", text: "We offer:", bullets: SERVICES, links: [SERVICES_LINK, CONTACT_LINK] },
   },
   {
     words: /\b(security|cyber|cybersecurity|protection|hack(ed|ers?|ing)?|phishing)\b/,
@@ -97,7 +85,19 @@ const RULES: { words: RegExp; reply: ChatReply }[] = [
     },
   },
   {
-    words: /\b(about|who are you|company|gashotech|where)\b/,
+    words: /\b(services?|offer|offerings?|what do you do|list all)\b/,
+    reply: { title: "Our services", text: "We offer:", bullets: SERVICES, links: [SERVICES_LINK, CONTACT_LINK] },
+  },
+  {
+    words: /\b(contact|phone|call|email|e-mail|reach|whatsapp|talk to|speak to|human)\b/,
+    reply: {
+      title: "Contact GashoTech",
+      text: "Send us a message on the contact page or email contact@gashotech.com. We're in Nairobi, Kenya, and we reply within 24 hours.",
+      links: [CONTACT_LINK, { label: "Email us", href: "mailto:contact@gashotech.com" }],
+    },
+  },
+  {
+    words: /\b(about (us|you|gashotech)|(the|your) company|who are you|where are you|gashotech)\b/,
     reply: {
       title: "About GashoTech",
       text: "GashoTech is an AI startup in Nairobi, Kenya. We specialize in AI solutions, automation systems, cybersecurity and ICT services.",
@@ -109,7 +109,7 @@ const RULES: { words: RegExp; reply: ChatReply }[] = [
     reply: { text: "You're welcome! Is there anything else you'd like to know?" },
   },
   {
-    words: /\b(hello|hi|hey|habari|good (morning|afternoon|evening))\b/,
+    words: /^\W*(hello|hi|hey|habari|good (morning|afternoon|evening))( there)?\W*$/,
     reply: { text: "Hello! How can I help you learn about GashoTech today?" },
   },
 ]
