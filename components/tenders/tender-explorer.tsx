@@ -7,8 +7,10 @@ import {
   deadlineLabel,
   deadlineTone,
   formatDeadline,
+  isOpen,
 } from "@/lib/tenders-shared"
 import type { DeadlineTone } from "@/lib/tenders-shared"
+import { useNow } from "@/components/tenders/use-now"
 
 /* ── Filter vocabulary ─────────────────────────────────────────────────────────
    sector / buyer_level are produced by the tender-finder pipeline (optional in
@@ -105,13 +107,18 @@ function Toggle({
 }
 
 export default function TenderExplorer({
-  tenders,
-  referenceAt,
+  tenders: allTenders,
+  renderedAt,
 }: {
   tenders: TenderRecord[]
-  referenceAt: string
+  renderedAt: string
 }) {
-  const refDate = useMemo(() => new Date(referenceAt), [referenceAt])
+  const now = useNow(renderedAt)
+  const nowMs = now.getTime()
+  const tenders = useMemo(
+    () => allTenders.filter((t) => isOpen(t.deadline, new Date(nowMs))),
+    [allTenders, nowMs],
+  )
   const [sector, setSector] = useState("all")
   const [buyerLevel, setBuyerLevel] = useState("all")
   const [closingSoon, setClosingSoon] = useState(false)
@@ -127,13 +134,22 @@ export default function TenderExplorer({
       if (buyerLevel !== "all" && tBuyer !== buyerLevel) return false
       if (score12 && t.total < 12) return false
       if (closingSoon) {
-        const tone = deadlineTone(t.deadline, refDate)
+        const tone = deadlineTone(t.deadline, new Date(nowMs))
         if (tone === "closed" || tone === "open") return false
       }
       if (q && !(`${t.title} ${t.buyer}`.toLowerCase().includes(q))) return false
       return true
     })
-  }, [tenders, sector, buyerLevel, closingSoon, score12, query, refDate])
+  }, [tenders, sector, buyerLevel, closingSoon, score12, query, nowMs])
+
+  if (tenders.length === 0) {
+    return (
+      <p className="bg-card border border-border/50 rounded-xl p-6 text-muted-foreground max-w-3xl leading-relaxed">
+        No open tenders to show. Those from the last refresh have closed or did not match an
+        ICT capability.
+      </p>
+    )
+  }
 
   return (
     <div>
@@ -201,7 +217,7 @@ export default function TenderExplorer({
           </thead>
           <tbody>
             {filtered.map((tender) => {
-              const tone = deadlineTone(tender.deadline, refDate)
+              const tone = deadlineTone(tender.deadline, now)
               return (
                 <tr
                   key={`${tender.rank}-${tender.url}`}
@@ -216,7 +232,7 @@ export default function TenderExplorer({
                   <td className="px-4 py-3">
                     <div className="whitespace-nowrap">
                       <div className="text-sm">{formatDeadline(tender.deadline)}</div>
-                      <div className={`text-xs ${TONE_CLASSES[tone]}`}>{deadlineLabel(tender.deadline, refDate)}</div>
+                      <div className={`text-xs ${TONE_CLASSES[tone]}`}>{deadlineLabel(tender.deadline, now)}</div>
                     </div>
                   </td>
                   {SCORE_COLUMNS.map((col) => (
@@ -246,11 +262,6 @@ export default function TenderExplorer({
           </tbody>
         </table>
       </div>
-      {tenders.length >= 50 && (
-        <p className="text-xs text-muted-foreground mt-3">
-          Showing the top 50 of this run — the full ranked report lives with the project.
-        </p>
-      )}
     </div>
   )
 }

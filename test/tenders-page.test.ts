@@ -2,13 +2,15 @@ import "./support/tsx-hook.mjs"
 
 import { test } from "node:test"
 import assert from "node:assert/strict"
-import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs"
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
 import { createElement } from "react"
 import ReactDOMServer from "react-dom/server"
 
 /** Renders the real /tenders page against made-up snapshots. */
+
+const draft = JSON.parse(readFileSync(new URL("./support/tender-draft.json", import.meta.url), "utf8"))
 
 const workdir = mkdtempSync(join(tmpdir(), "tenders-page-"))
 mkdirSync(join(workdir, "data"))
@@ -69,3 +71,43 @@ test("a run that read no tenders says so, not 'First refresh pending'", () => {
   assert.ok(!html.includes("First refresh pending"))
 })
 
+
+const pick = (title: string, days: number) => ({ ...tender(title, { capability: 5, days }), draft })
+
+test("tenders with no capability match are left out, and no claim to cover every tender", () => {
+  const html = render({ tenders: [tender("Website redesign"), tender("Road grading", { capability: 0 })] })
+  assert.ok(html.includes("Website redesign"))
+  assert.ok(!html.includes("Road grading"), "a capability-0 tender is still listed")
+  assert.ok(!/every open tender|can actually win/i.test(html))
+  assert.match(html, /300 open tenders/)
+})
+
+test("source faults and run internals are not shown to visitors", () => {
+  const html = render()
+  assert.ok(html.includes("PPIP / tenders.go.ke"))
+  for (const fault of ["degraded", "failed", "2020-09-21", "FetchError", "robots.txt", "County portals", "Gazette:", "within cap", "HTTP requests"]) {
+    assert.ok(!html.includes(fault), `"${fault}" is on the public page`)
+  }
+})
+
+test("a tender that closed after the last refresh is not shown as open", () => {
+  const html = render({
+    generated_at: new Date(Date.now() - 7 * DAY).toISOString(),
+    tenders: [tender("Closed yesterday", { days: -1 }), tender("Still open", { days: 4 })],
+    top_picks: [pick("Closed pick", -1)],
+  })
+  assert.ok(html.includes("Still open"))
+  assert.ok(!html.includes("Closed yesterday"), "closed tender still in the table")
+  assert.ok(!html.includes("Closed pick"), "closed tender still a top pick")
+  assert.match(html, /4 days left/)
+  assert.match(html, /Every tender picked in the last refresh has closed/)
+})
+
+test("drafting notes and placeholder pricing are not on the public page", () => {
+  assert.ok(JSON.stringify(draft).includes("TODO(human)"), "the recorded draft must still carry notes")
+  const html = render({ top_picks: [pick("Portal build", 9)] })
+  assert.ok(html.includes("Delivery model"), "the draft itself must still show")
+  assert.ok(html.includes("Compliance checklist"))
+  assert.ok(!html.includes("TODO"), "drafting note or placeholder row on the page")
+  assert.ok(!/pricing placeholder|Total bid sum|Unit price/i.test(html), "placeholder pricing on the page")
+})

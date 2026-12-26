@@ -104,6 +104,12 @@ export function deadlineMs(deadline: string, now: Date): number | null {
   return date ? date.getTime() - now.getTime() : null
 }
 
+/** Still open at `now`. An unreadable deadline is kept: it cannot be shown to have passed. */
+export function isOpen(deadline: string, now: Date): boolean {
+  const ms = deadlineMs(deadline, now)
+  return ms === null || ms > 0
+}
+
 export type DeadlineTone = "closed" | "urgent" | "soon" | "open"
 
 /** Colour buckets for the days-left column: red ≤ 3 days, amber ≤ 7, green beyond. */

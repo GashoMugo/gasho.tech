@@ -41,6 +41,19 @@ function cells(row: string): Inline[][] {
     .map((cell) => parseInline(cell.trim()))
 }
 
+/** Drop the drafter's notes to the bid writer ("TODO(human): …") before showing a draft. */
+export function withoutDraftingNotes(blocks: DraftBlock[]): DraftBlock[] {
+  const isNote = (parts: Inline[]) => parts.some((part) => part.text.includes("TODO("))
+  return blocks.flatMap((block): DraftBlock[] => {
+    if (block.kind === "list") {
+      const items = block.items.filter((item) => !isNote(item.inlines))
+      return items.length > 0 ? [{ ...block, items }] : []
+    }
+    if (block.kind === "table") return [block]
+    return isNote(block.inlines) ? [] : [block]
+  })
+}
+
 /** Parse a draft section body into blocks. Never throws; unknown lines become paragraphs. */
 export function parseDraftMarkdown(body: string): DraftBlock[] {
   const lines = (body ?? "").replace(/\r\n?/g, "\n").split("\n")
