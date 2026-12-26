@@ -1,4 +1,5 @@
 import "./support/tsx-hook.mjs"
+import "./support/browser-clock-hook.mjs"
 
 import { test } from "node:test"
 import assert from "node:assert/strict"
@@ -129,4 +130,49 @@ test("a run where no tender reaches capability 2 says so, not that they closed",
 
 test("the project page does not advertise a pricing section", () => {
   assert.doesNotMatch(getProject("tender-rfq-finder")!.workflow!, /pricing/i)
+})
+
+type Browser = {
+  inBrowser?: boolean
+  clockStore?: { subscribe: (onChange: () => void) => () => void }
+  window?: unknown
+}
+const browser = globalThis as unknown as Browser
+
+/** The page as a visitor sees it `days` after it was rendered and cached. */
+function visitLater(days: number, overrides: Record<string, unknown>) {
+  const realNow = Date.now
+  render(overrides) // writes the snapshot; `new Date()` in the page stays at render time
+  const later = realNow() + days * DAY
+  Date.now = () => later
+  browser.inBrowser = true
+  try {
+    return ReactDOMServer.renderToStaticMarkup(createElement(TendersPage))
+  } finally {
+    Date.now = realNow
+    browser.inBrowser = false
+  }
+}
+
+test("in the browser, days left and closed tenders follow the visitor's clock", () => {
+  const overrides = { tenders: [tender("Closes soon", { days: 2 }), tender("Closes later", { days: 10 })], top_picks: [pick("Early pick", 2)] }
+  assert.ok(render(overrides).includes("Closes soon"), "open when the page was rendered")
+  const html = visitLater(5, overrides)
+  assert.ok(!html.includes("Closes soon"), "closed tender still in the table")
+  assert.ok(!html.includes("Early pick"), "closed tender still a top pick")
+  assert.match(html, /[45] days left/)
+})
+
+test("the browser clock keeps ticking while the page is open", () => {
+  let tick = () => {}
+  let cleared: number | undefined
+  browser.window = { setInterval: (fn: () => void) => { tick = fn; return 7 }, clearInterval: (id: number) => { cleared = id } }
+  render()
+  let changes = 0
+  const stop = browser.clockStore!.subscribe(() => changes++)
+  tick()
+  assert.equal(changes, 1)
+  stop()
+  assert.equal(cleared, 7)
+  delete browser.window
 })
