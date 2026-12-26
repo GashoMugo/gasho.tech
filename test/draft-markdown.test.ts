@@ -99,16 +99,17 @@ test("a real drafter draft parses with no raw markers left", () => {
 
 /**
  * A run can legitimately have no top picks: the drafter only drafts tenders with capability
- * fit >= 3 and deadline feasibility >= 2 (3+ days left). No picks while such a tender exists
- * is a producer fault.
+ * fit >= 3 and deadline feasibility >= 2 (3+ days left). Fewer picks than such tenders, up to
+ * three, is a producer fault.
  */
-test("the shipped snapshot has a complete draft for every pick, and picks when a tender qualifies", () => {
+test("the shipped snapshot has a complete draft for every pick, and a pick for each qualifying tender up to three", () => {
   const { tenders, top_picks: picks } = readJson("../data/tenders-snapshot.json")
   assert.ok(Array.isArray(tenders) && Array.isArray(picks), "tenders and top_picks must be arrays")
   const qualifying = tenders.filter(
     (t: { scores: { capability: number; deadline_feasibility: number } }) =>
       t.scores.capability >= 3 && t.scores.deadline_feasibility >= 2,
   )
-  if (qualifying.length > 0) assert.ok(picks.length > 0, `${qualifying.length} tenders qualify but none was drafted`)
+  // the drafter takes the first three that qualify
+  assert.ok(picks.length >= Math.min(3, qualifying.length), `${qualifying.length} tenders qualify but ${picks.length} drafted`)
   for (const pick of picks) assertParsesClean(pick.draft)
 })
