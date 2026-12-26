@@ -9,25 +9,25 @@ const serviceContent: Record<string, { title: string; overview: string; benefits
   ai: {
     title: "AI Consulting Company in Kenya",
     overview:
-      "GashoTech is an AI consulting company delivering custom AI agents, machine learning, NLP, computer vision, and generative AI for businesses across East Africa. From strategy to deployment, we build tailored AI solutions — including custom AI agents for WhatsApp, M-Pesa, and internal workflows — that automate complex processes, sharpen decision-making, and optimize how your business runs.",
+      "GashoTech is an AI consulting company delivering custom AI agents, machine learning, NLP, computer vision, and generative AI for businesses across East Africa. From strategy to deployment, we build tailored AI solutions — including custom AI agents for WhatsApp, M-Pesa, and internal workflows — that automate complex processes, sharpen decision-making, and optimise how your business runs.",
     benefits: [
       "Increased efficiency and productivity",
       "Improved accuracy and decision-making",
-      "Scalable and customizable solutions",
+      "Scalable and customisable solutions",
       "Competitive advantage in your industry",
     ],
     features: [
       { title: "Natural Language Processing (NLP)", desc: "Understand, interpret, and generate human language for chatbots, sentiment analysis, and content generation." },
       { title: "Machine Learning & Deep Learning", desc: "Develop predictive models, automate data analysis, and enable intelligent decision-making across various domains." },
       { title: "Computer Vision", desc: "Empower systems to 'see' and interpret visual information for tasks like object recognition and image analysis." },
-      { title: "Predictive Analytics", desc: "Forecast future trends and behaviors by analyzing historical data, enabling proactive strategies and risk mitigation." },
+      { title: "Predictive Analytics", desc: "Forecast future trends and behaviours by analysing historical data, enabling proactive strategies and risk mitigation." },
       { title: "Robotic Process Automation (RPA)", desc: "Automate repetitive, rule-based tasks, freeing up human resources for more strategic initiatives." },
       { title: "Generative AI", desc: "Create new content, designs, and solutions, pushing the boundaries of innovation and creativity." },
     ],
     useCases: [
-      { title: "Healthcare", desc: "Predictive diagnostics, personalized treatment plans, and administrative automation." },
-      { title: "Finance", desc: "Fraud detection, algorithmic trading, risk assessment, and customer service chatbots." },
-      { title: "Retail & E-commerce", desc: "Personalized recommendations, inventory optimization, and customer behavior analysis." },
+      { title: "Healthcare", desc: "Personalised care planning, patient communication, and administrative automation." },
+      { title: "Finance", desc: "Fraud detection, risk assessment, and customer service chatbots." },
+      { title: "Retail & E-commerce", desc: "Personalised recommendations, inventory optimisation, and customer behaviour analysis." },
       { title: "Customer Service", desc: "Intelligent chatbots, virtual assistants, sentiment analysis for improved customer satisfaction." },
     ],
   },
@@ -57,25 +57,26 @@ const serviceContent: Record<string, { title: string; overview: string; benefits
     ],
   },
   cybersecurity: {
-    title: "Cybersecurity Services in Nairobi: SOC, EDR & MDR",
+    title: "Cybersecurity Services in Nairobi",
     overview:
-      "GashoTech delivers managed detection and response — SOC monitoring, EDR deployment, and MDR backed by AI-driven threat detection, vulnerability management, IAM, and 24/7 monitoring. Our security team protects businesses across East Africa from ransomware, phishing, and insider threats, with incident response playbooks and compliance support built in.",
+      "GashoTech secures small and mid-sized organisations. We assess your systems, close the gaps we find, and set up monitoring and alerts that your team can act on. Vulnerability management, identity and access management, and Data Protection Act preparation are part of the work.",
     benefits: [
-      "Comprehensive threat detection and prevention",
+      "A clear picture of where you are exposed, and what to fix first",
       "Enhanced data security and privacy",
       "Proactive risk management strategies",
-      "Peace of mind with 24/7 monitoring",
+      "Monitoring set up to send alerts to a contact you name",
+      "24/7 support: we are on call day and night, with AI agents that pick up and follow up on customer issues",
     ],
     features: [
-      { title: "Threat Detection & Prevention", desc: "Advanced AI-driven systems to identify and neutralize threats before they impact your operations." },
+      { title: "Monitoring & Alerts", desc: "Monitoring set up across your network, devices and cloud, with warnings sent to a contact you name." },
       { title: "Vulnerability Management", desc: "Proactive scanning and remediation of security weaknesses in your systems." },
-      { title: "Incident Response", desc: "Rapid response and recovery protocols to minimize damage and downtime." },
+      { title: "Incident Response Planning", desc: "Planning for what to isolate, who to call and how to recover." },
       { title: "Data Encryption & Privacy", desc: "Implement strong encryption protocols to protect sensitive data." },
       { title: "Identity & Access Management (IAM)", desc: "Securely manage user identities and control access to critical resources." },
-      { title: "Compliance & Governance", desc: "Ensure your security measures meet industry regulations and standards." },
+      { title: "Compliance & Governance", desc: "Map your systems to the Data Protection Act and prepare the evidence an audit asks for." },
     ],
     useCases: [
-      { title: "Enterprise Security", desc: "Comprehensive protection for large organizations against sophisticated cyberattacks." },
+      { title: "Business Security", desc: "Protection sized to small and mid-sized organisations." },
       { title: "Cloud Security", desc: "Secure your data and applications hosted in cloud environments." },
       { title: "Network Security", desc: "Firewalls, intrusion detection/prevention systems, and secure network architectures." },
       { title: "Web Application Security", desc: "Protect web applications from common vulnerabilities." },
@@ -98,7 +99,7 @@ const serviceContent: Record<string, { title: string; overview: string; benefits
       { title: "IT Consulting", desc: "Strategic guidance to align technology with your business goals." },
     ],
     useCases: [
-      { title: "Digital Transformation", desc: "Modernize legacy systems and processes." },
+      { title: "Digital Transformation", desc: "Modernise legacy systems and processes." },
       { title: "Cloud Migration", desc: "Smooth transition to cloud-based infrastructure." },
     ],
   },
@@ -130,11 +131,11 @@ const serviceContent: Record<string, { title: string; overview: string; benefits
   "blog-studio": {
     title: "Blog Content Studio",
     overview:
-      "Create professional blog content at the speed of AI. GashoTech's Blog Content Studio combines web research, intelligent LLM writing, and AI image generation into one seamless workflow. Research trending topics, generate SEO-optimized articles, and produce custom blog header images — all from a single interface. Built for content creators, marketers, and business owners who want consistent, quality blog posts without the overhead.",
+      "Create professional blog content at the speed of AI. GashoTech's Blog Content Studio combines web research, intelligent LLM writing, and AI image generation into one seamless workflow. Research trending topics, generate SEO-optimised articles, and produce custom blog header images — all from a single interface. It is the workflow our team uses for the GashoTech blog.",
     benefits: [
       "Generate complete blog posts in minutes",
       "AI-researched topics with real web search data",
-      "SEO-optimized content with proper heading structure",
+      "SEO-optimised content with proper heading structure",
       "Custom AI-generated blog header images",
       "Copy-paste ready content for any platform",
       "Premium publish-to-blog for GashoTech clients",
@@ -150,7 +151,7 @@ const serviceContent: Record<string, { title: string; overview: string; benefits
     useCases: [
       { title: "Content Marketers", desc: "Produce weekly blog content at scale. Research, draft, and publish without juggling multiple tools. Generate 4 posts per hour that used to take all day." },
       { title: "Business Owners", desc: "Create professional blog content for your company website without hiring a dedicated writer. AI handles the heavy lifting while you review and publish." },
-      { title: "SEO Specialists", desc: "Generate keyword-optimized content with proper heading hierarchy, meta descriptions, and internal linking suggestions — all aligned with search engine best practices." },
+      { title: "SEO Specialists", desc: "Generate keyword-optimised content with proper heading hierarchy, meta descriptions, and internal linking suggestions — all aligned with search engine best practices." },
       { title: "Agency Teams", desc: "Scale content production across multiple client accounts. The studio produces consistently branded, high-quality blog posts that need minimal editing before delivery." },
     ],
   },
@@ -166,6 +167,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!service) return { title: "Service Not Found" }
   return {
     title: service.seoTitle,
+    // Internal tools stay reachable but are not offered to searchers.
+    ...(service.internal && { robots: { index: false, follow: true } }),
     description: service.description,
     keywords: service.seoKeywords,
     alternates: {
@@ -286,16 +289,6 @@ export default async function ServicePage({ params }: Props) {
           <section className="mb-12">
             <h2 className="text-2xl font-bold mb-4">Overview</h2>
             <p className="text-muted-foreground leading-relaxed">{content.overview}</p>
-            {service.slug === "blog-studio" && (
-              <div className="mt-6 text-center">
-                <Link
-                  href="/blogs/studio"
-                  className="inline-block bg-[#1abc9c] hover:bg-[#16a085] text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg hover:scale-[1.02] active:scale-[0.98]"
-                >
-                  Try Blog Content Studio
-                </Link>
-              </div>
-            )}
           </section>
 
           {/* Benefits */}
@@ -323,7 +316,7 @@ export default async function ServicePage({ params }: Props) {
 
           {/* Use Cases */}
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4">Real-World Use Cases</h2>
+            <h2 className="text-2xl font-bold mb-4">Where this can help</h2>
             <div className="grid gap-4 md:grid-cols-2">
               {content.useCases.map((u) => (
                 <div key={u.title} className="bg-card rounded-lg p-6 shadow-sm border-l-4 border-[#1abc9c]">
@@ -342,6 +335,11 @@ export default async function ServicePage({ params }: Props) {
                 <div key={item.q} className="bg-card rounded-lg p-6 shadow-sm">
                   <h3 className="font-semibold text-[#1abc9c] mb-2">{item.q}</h3>
                   <p className="text-muted-foreground text-sm">{item.a}</p>
+                  {item.link && (
+                    <Link href={item.link.href} className="mt-2 inline-block text-sm underline underline-offset-2">
+                      {item.link.label}
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>
@@ -352,7 +350,7 @@ export default async function ServicePage({ params }: Props) {
             <h2 className="text-2xl font-bold mb-4">Related Services</h2>
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
               {services
-                .filter((s) => s.slug !== slug)
+                .filter((s) => s.slug !== slug && !s.internal)
                 .slice(0, 3)
                 .map((related) => (
                   <Link
@@ -375,7 +373,7 @@ export default async function ServicePage({ params }: Props) {
           <section className="text-center py-8">
             <h2 className="text-2xl font-bold mb-4">Contact Us</h2>
             <p className="text-muted-foreground mb-6">
-              Ready to transform your business? Contact us for a personalized consultation.
+              Ready to transform your business? Contact us for a personalised consultation.
             </p>
             <Link
               href="/#contact"

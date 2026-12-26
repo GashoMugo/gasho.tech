@@ -647,7 +647,7 @@ export const projects: Project[] = [
   {
     slug: "icdl-revision-app",
     title: "ICDL Revision App",
-    tagline: "Exam prep for all six ICDL modules: timed practice quizzes, a revision mode and an AI tutor per module.",
+    tagline: "Timed practice quizzes and revision notes for all six ICDL modules.",
     problem:
       "ICDL candidates revise from static notes and a handful of past papers, so they rarely " +
       "know which topics they are weak in until exam day. Timed, marked practice is hard to come " +
@@ -656,19 +656,18 @@ export const projects: Project[] = [
       "1. The student picks one of the six ICDL modules — Computer Essentials, Online Essentials, Documents, Spreadsheets, Presentations or IT Security.\n" +
       "2. Revision mode steps through the module section by section and tracks which questions have been reviewed.\n" +
       "3. A timed practice quiz draws from a bank of 600+ exam-style questions and marks every answer instantly.\n" +
-      "4. Stuck on a concept, the student asks the module's AI tutor, which answers in plain language and keeps the conversation on the ICDL syllabus.\n" +
-      "5. Progress and achievements track scores per module, so weak topics surface long before exam day.",
+      "4. Progress and achievements track scores per module.",
     agentArchitecture: {
-      models: ["An open chat model via a model gateway powers the per-module tutor"],
+      models: ["Quizzes and revision notes need no model"],
       tools: [
         "Identity — a hosted sign-in provider, plus guest sessions for trying it without an account",
-        "Real-time backend — a managed reactive database for quizzes, progress, chat history and achievements",
+        "Real-time backend — a managed reactive database for quizzes, progress and achievements",
         "Curated question bank — versioned JSON per module, seeded into the backend",
       ],
       memory:
-        "Quiz attempts, per-module progress, achievements and tutor conversations are stored per user, so revision resumes on any device.",
+        "Quiz attempts, per-module progress and achievements are stored per user, so revision resumes on any device.",
       routing:
-        "Quizzes and notes run with no model at all; only tutor questions reach the model, and each student gets a daily question allowance.",
+        "Quizzes and notes run with no model at all.",
     },
     liveUrl: "https://revision.gashotech.com",
     hosting: {

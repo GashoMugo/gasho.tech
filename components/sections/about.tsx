@@ -17,34 +17,30 @@ export default function About() {
                 Empowering the Future with AI and Innovation
               </h3>
               <p className="mb-6 text-foreground leading-relaxed">
-                At GashoTech, we are a cutting-edge AI startup dedicated to transforming
-                industries through the power of artificial intelligence, automation, and advanced
-                cybersecurity solutions. We harness the latest in AI technology to deliver smarter,
-                faster, and more secure solutions, enabling businesses to thrive in an increasingly
-                digital world.
+                At GashoTech, we are an AI startup in Nairobi working on artificial intelligence,
+                automation and cybersecurity. We use current AI tools to build smarter, faster and
+                more secure solutions, helping businesses thrive in an increasingly digital world.
               </p>
 
               <h3 className="text-lg font-semibold mb-3 text-foreground">Why Choose Us?</h3>
               <ul className="space-y-2 mb-6 text-foreground">
                 <li>
-                  <strong>Expertise & Innovation:</strong> Our team consists of industry experts with
-                  deep knowledge in AI, automation, cybersecurity, and ICT. We stay ahead of the curve
-                  by constantly researching and integrating the latest technologies into our solutions.
+                  <strong>Expertise & Innovation:</strong> A small Nairobi team that builds and runs its own AI
+                  products. You can try them today:{" "}
+                  <a href="https://create.gashotech.com" className="font-semibold underline underline-offset-2">GT-ASSIST</a> and{" "}
+                  <a href="/tenders" className="font-semibold underline underline-offset-2">Tender Radar</a>.
                 </li>
                 <li>
                   <strong>Tailored Solutions:</strong> We understand that every business is unique.
-                  That&apos;s why we offer customized solutions that are specifically designed to address
-                  your specific challenges and goals.
+                  That&apos;s why we offer solutions designed around your challenges and goals.
                 </li>
                 <li>
-                  <strong>Security-First Approach:</strong> With the growing threats in the digital
-                  landscape, cybersecurity is at the heart of everything we do. Our AI-powered
-                  cybersecurity tools and services ensure that your business is safe, resilient, and
-                  prepared for the future.
+                  <strong>Security-First Approach:</strong> Every system we ship goes through a security review
+                  before it goes live.
                 </li>
                 <li>
                   <strong>Customer-Centric:</strong> Our clients are at the core of everything we do.
-                  We prioritize building long-term partnerships based on trust, transparency, and results.
+                  We prioritise building long-term partnerships based on trust, transparency, and results.
                 </li>
               </ul>
 

@@ -9,7 +9,8 @@ Write a fully SEO-optimized blog post in Markdown format with:
 - H2 and H3 subheadings throughout
 - 1000-1500 words
 - Natural keyword placement (no stuffing)
-- Internal linking suggestions marked as [INTERNAL: topic]
+- Where it helps the reader, a normal Markdown link to one of: /services/ai, /services/automation, /services/cybersecurity, /services/ict. Never leave placeholders or invent phone numbers
+- Never invent statistics or client results. Give a figure only when a named source supports it
 - External source references where relevant
 - Bullet lists and numbered lists where appropriate
 - A strong opening hook

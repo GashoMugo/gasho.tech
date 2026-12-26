@@ -45,7 +45,7 @@ export default function Hero() {
 
           {/* Subtitle — proportional */}
           <p className="mb-8 text-base md:text-lg font-semibold uppercase tracking-widest text-white/90">
-            THE BEST EXPERIENCE WITH ICT
+            AI, automation and security systems, built in Nairobi.
           </p>
 
           {/* Quick ways to enquire */}

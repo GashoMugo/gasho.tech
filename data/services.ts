@@ -27,7 +27,7 @@ export interface Service {
    * and AI assistants. Rendered visibly AND mirrored in FAQPage schema; the two
    * must stay in sync (schema-without-visible-content is a Google policy risk).
    */
-  faq: { q: string; a: string }[]
+  faq: { q: string; a: string; link?: { href: string; label: string } }[]
 }
 
 export const services: Service[] = [
@@ -63,7 +63,7 @@ export const services: Service[] = [
       },
       {
         q: "How long does a custom AI project take?",
-        a: "A focused AI agent or ML model typically ships in 4–8 weeks; larger platform builds run 3–6 months in phased milestones. GashoTech works in sprints with demos at each stage, so you see working software early.",
+        a: "We agree a timeline in writing before work starts, and show working software along the way, with a demo at each stage.",
       },
       {
         q: "Is GashoTech based in Kenya?",
@@ -78,7 +78,7 @@ export const services: Service[] = [
       "RPA, workflow orchestration, and cloud automation that cuts costs and boosts productivity.",
     icon: RefreshCw,
     slug: "automation",
-    seoTitle: "AI Automation Agency in Kenya",
+    seoTitle: "AI Automation Agency in Kenya: RPA and M-Pesa",
     seoKeywords: [
       "AI automation agency Kenya",
       "business automation Kenya",
@@ -95,11 +95,11 @@ export const services: Service[] = [
       },
       {
         q: "Can you automate M-Pesa and payment workflows?",
-        a: "Yes. GashoTech builds M-Pesa automation — payment reconciliation, transaction alerts, automated receipts, and ledger syncing — plus integrations between M-Pesa, your ERP, and your customer channels. It is one of the most common automation projects we deliver.",
+        a: "Yes. We build M-Pesa automation: reconciliation, alerts, receipts and ledger syncing, plus integrations between M-Pesa, your ERP and your customer channels.",
       },
       {
         q: "How much does business automation cost in Kenya?",
-        a: "Automation projects are priced by scope: a single workflow automation (for example invoice processing) is a smaller engagement than a full cross-department platform. GashoTech scopes each project up front with a fixed price, and most clients see the build pay for itself within the first year through reduced manual hours.",
+        a: "Automation projects are priced by scope: a single workflow automation (for example invoice processing) is a smaller engagement than a full cross-department platform. GashoTech scopes each project up front with a fixed price. Before we build, we estimate the hours it will save, so you can judge the return.",
       },
       {
         q: "Do you automate WhatsApp customer service?",
@@ -115,35 +115,43 @@ export const services: Service[] = [
     id: "cybersecurity",
     title: "Cybersecurity Services",
     description:
-      "SOC, EDR, MDR, AI-driven threat detection, vulnerability management, and 24/7 monitoring to protect your business.",
+      "Security assessments, hardening, vulnerability management and monitoring set-up for small and mid-sized organisations.",
     icon: Lock,
     slug: "cybersecurity",
     seoTitle: "Cybersecurity Company in Kenya",
     seoKeywords: [
       "cybersecurity company Kenya",
-      "SOC Nairobi",
-      "EDR MDR Kenya",
+      "security assessment Nairobi",
+      "system hardening Kenya",
       "cybersecurity services Nairobi",
-      "managed detection and response East Africa",
+      "data protection compliance Kenya",
       "vulnerability management Kenya",
-      "24/7 security monitoring Nairobi",
+      "security monitoring set-up Kenya",
     ],
     faq: [
       {
-        q: "What is the difference between SOC, EDR, and MDR?",
-        a: "SOC (Security Operations Center) is the team and tooling that watches your environment around the clock. EDR (Endpoint Detection & Response) protects and monitors the devices themselves — laptops, servers, workstations. MDR (Managed Detection & Response) is the fully managed service where a provider like GashoTech runs detection, investigation, and response for you. Most businesses need all three layers, and we deliver them as one managed service.",
+        q: "What does a GashoTech security engagement cover?",
+        a: "We assess your systems, close the gaps we find, and set up monitoring and alerts that your team can act on. Vulnerability management then keeps new weaknesses from piling up.",
+      },
+      {
+        q: "SOC, EDR or MDR: which do I need?",
+        a: "EDR (endpoint detection and response) is software on each laptop and server that spots suspicious behaviour and can isolate the device. A SOC (security operations centre) is a team that watches alerts and decides what matters. MDR is that watching and responding bought from a provider as a service. If you are a small organisation, start with EDR on every device and a named person to act on its alerts, and buy MDR from a provider if nobody can cover nights and weekends. GashoTech starts with the groundwork all three rely on: we assess your systems, harden them, and set up monitoring and alerts that your team can act on.",
+        link: {
+          href: "/blogs/soc-vs-edr-vs-mdr-choosing-cybersecurity-services-in-nairobi",
+          label: "Compare the three in detail",
+        },
       },
       {
         q: "How do I choose a cybersecurity company?",
-        a: "Look for local presence and response capability, not just tool resale. Ask: do they run a 24/7 SOC? Do they offer EDR and MDR as managed services? Can they demonstrate incident response in your industry? GashoTech runs a Nairobi-based SOC with AI-driven detection, and we show prospects a live detection demo before any contract.",
+        a: "Ask to see how they work: what they assess, what you receive at the end, and who is told when an alert fires. GashoTech agrees the scope with you first, including which findings we will fix, and builds and runs its own AI products that you can try today.",
       },
       {
-        q: "What does 24/7 security monitoring include?",
-        a: "Continuous monitoring of your network, endpoints, and cloud with AI-driven alerting, human triage in our Nairobi SOC, monthly threat reports, and an agreed incident response playbook with defined escalation times.",
+        q: "What does security monitoring include?",
+        a: "We set up automated monitoring across your network, devices and cloud, with alerts sent to a contact you name. Response times are agreed in writing. You also get 24/7 support: we are on call day and night, with AI agents that pick up and follow up on customer issues.",
       },
       {
         q: "Can GashoTech help with compliance and data protection requirements?",
-        a: "Yes — we map your controls to Kenya's Data Protection Act and sector requirements, run the vulnerability management and audit preparation, and keep evidence current so audits are a report pull, not a fire drill.",
+        a: "Yes. We help you map your systems to Kenya's Data Protection Act and prepare the evidence an audit asks for.",
       },
       {
         q: "Is GashoTech based in Kenya?",
@@ -170,11 +178,11 @@ export const services: Service[] = [
     faq: [
       {
         q: "What ICT services does GashoTech provide in Nairobi?",
-        a: "End-to-end ICT services: cloud migration and management, IT infrastructure design and support, custom software development, and IT consulting. We act as the technology partner for Nairobi businesses that want enterprise-grade capability without an in-house team for every discipline.",
+        a: "End-to-end ICT services: cloud migration and management, IT infrastructure design and support, custom software development, and IT consulting. We act as the technology partner for Nairobi businesses that want strong capability without an in-house team for every discipline.",
       },
       {
-        q: "Do you support small businesses or only enterprises?",
-        a: "Both. GashoTech runs engagements from single-office setups to multi-site enterprise infrastructure. Scope and pricing scale with the size of your operation.",
+        q: "What size of organisation do you work with?",
+        a: "We work with small and mid-sized organisations, from a single office upwards. Scope and price follow the size of the job.",
       },
       {
         q: "Is GashoTech based in Kenya?",
@@ -186,7 +194,7 @@ export const services: Service[] = [
     id: "blog-content-studio",
     title: "Blog Content Studio",
     description:
-      "AI-powered blog content creation — research topics, draft SEO-optimized articles, and generate images in minutes. Try it for free at create.gashotech.com.",
+      "AI-assisted research, drafting and header images: the workflow our team uses for the GashoTech blog.",
     icon: PenTool,
     slug: "blog-studio",
     internal: true,
@@ -200,7 +208,7 @@ export const services: Service[] = [
     faq: [
       {
         q: "What is Blog Content Studio?",
-        a: "GashoTech's Blog Content Studio is an AI-powered content tool at create.gashotech.com: it researches trending topics, drafts SEO-structured articles, and generates branded header images in one workflow.",
+        a: "The content tool our team uses to research topics, draft SEO-structured articles and generate branded header images for the GashoTech blog.",
       },
       {
         q: "Is GashoTech based in Kenya?",

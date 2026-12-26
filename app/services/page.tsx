@@ -36,15 +36,15 @@ export default function ServicesPage() {
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Services</h1>
           <p className="text-lg text-foreground/70 dark:text-[#cccccc] max-w-3xl mx-auto">
-            GashoTech delivers cutting-edge AI, automation, cybersecurity, and ICT solutions
-            tailored for businesses in Kenya and across East Africa. From intelligent agents
-            to robust security — we help you stay ahead.
+            GashoTech delivers AI, automation, cybersecurity and ICT solutions for businesses
+            in Kenya and across East Africa. From intelligent agents to practical security,
+            we help you stay ahead.
           </p>
         </div>
 
         {/* Service Cards Grid */}
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => {
+          {services.filter((service) => !service.internal).map((service) => {
             const Icon = service.icon
             return (
               <Link

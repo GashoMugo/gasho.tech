@@ -27,7 +27,7 @@ export const solutions: Solution[] = [
     id: "cybersecurity",
     title: "Cyber Security",
     description:
-      "Protect your business with our advanced cybersecurity solutions. We offer AI-driven threat detection and comprehensive risk management strategies to secure your digital assets.",
+      "Protect your business. We assess your systems, close the gaps we find, and set up monitoring and alerts that your team can act on.",
     image: "/images/cybersec.webp",
     slug: "cybersecurity",
   },

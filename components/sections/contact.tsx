@@ -60,8 +60,11 @@ export default function Contact({ headingAs: Heading = "h2" }: { headingAs?: "h1
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             {/* Left column — 5/12 */}
             <div className="md:col-span-5">
+              <p className="text-foreground mb-3">
+                New enquiry? We&apos;ll reply within 24 hours.
+              </p>
               <p className="text-foreground mb-6">
-                Contact us and we&apos;ll get back to you within 24 hours.
+                Already a customer? You get 24/7 support, on call day and night, with AI agents that pick up and follow up on customer issues.
               </p>
 
               <div className="space-y-4 text-foreground">
