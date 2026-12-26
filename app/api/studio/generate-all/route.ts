@@ -15,7 +15,7 @@ Return ONLY valid JSON with this exact structure:
   "excerpt": "Meta description, max 160 chars",
   "topics": ["topic 1", "topic 2", "topic 3", "topic 4"],
   "category": "One of: AI, AI Automation, Cybersecurity, ICT, Technology, News",
-  "content": "Full 1000-1500 word blog post in Markdown with H1, H2, H3 headings, bullet lists, internal links marked as [INTERNAL: topic], and a conclusion with CTA. Write from an East African / Kenyan tech perspective.",
+  "content": "Full 1000-1500 word blog post in Markdown with H1, H2, H3 headings, bullet lists, normal Markdown links to the matching service page where helpful (/services/ai, /services/automation, /services/cybersecurity, /services/ict), no placeholders, invented phone numbers, invented statistics or invented client results (give a figure only when a named source supports it), and a conclusion with CTA. Write from an East African / Kenyan tech perspective.",
   "imagePrompt": "A detailed prompt for generating a 1200x630 blog header image. Style: dark background with turquoise #1abc9c accents, tech aesthetic, enhanced human with subtle tech elements. Describe the scene, lighting, colors, and composition."
 }`
 

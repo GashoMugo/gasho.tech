@@ -24,8 +24,8 @@ export const metadata: Metadata = {
     template: "%s | GashoTech",
   },
   description:
-    "GashoTech is an AI automation agency and AI consulting company in Nairobi, Kenya — custom AI agents, machine learning, SOC/EDR/MDR cybersecurity, and ICT services for businesses across East Africa.",
-  keywords: ["AI Solutions", "AI Automation", "AI Automation Agency Kenya", "AI Consulting Kenya", "AI Agents", "Cybersecurity", "SOC EDR MDR", "ICT Services", "GashoTech", "Nairobi", "Kenya", "Tech Startup", "Artificial Intelligence", "East Africa", "Machine Learning", "RPA", "WhatsApp automation", "M-Pesa automation", "business automation Kenya"],
+    "GashoTech is an AI automation agency and AI consulting company in Nairobi, Kenya — custom AI agents, machine learning, cybersecurity assessments and hardening, and ICT services for businesses across East Africa.",
+  keywords: ["AI Solutions", "AI Automation", "AI Automation Agency Kenya", "AI Consulting Kenya", "AI Agents", "Cybersecurity", "Security Assessments", "ICT Services", "GashoTech", "Nairobi", "Kenya", "Tech Startup", "Artificial Intelligence", "East Africa", "Machine Learning", "RPA", "WhatsApp automation", "M-Pesa automation", "business automation Kenya"],
   metadataBase: new URL("https://gashotech.com"),
   alternates: {
     canonical: "https://gashotech.com",

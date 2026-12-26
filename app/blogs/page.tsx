@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "GashoTech Blog",
-    description: "AI, automation, cybersecurity insights and news from East Africa's leading tech startup",
+    description: "News and analysis on Kenyan technology, regulation and security.",
     url: "https://gashotech.com/blogs",
     type: "website",
     images: [{ url: "https://gashotech.com/images/gashotech_logo.webp", width: 1200, height: 630 }],
