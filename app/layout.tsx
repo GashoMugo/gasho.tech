@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   },
 };
 
-import { ContactButton } from "@/components/contact-button"
+import ChatWidget from "@/components/chat-widget-wrapper"
 import { GoogleAnalytics } from "@/components/analytics/google-analytics"
 import { FacebookPixel } from "@/components/analytics/facebook-pixel"
 
@@ -171,7 +171,7 @@ export default function RootLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
-          <ContactButton />
+          <ChatWidget />
         </ThemeProvider>
           <GoogleAnalytics />
           <FacebookPixel />

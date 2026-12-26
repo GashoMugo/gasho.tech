@@ -26,7 +26,7 @@ const SCANNED_DIRS = ["app", "components"]
 const FORMS: Record<string, number> = {
   "components/sections/contact.tsx": 1,
   "components/sections/review-form.tsx": 1,
-  "components/sections/subscribe-form.tsx": 1,
+  "components/sections/hero.tsx": 1,
 }
 
 /** Total forms the scan must find, so a form the regexes stop recognising fails loudly. */
@@ -132,7 +132,7 @@ test("the scan finds exactly the expected number of forms and _redirect fields",
 })
 
 test("the subscribe form still redirects to /thank-you", () => {
-  const file = "components/sections/subscribe-form.tsx"
+  const file = "components/sections/hero.tsx"
   const subscribe = redirectFields().filter((field) => field.file === file)
   assert.deepEqual(subscribe, [{ file, literal: "https://gashotech.com/thank-you" }])
 })
