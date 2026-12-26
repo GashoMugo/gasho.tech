@@ -19,6 +19,7 @@ Reusable React components used across routes. Organised by domain (analytics, la
 ## Local Contracts
 
 - Components use TypeScript strict mode
+- `chat-widget.tsx`: the only live region is the screen-reader one that stays mounted while the chat is closed. Fills behind white text or icons are `#0e7c67` or darker (`#1abc9c` is about 2.4:1).
 - Path alias: `@/components/*` resolves to this directory
 - Use Tailwind CSS classes via `clsx` + `tailwind-merge` (`cn` util in `lib/utils.ts`)
 - Icons via `lucide-react`
