@@ -1,5 +1,5 @@
 import { Square } from "lucide-react"
-import { parseDraftMarkdown, type Inline } from "@/lib/draft-markdown"
+import { parseDraftMarkdown, withoutDraftingNotes, type Inline } from "@/lib/draft-markdown"
 
 /**
  * Renders one bid-draft section body (the drafter's markdown subset) as React elements.
@@ -24,7 +24,7 @@ function Inlines({ parts }: { parts: Inline[] }) {
 }
 
 export default function DraftMarkdown({ body }: { body: string }) {
-  const blocks = parseDraftMarkdown(body)
+  const blocks = withoutDraftingNotes(parseDraftMarkdown(body))
   return (
     <div className="space-y-3 text-sm text-muted-foreground leading-relaxed [overflow-wrap:anywhere]">
       {blocks.map((block, index) => {

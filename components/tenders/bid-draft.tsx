@@ -7,7 +7,8 @@ import DraftMarkdown from "@/components/tenders/draft-markdown"
  * component — no client JS, keyboard-accessible, works on any screen width.
  *
  * The draft is a starting page written from the tender notice, not a finished
- * submission, and the copy says so where the reader meets it. Section bodies are the
+ * submission, and the copy says so where the reader meets it. `draft.pricing` is not shown:
+ * the drafter only writes a placeholder there. Section bodies are the
  * drafter's markdown subset, rendered by `DraftMarkdown` (lists, task items, tables, bold).
  */
 export default function BidDraftPanel({ draft }: { draft: BidDraft }) {
@@ -15,7 +16,6 @@ export default function BidDraftPanel({ draft }: { draft: BidDraft }) {
     { id: "profile", title: "Company profile", body: draft.company_profile },
     { id: "mapping", title: "Capability mapping", body: draft.capability_mapping },
     { id: "compliance", title: "Compliance checklist", body: draft.compliance_checklist },
-    { id: "pricing", title: "Pricing", body: draft.pricing },
   ]
 
   return (

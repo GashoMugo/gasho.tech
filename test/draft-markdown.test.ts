@@ -45,6 +45,15 @@ test("pipe tables become header + rows, separator row dropped", () => {
   assert.deepEqual(block.rows[1][0], [{ text: "Total bid sum", bold: true }])
 })
 
+test("a '|' inside a cell does not add columns", () => {
+  const { capability_mapping } = JSON.parse(readFileSync(new URL("./support/tender-draft.json", import.meta.url), "utf8"))
+  const table = parseDraftMarkdown(capability_mapping).find((block) => block.kind === "table")
+  assert.ok(table && table.kind === "table")
+  assert.equal(table.header.length, 2)
+  for (const row of table.rows) assert.equal(row.length, 2, `row split into ${row.length} cells`)
+  assert.equal(textOf(table.rows[0][1]), "tender text matches /software|application|system|erp|database|data/")
+})
+
 test("bold is split out; an unmatched ** stays literal", () => {
   assert.deepEqual(parseInline("**GashoTech** — Nairobi"), [
     { text: "GashoTech", bold: true },
@@ -99,16 +108,17 @@ test("a real drafter draft parses with no raw markers left", () => {
 
 /**
  * A run can legitimately have no top picks: the drafter only drafts tenders with capability
- * fit >= 3 and deadline feasibility >= 2 (3+ days left). No picks while such a tender exists
- * is a producer fault.
+ * fit >= 3 and deadline feasibility >= 2 (3+ days left). Fewer picks than such tenders, up to
+ * three, is a producer fault.
  */
-test("the shipped snapshot has a complete draft for every pick, and picks when a tender qualifies", () => {
+test("the shipped snapshot has a complete draft for every pick, and a pick for each qualifying tender up to three", () => {
   const { tenders, top_picks: picks } = readJson("../data/tenders-snapshot.json")
   assert.ok(Array.isArray(tenders) && Array.isArray(picks), "tenders and top_picks must be arrays")
   const qualifying = tenders.filter(
     (t: { scores: { capability: number; deadline_feasibility: number } }) =>
       t.scores.capability >= 3 && t.scores.deadline_feasibility >= 2,
   )
-  if (qualifying.length > 0) assert.ok(picks.length > 0, `${qualifying.length} tenders qualify but none was drafted`)
+  // the drafter takes the first three that qualify
+  assert.ok(picks.length >= Math.min(3, qualifying.length), `${qualifying.length} tenders qualify but ${picks.length} drafted`)
   for (const pick of picks) assertParsesClean(pick.draft)
 })

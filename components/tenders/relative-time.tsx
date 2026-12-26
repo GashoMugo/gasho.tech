@@ -1,7 +1,8 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { formatGeneratedAt } from "@/lib/tenders-shared"
+import { formatGeneratedAt, isStale } from "@/lib/tenders-shared"
+import { useNow } from "@/components/tenders/use-now"
 
 /**
  * "Last refreshed …" line with client-side relative time.
@@ -10,7 +11,8 @@ import { formatGeneratedAt } from "@/lib/tenders-shared"
  * swaps in "12 minutes ago" once mounted and keeps it fresh every 30 seconds. Starting
  * from `null` keeps hydration clean.
  */
-export default function RelativeTime({ iso }: { iso: string }) {
+export default function RelativeTime({ iso, renderedAt }: { iso: string; renderedAt: string }) {
+  const stale = isStale(iso, useNow(renderedAt))
   const [label, setLabel] = useState<string | null>(null)
 
   useEffect(() => {
@@ -51,7 +53,9 @@ export default function RelativeTime({ iso }: { iso: string }) {
       <time dateTime={iso} className="font-semibold text-white">
         {label ?? formatGeneratedAt(iso)}
       </time>
-      <span className="text-white/60"> — refreshes every 3 hours</span>
+      <span className="text-white/60">
+        {stale ? " — a refresh is overdue, so check tenders.go.ke for what is open now" : " — refreshes every 3 hours"}
+      </span>
     </p>
   )
 }

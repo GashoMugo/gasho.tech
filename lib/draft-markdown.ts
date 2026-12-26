@@ -34,11 +34,27 @@ const BULLET = /^[-*]\s+(\[[ xX]\]\s*)?(.*)$/
 const TABLE_ROW = /^\|.*\|$/
 const TABLE_RULE = /^\|(\s*:?-{3,}:?\s*\|)+$/
 
-function cells(row: string): Inline[][] {
-  return row
-    .slice(1, -1)
-    .split("|")
-    .map((cell) => parseInline(cell.trim()))
+/**
+ * The drafter does not escape "|" inside a cell (it writes patterns there), so whatever runs
+ * past the header's column count belongs to the last column. `columns` 0 means no header.
+ */
+function cells(row: string, columns = 0): Inline[][] {
+  const parts = row.slice(1, -1).split("|")
+  if (columns > 0 && parts.length > columns) parts.push(parts.splice(columns - 1).join("|"))
+  return parts.map((cell) => parseInline(cell.trim()))
+}
+
+/** Drop the drafter's notes to the bid writer ("TODO(human): …") before showing a draft. */
+export function withoutDraftingNotes(blocks: DraftBlock[]): DraftBlock[] {
+  const isNote = (parts: Inline[]) => parts.some((part) => part.text.includes("TODO("))
+  return blocks.flatMap((block): DraftBlock[] => {
+    if (block.kind === "list") {
+      const items = block.items.filter((item) => !isNote(item.inlines))
+      return items.length > 0 ? [{ ...block, items }] : []
+    }
+    if (block.kind === "table") return [block]
+    return isNote(block.inlines) ? [] : [block]
+  })
 }
 
 /** Parse a draft section body into blocks. Never throws; unknown lines become paragraphs. */
@@ -58,10 +74,11 @@ export function parseDraftMarkdown(body: string): DraftBlock[] {
       while (i < lines.length && TABLE_ROW.test(lines[i].trim())) rows.push(lines[i++].trim())
       const body = rows.filter((row) => !TABLE_RULE.test(row))
       const hasHeader = rows.length > 1 && TABLE_RULE.test(rows[1])
+      const header = hasHeader ? cells(body[0]) : []
       blocks.push({
         kind: "table",
-        header: hasHeader ? cells(body[0]) : [],
-        rows: (hasHeader ? body.slice(1) : body).map(cells),
+        header,
+        rows: (hasHeader ? body.slice(1) : body).map((row) => cells(row, header.length)),
       })
       continue
     }

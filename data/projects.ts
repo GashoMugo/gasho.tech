@@ -583,19 +583,19 @@ export const projects: Project[] = [
   {
     slug: "tender-rfq-finder",
     title: "Tender / RFQ Finder + Bid Drafter",
-    tagline: "Scans Kenyan tender boards for the RFQs a business can actually win, then drafts the response.",
+    tagline: "Scans Kenya's national tender portal, ranks what fits, then drafts the response.",
     problem:
       "Kenyan SMEs and contractors read tenders.go.ke and dozens of county portals by hand " +
       "every week. Promising RFQs slip past unnoticed, deadlines get missed in the noise, and " +
       "every bid restarts the same boilerplate from a blank page.",
     workflow:
-      "1. Fetch the open tenders from Kenya's national procurement portal — 500+ live per run — " +
+      "1. Fetch open tenders from Kenya's national procurement portal — a batch of 300 per run — " +
       "with graceful degradation when a source is blocked or stale.\n" +
       "2. Score every tender 0–5 on five axes: capability fit, deadline feasibility, buyer " +
       "credibility, value attractiveness and competition. Deterministic rubric — same input, " +
       "same scores, and every number traces back to a real source URL.\n" +
       "3. Flag the top picks and write a first-draft bid response for each: company profile, " +
-      "capability mapping to the tender's requirements, compliance checklist, pricing placeholder.\n" +
+      "capability mapping to the tender's requirements and a compliance checklist.\n" +
       "4. Ship one ranked report, deadline-aware and ready to work from.",
     agentArchitecture: {
       models: ["Deterministic Python pipeline — no model in the scoring path"],

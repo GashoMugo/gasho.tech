@@ -3,34 +3,32 @@ import Link from "next/link"
 import { ArrowLeft, ExternalLink, Radio } from "lucide-react"
 import BidDraftPanel from "@/components/tenders/bid-draft"
 import TenderExplorer from "@/components/tenders/tender-explorer"
+import HeroSummary from "@/components/tenders/hero-summary"
 import RelativeTime from "@/components/tenders/relative-time"
+import TopPicks, { LiveDeadline } from "@/components/tenders/top-picks"
 import {
-  deadlineLabel,
-  deadlineTone,
-  formatDeadline,
+  formatGeneratedAt,
   loadTendersSnapshot,
-  type DeadlineTone,
-  type SourceHealth,
   type TenderRecord,
   type TopPick,
 } from "@/lib/tenders"
 
 // The snapshot file is rewritten by the tender-finder pipeline every 3 hours; this page
-// re-reads it at most every 30 minutes, so the table and days-left colours stay close
-// to the truth without rebuilding the site.
+// re-reads it at most every 30 minutes. Days-left figures and closed tenders follow the
+// visitor's clock (components/tenders/use-now.ts), so they stay right if refreshes stop.
 export const revalidate = 1800
 
 export const metadata: Metadata = {
   title: "Kenyan Tender Radar",
   description:
-    "A ranked readout of the open tenders on Kenya's national procurement portal — scored on five plain axes, with a first-draft bid response for the top picks. Refreshed every 3 hours.",
+    "A ranked readout of open tenders on Kenya's national procurement portal — scored on five plain axes, with a first-draft bid response for the top picks. Refreshed every 3 hours.",
   alternates: {
     canonical: "https://gashotech.com/tenders",
   },
   openGraph: {
     title: "Kenyan Tender Radar | GashoTech",
     description:
-      "A ranked readout of the open tenders on Kenya's national procurement portal — scored on five plain axes, with a first-draft bid response for the top picks.",
+      "A ranked readout of open tenders on Kenya's national procurement portal — scored on five plain axes, with a first-draft bid response for the top picks.",
     url: "https://gashotech.com/tenders",
     siteName: "GashoTech",
     locale: "en_KE",
@@ -41,43 +39,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kenyan Tender Radar | GashoTech",
     description:
-      "A ranked readout of the open tenders on Kenya's national procurement portal — scored on five plain axes, with a first-draft bid response for the top picks.",
+      "A ranked readout of open tenders on Kenya's national procurement portal — scored on five plain axes, with a first-draft bid response for the top picks.",
     images: [{ url: "https://gashotech.com/images/gashotech_logo.webp" }],
   },
 }
-
-/* ── Small presentational helpers ─────────────────────────────────────────────── */
-
-const TONE_CLASSES: Record<DeadlineTone, string> = {
-  closed: "text-muted-foreground/70",
-  urgent: "text-red-600 dark:text-red-400 font-semibold",
-  soon: "text-amber-600 dark:text-amber-400 font-medium",
-  open: "text-emerald-600 dark:text-emerald-400",
-}
-
-const SOURCE_STATUS_CLASSES: Record<SourceHealth["status"], string> = {
-  ok: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400",
-  degraded: "bg-amber-500/15 text-amber-700 dark:text-amber-400",
-  failed: "bg-red-500/15 text-red-700 dark:text-red-400",
-}
-
-function DeadlineCell({ deadline, now }: { deadline: string; now: Date }) {
-  const tone = deadlineTone(deadline, now)
-  return (
-    <div className="whitespace-nowrap">
-      <div className="text-sm">{formatDeadline(deadline)}</div>
-      <div className={`text-xs ${TONE_CLASSES[tone]}`}>{deadlineLabel(deadline, now)}</div>
-    </div>
-  )
-}
-
-const SCORE_COLUMNS: Array<{ key: keyof TenderRecord["scores"]; short: string; full: string }> = [
-  { key: "capability", short: "Cap", full: "Capability fit" },
-  { key: "deadline_feasibility", short: "Dead", full: "Deadline feasibility" },
-  { key: "buyer_credibility", short: "Buy", full: "Buyer credibility" },
-  { key: "value", short: "Value", full: "Value attractiveness" },
-  { key: "competition", short: "Comp", full: "Competition" },
-]
 
 /* ── Page ─────────────────────────────────────────────────────────────────────── */
 
@@ -85,22 +50,23 @@ export default function TendersPage() {
   const { state, snapshot } = loadTendersSnapshot()
   const now = new Date()
 
+  const renderedAt = now.toISOString()
   const topPicks: TopPick[] = state === "ready" ? snapshot.top_picks.slice(0, 3) : []
-  const ranked: TenderRecord[] = state === "ready" ? snapshot.tenders.slice(0, 50) : []
+  // Capability 2+ means the notice mentions a scored keyword. 1 is only "a services notice".
+  const ranked: TenderRecord[] =
+    state === "ready" ? snapshot.tenders.filter((t) => t.scores.capability >= 2).slice(0, 50) : []
+  const scored = state === "ready" ? snapshot.totals.scored : 0
+  const workingSources = state === "ready" ? snapshot.source_health.filter((s) => s.records > 0) : []
 
   return (
     <div className="pt-16">
       {/* Hero */}
       <div className="jumbotron text-center">
         <h1 className="text-4xl md:text-5xl font-bold mb-6">Kenyan Tender Radar</h1>
-        <p className="text-lg text-white/90 max-w-3xl mx-auto">
-          Every open tender on Kenya&apos;s national procurement portal, scored on five plain
-          axes and ranked — so a small bidding team spends its hours on the opportunities it
-          can actually win, with a first-draft response ready for the top picks.
-        </p>
+        <HeroSummary scored={scored} generatedAt={snapshot?.generated_at ?? null} renderedAt={renderedAt} />
         <div className="mt-4 flex justify-center">
           {snapshot ? (
-            <RelativeTime iso={snapshot.generated_at} />
+            <RelativeTime iso={snapshot.generated_at} renderedAt={renderedAt} />
           ) : (
             <p className="text-sm text-white/80">First refresh pending</p>
           )}
@@ -121,7 +87,7 @@ export default function TendersPage() {
         <div className="container mx-auto px-4 py-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
           <a href="#top-picks" className="text-muted-foreground hover:text-[#1abc9c] transition-colors">Top picks</a>
           <a href="#ranked-tenders" className="text-muted-foreground hover:text-[#1abc9c] transition-colors">Ranked tenders</a>
-          <a href="#source-health" className="text-muted-foreground hover:text-[#1abc9c] transition-colors">Source health</a>
+          <a href="#source" className="text-muted-foreground hover:text-[#1abc9c] transition-colors">Source</a>
           <a href="#how-it-works" className="text-muted-foreground hover:text-[#1abc9c] transition-colors">How it works</a>
           <a href="#scoring-rubric" className="text-muted-foreground hover:text-[#1abc9c] transition-colors">Scoring rubric</a>
           <a href="#requirements" className="text-muted-foreground hover:text-[#1abc9c] transition-colors">Requirements</a>
@@ -172,116 +138,70 @@ export default function TendersPage() {
               {/* ── Top picks ─────────────────────────────────────────────────── */}
               <section id="top-picks" className="scroll-offset mb-14">
                 <h2 className="text-2xl font-bold mb-2">Top picks</h2>
-                {topPicks.length === 0 ? (
-                  <p className="bg-card border border-border/50 rounded-xl p-6 text-muted-foreground max-w-3xl leading-relaxed">
-                    No top picks in this run. A tender gets a bid draft only if its capability
-                    fit is 3 or more and there are at least 3 days left to prepare, and none in
-                    this run meets both.
-                  </p>
-                ) : (
-                  <p className="text-muted-foreground mb-6 max-w-3xl leading-relaxed">
-                    The highest-scoring tenders in this run that fit and still leave time to
-                    prepare. Each one comes with a first-draft bid response — open the sections
-                    to see the company profile, capability mapping, compliance checklist and
-                    pricing placeholder.
-                  </p>
-                )}
-                <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                  {topPicks.map((pick) => (
-                    <article
-                      key={pick.rank}
-                      className="flex flex-col bg-card rounded-xl p-6 shadow-sm border border-border/50 hover:border-[#1abc9c]/50 transition-colors"
-                    >
-                      <div className="flex items-start justify-between gap-3 mb-3">
-                        <span className="shrink-0 w-8 h-8 rounded-full bg-[#1abc9c]/15 text-[#1abc9c] flex items-center justify-center text-sm font-semibold">
-                          {pick.rank}
-                        </span>
-                        <span className="shrink-0 rounded-full bg-[#1abc9c]/10 text-[#1abc9c] px-3 py-1 text-xs font-semibold">
-                          {pick.total} / 25
-                        </span>
-                      </div>
-                      <h3 className="font-semibold leading-snug mb-1 [overflow-wrap:anywhere]">{pick.title}</h3>
-                      <p className="text-sm text-muted-foreground mb-3">{pick.buyer}</p>
-                      <div className="mb-4">
-                        <DeadlineCell deadline={pick.deadline} now={now} />
-                      </div>
-                      <a
-                        href={pick.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-[#1abc9c] hover:text-[#16a085] font-medium text-sm transition-colors"
+                <TopPicks
+                  renderedAt={renderedAt}
+                  picks={topPicks.map((pick) => ({
+                    deadline: pick.deadline,
+                    card: (
+                      <article
+                        key={pick.rank}
+                        className="flex flex-col bg-card rounded-xl p-6 shadow-sm border border-border/50 hover:border-[#1abc9c]/50 transition-colors"
                       >
-                        <ExternalLink className="w-4 h-4" />
-                        Tender notice
-                      </a>
-                      <BidDraftPanel draft={pick.draft} />
-                    </article>
-                  ))}
-                </div>
+                        <div className="flex items-start justify-between gap-3 mb-3">
+                          <span className="shrink-0 w-8 h-8 rounded-full bg-[#1abc9c]/15 text-[#1abc9c] flex items-center justify-center text-sm font-semibold">
+                            {pick.rank}
+                          </span>
+                          <span className="shrink-0 rounded-full bg-[#1abc9c]/10 text-[#1abc9c] px-3 py-1 text-xs font-semibold">
+                            {pick.total} / 25
+                          </span>
+                        </div>
+                        <h3 className="font-semibold leading-snug mb-1 [overflow-wrap:anywhere]">{pick.title}</h3>
+                        <p className="text-sm text-muted-foreground mb-3">{pick.buyer}</p>
+                        <div className="mb-4">
+                          <LiveDeadline deadline={pick.deadline} renderedAt={renderedAt} />
+                        </div>
+                        <a
+                          href={pick.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-[#1abc9c] hover:text-[#16a085] font-medium text-sm transition-colors"
+                        >
+                          <ExternalLink className="w-4 h-4" />
+                          Tender notice
+                        </a>
+                        <BidDraftPanel draft={pick.draft} />
+                      </article>
+                    ),
+                  }))}
+                />
               </section>
 
               {/* ── Ranked table ──────────────────────────────────────────────── */}
               <section id="ranked-tenders" className="scroll-offset mb-14">
                 <h2 className="text-2xl font-bold mb-2">Ranked tenders</h2>
                 <p className="text-muted-foreground mb-6 max-w-3xl leading-relaxed">
-                  Every scored tender in this run, ordered by total score. Filter by sector
-                  and buyer level, or narrow to what&apos;s closing soon. The five dim columns
+                  The highest-ranked open tenders in this run whose notice mentions at least one
+                  ICT or consultancy keyword, such as software, network or system; the rest are
+                  left out, so rank numbers can skip. A keyword match is only a first filter, so
+                  read the notice before judging fit. Filter by sector and buyer level, or narrow
+                  to what&apos;s closing soon. The five dim columns
                   are the individual axis scores (0–5 each); the deadline column colours the
                   time left — red within 3 days, amber within 7, green beyond.
                 </p>
-                <TenderExplorer
-                  tenders={ranked}
-                  referenceAt={state === "ready" ? snapshot.generated_at : new Date().toISOString()}
-                />
+                <TenderExplorer tenders={ranked} renderedAt={renderedAt} />
               </section>
 
-              {/* ── Source health strip ───────────────────────────────────────── */}
-              <section id="source-health" className="scroll-offset mb-14">
-                <h2 className="text-2xl font-bold mb-2">Source health</h2>
-                <p className="text-muted-foreground mb-6 max-w-3xl leading-relaxed">
-                  What this run actually saw while fetching. A degraded or failed source is
-                  shown as-is — it means fewer records were scored from that stream, not that
-                  the numbers were adjusted.
-                </p>
-                <div className="bg-card rounded-xl border border-border/50 shadow-sm p-5">
-                  <div className="flex flex-wrap gap-3">
-                    {snapshot.source_health.map((source) => (
-                      <div
-                        key={source.source}
-                        className={`flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold ${SOURCE_STATUS_CLASSES[source.status]}`}
-                      >
-                        <span className="capitalize">{source.status}</span>
-                        <span className="font-normal opacity-90">{source.source}</span>
-                        <span className="font-normal opacity-70">· {source.records} records</span>
-                      </div>
-                    ))}
-                  </div>
-                  <ul className="mt-4 space-y-1.5">
-                    {snapshot.source_health.map((source) => (
-                      <li key={`${source.source}-detail`} className="text-sm text-muted-foreground leading-relaxed">
-                        <span className="font-medium text-foreground/80">{source.source}:</span> {source.detail}
-                      </li>
-                    ))}
-                  </ul>
-                  <dl className="mt-5 pt-4 border-t border-border/50 grid grid-cols-2 sm:grid-cols-4 gap-4 text-sm">
-                    <div>
-                      <dt className="text-xs text-muted-foreground uppercase tracking-wide">Records scored</dt>
-                      <dd className="font-semibold tabular-nums">{snapshot.run.records_scored}</dd>
-                    </div>
-                    <div>
-                      <dt className="text-xs text-muted-foreground uppercase tracking-wide">Run elapsed</dt>
-                      <dd className="font-semibold tabular-nums">{snapshot.run.elapsed_seconds}s</dd>
-                    </div>
-                    <div>
-                      <dt className="text-xs text-muted-foreground uppercase tracking-wide">HTTP requests</dt>
-                      <dd className="font-semibold tabular-nums">{snapshot.run.http_requests}</dd>
-                    </div>
-                    <div>
-                      <dt className="text-xs text-muted-foreground uppercase tracking-wide">Budget</dt>
-                      <dd className="font-semibold">{snapshot.run.budget_status}</dd>
-                    </div>
-                  </dl>
-                </div>
+              {/* ── Source ────────────────────────────────────────────────────── */}
+              <section id="source" className="scroll-offset mb-14">
+                <h2 className="text-2xl font-bold mb-2">Source</h2>
+                <ul className="bg-card rounded-xl border border-border/50 shadow-sm p-5 space-y-1.5 text-sm text-muted-foreground">
+                  {workingSources.map((source) => (
+                    <li key={source.source}>
+                      <span className="font-medium text-foreground/80">{source.source}</span> ·{" "}
+                      {source.records} tenders read, {formatGeneratedAt(snapshot.generated_at)}
+                    </li>
+                  ))}
+                </ul>
               </section>
             </>
           )}
@@ -297,7 +217,7 @@ export default function TendersPage() {
               {[
                 {
                   title: "Fetch",
-                  body: "Each run pulls the open tender listings from Kenya's national public procurement portal (tenders.go.ke), where procuring entities — TSC, county governments, parastatals — are required to publish. When a feed is blocked, stale or failing, the run records that instead of papering over it.",
+                  body: "Each run reads a batch of the open tender listings on Kenya's national public procurement portal (tenders.go.ke), where procuring entities — TSC, county governments, parastatals — are required to publish. It does not read the whole portal, so check there too.",
                 },
                 {
                   title: "Score",
@@ -309,7 +229,7 @@ export default function TendersPage() {
                 },
                 {
                   title: "Draft",
-                  body: "For the top picks, the tool writes a first-draft bid response — company profile, capability mapping to the tender's requirements, compliance checklist and a pricing placeholder. A starting page, not a finished submission.",
+                  body: "For the top picks, the tool writes a first-draft bid response — company profile, capability mapping to the tender's requirements and a compliance checklist. A starting page, not a finished submission.",
                 },
               ].map((step, index) => (
                 <li key={step.title} className="flex gap-4 bg-card rounded-lg p-5 shadow-sm">
@@ -425,8 +345,8 @@ export default function TendersPage() {
           <section id="bid-drafts-guide" className="scroll-offset mb-14">
             <h2 className="text-2xl font-bold mb-2">What the bid drafts give you</h2>
             <p className="text-muted-foreground mb-6 max-w-3xl leading-relaxed">
-              Each top pick ships with four draft blocks, written from the tender notice
-              itself. They are a first page — everything in them must be checked against the
+              Each top pick ships with three draft blocks, written from the tender notice
+              itself. Pricing is yours to set, so none is shown. They are a first page — everything in them must be checked against the
               real tender documents before it goes anywhere near a submission.
             </p>
             <div className="grid gap-4 md:grid-cols-2">
@@ -442,10 +362,6 @@ export default function TendersPage() {
                 {
                   title: "Compliance checklist",
                   body: "The documents and registrations the notice asks for — tax compliance, registrations, bid security, samples — listed so nothing is discovered the night before the deadline.",
-                },
-                {
-                  title: "Pricing placeholder",
-                  body: "Where the numbers go and how to structure the pricing schedule against the tender's bill of quantities. It is deliberately a placeholder — your costs and margins are yours to set.",
                 },
               ].map((item) => (
                 <div key={item.title} className="bg-card rounded-lg p-5 shadow-sm">
@@ -521,7 +437,7 @@ export default function TendersPage() {
               {[
                 {
                   q: "How is this different from tenders.go.ke and the government sites?",
-                  a: "tenders.go.ke (PPIP) is the official national portal — the legal source of truth where every public entity must publish opportunities, addenda and awards. It lists everything, and you scan and judge fit for yourself. The Kenya Gazette and county portals add legal notices and local listings, many stale or PDF-only. Tender Radar is a working layer on top of PPIP: every 3 hours it re-reads the active tenders, scores each one for fit across five axes, flags deadlines, ranks the top 50 and drafts first-cut bid responses for the top picks. PPIP is where you bid; Tender Radar is where you decide what to bid on. Every row links to the official notice, and all submissions happen through the official process.",
+                  a: "tenders.go.ke (PPIP) is the official national portal — the legal source of truth where every public entity must publish opportunities, addenda and awards. It lists everything, and you scan and judge fit for yourself. The Kenya Gazette and county portals add legal notices and local listings, many stale or PDF-only. Tender Radar is a working layer on top of PPIP: every 3 hours it reads a batch of the active tenders (not all of them), scores each one for fit across five axes, flags deadlines, ranks them and drafts first-cut bid responses for the top picks. PPIP is where you bid; Tender Radar is where you decide what to bid on. Every row links to the official notice, and all submissions happen through the official process.",
                 },
                 {
                   q: "How often is this refreshed?",
