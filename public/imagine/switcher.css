@@ -1,0 +1,20 @@
+/* Written by scripts/sync-imagine.mjs */
+:where(gt-form) { display: block; }
+gt-form p { margin: 0 0 .75rem; }
+#contact gt-form { align-self: start; }
+#contact gt-form a { display: flex; width: 100%; justify-content: center; padding: 15px 26px; text-decoration: none; }
+html body footer { padding-bottom: 6rem; }
+details.gt-switch { position: fixed; z-index: 90; left: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); margin: 0; padding: 0; font: 600 15px/1.2 system-ui, sans-serif; letter-spacing: 0; text-align: left; transition: opacity .2s; }
+details.gt-switch.gt-right { left: auto; right: 12px; }
+details.gt-switch.gt-tucked:not([open]):not(:focus-within) { opacity: 0; pointer-events: none; }
+details.gt-switch > summary { box-sizing: border-box; display: flex; align-items: center; min-height: 44px; padding: 0 16px; list-style: none; cursor: pointer; border-radius: 99px; border: 1px solid #1abc9c; background: #062420; color: #fff; box-shadow: 0 4px 14px rgb(0 0 0 / .28); }
+details.gt-switch > summary::-webkit-details-marker { display: none; }
+details.gt-switch > div { position: absolute; left: 0; bottom: 52px; display: grid; min-width: 220px; padding: 6px; gap: 2px; border-radius: 14px; border: 1px solid #1abc9c; background: #062420; box-shadow: 0 10px 30px rgb(0 0 0 / .35); }
+details.gt-switch.gt-right > div { left: auto; right: 0; }
+details.gt-switch a { box-sizing: border-box; display: flex; align-items: center; min-height: 44px; margin: 0; padding: 0 12px; border-radius: 9px; color: #fff; font: inherit; text-decoration: none; white-space: nowrap; }
+details.gt-switch a:hover { background: #0e7c67; text-decoration: none; }
+details.gt-switch :focus-visible { outline: 3px solid #ffd27a; outline-offset: 2px; }
+html:has([aria-controls][aria-expanded="true"]) details.gt-switch { display: none; }
+@media (max-width: 600px) { .live .cue { left: 10rem; right: .75rem; } }
+@media print { details.gt-switch { display: none; } }
+@media (prefers-reduced-motion: reduce) { details.gt-switch { transition: none; } }

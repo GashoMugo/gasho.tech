@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { designs } from "./data/imagine.ts";
 
 /**
  * When this bundle was built, baked in at build time.
@@ -21,6 +22,10 @@ const nextConfig: NextConfig = {
       { pathname: "/images/**" },
       { pathname: "/images/**", search: "?v=*" },
     ],
+  },
+  // The designs on /imagine are static pages in public/imagine/.
+  async rewrites() {
+    return designs.map(({ href }) => ({ source: href, destination: `${href}/index.html` }));
   },
   async redirects() {
     return [
