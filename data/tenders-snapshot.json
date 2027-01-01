@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T03:00:34+03:00",
+  "generated_at": "2027-01-01T13:16:17+03:00",
   "generator": "tender-finder",
   "run": {
-    "elapsed_seconds": 32.1,
+    "elapsed_seconds": 30.5,
     "http_requests": 1,
     "records_scored": 300,
     "records_excluded": 16,
-    "budget_status": "within cap (elapsed 32s < 600s)"
+    "budget_status": "within cap (elapsed 30s < 600s)"
   },
   "source_health": [
     {
       "source": "PPIP / tenders.go.ke (national portal API)",
       "status": "ok",
       "records": 300,
-      "detail": "fetched 30 page(s) of 1050 active tenders (300 records parsed)"
+      "detail": "fetched 30 page(s) of 996 active tenders (300 records parsed)"
     },
     {
       "source": "County portals (WordPress REST: Kisumu, Kajiado)",
       "status": "degraded",
       "records": 0,
-      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-11-26 · kajiado-county: category 'tenders' (8 posts), fetched 8, newest 2019-04-23, cutoff 2026-11-26"
+      "detail": "kisumu-county: category 'tender-notice' (8 posts), fetched 8, newest 2020-09-21, cutoff 2026-12-02 · kajiado-county: category 'tenders' (8 posts), fetched 8, newest 2019-04-23, cutoff 2026-12-02"
     },
     {
       "source": "Kenya Gazette (kenyalaw.org archive)",
@@ -32,86 +32,29 @@
   "tenders": [
     {
       "rank": 1,
-      "title": "SUPPLY, INSTALLATION, CONFIGURATION,INTEGRATION,TESTING,TRAINING AND COMMISSIONING OF COMPREHENSIVE DIGITAL PATIENT QUEUE AND FLOW MANAGEMENT SYSTEM,BIOMETRIC STAFF DATA CAPTURE,STAFF TIME AND ATTENDANCE MANAGEMENT SYSTEM AND IP CCTV SURVEILLANCE SYSTEM",
-      "buyer": "Kisii County Government",
-      "category": "Works",
-      "deadline": "2026-12-28 11:00",
+      "title": "Brixton security services",
+      "buyer": "KENYA INDUSTRIAL TRAINING INSTITUTE",
+      "category": "Non Consultancy Services",
+      "deadline": "2027-01-04 10:00",
       "scores": {
-        "capability": 5,
-        "deadline_feasibility": 1,
+        "capability": 2,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
-        "competition": 0
+        "competition": 2
       },
       "total": 13,
-      "url": "https://tenders.go.ke/tenders/317110",
+      "url": "https://tenders.go.ke/tenders/280701",
       "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "county"
+      "sector": "security-facility",
+      "buyer_level": "other"
     },
     {
       "rank": 2,
-      "title": "Supply, Installation, Testing, and Commissioning of A 130.6 kWp / 125 kWac grid-tied hybrid solar PV Carport system with 260 kWh Lithium-ION (LiFePO4) Battery Energy storage system (BESS)",
-      "buyer": "Bureti Technical Training Institute",
-      "category": "Goods",
-      "deadline": "2026-12-28 11:00",
-      "scores": {
-        "capability": 2,
-        "deadline_feasibility": 1,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/317217",
-      "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "other"
-    },
-    {
-      "rank": 3,
-      "title": "PROPOSEDPROVISION OF TRAINING OF SHORT COURSES(PLUMBING ,ELECTREICAL, COSMETOLOGY AND HOSPITALY COURSE) MUKURWE-INI CONSTITUENCY APPLICANTS",
-      "buyer": "MUKURWEINI NGCDF",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-29 10:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/317437",
-      "source": "ppip",
-      "sector": "training-capacity",
-      "buyer_level": "ngcdf"
-    },
-    {
-      "rank": 4,
-      "title": "PROVISION OF MEDICAL INSURANCE COVER",
-      "buyer": "NGCDF MVITA",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-30 10:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 3
-      },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/316914",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "ngcdf"
-    },
-    {
-      "rank": 5,
-      "title": "SUPPLY, INSTALLATION, CONFIGURATION AND COMMISSIONING OF NETWORK SWITCHES AND WIRELESS ACCESS POINTS FOR KENYATTA NATIONAL HOSPITAL",
+      "title": "SUPPLY, INSTALLATION, CONFIGURATION AND COMMISSIONING OF SECURITY SCREENING AND ACCESSORIES FOR KENYATTA NATIONAL HOSPITAL",
       "buyer": "Kenyatta National Hospital",
       "category": "Goods",
-      "deadline": "2026-12-30 10:00",
+      "deadline": "2027-01-05 10:00",
       "scores": {
         "capability": 2,
         "deadline_feasibility": 2,
@@ -120,17 +63,17 @@
         "competition": 2
       },
       "total": 13,
-      "url": "https://tenders.go.ke/tenders/317112",
+      "url": "https://tenders.go.ke/tenders/317176",
       "source": "ppip",
-      "sector": "ict-digital",
+      "sector": "goods-supplies",
       "buyer_level": "state-corporation"
     },
     {
-      "rank": 6,
-      "title": "PROPOSED CONSTRUCTION OF NKAMA DIGITAL HUB",
-      "buyer": "NG-CDF KAJIADO SOUTH",
-      "category": "Works",
-      "deadline": "2026-12-30 10:00",
+      "rank": 3,
+      "title": "CONSULTANCY SERVICE FOR UNDERTAKING, FEASIBLITY STUDY, DEVELOPING DESIGNS, BILLS OF QUANTITIES, TENDERING DOCUMENTS AND PROJECT MANAGEMENT DURING IMPLEMENTATION PHASE FOR THE STATE-OF-THE-ART NATIONAL QUALITY CONTROL LABORATORY",
+      "buyer": "NATIONAL QUALITY CONTROL LABORATORY",
+      "category": "Consultancy Services",
+      "deadline": "2027-01-06 10:00",
       "scores": {
         "capability": 2,
         "deadline_feasibility": 2,
@@ -139,93 +82,150 @@
         "competition": 2
       },
       "total": 13,
-      "url": "https://tenders.go.ke/tenders/317275",
+      "url": "https://tenders.go.ke/tenders/316121",
       "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "ngcdf"
+      "sector": "consultancy",
+      "buyer_level": "national"
+    },
+    {
+      "rank": 4,
+      "title": "REQUEST FOR PROPOSAL (RFP) PROVISION OF FORMULARY MANAGEMENT SERVICES FOR THE SHA PHARMACY BENEFIT SOLUTION AND CHRONIC DISEASE REGISTRY",
+      "buyer": "Social Health Authority (SHA)",
+      "category": "Consultancy Services",
+      "deadline": "2027-01-04 10:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/318230",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "state-corporation"
+    },
+    {
+      "rank": 5,
+      "title": "PROVISION OF CATERING SERVICES DURING SEED DISTRIBUTION.",
+      "buyer": "Trans Nzoia County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2027-01-04 11:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/317402",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 6,
+      "title": "REQUEST FOR PROPOSAL: TO CONDUCT ENVIRONMENTAL AND SOCIAL IMPACT ASSESSMENT (ESIA) STUDIES.",
+      "buyer": "Meru County Government",
+      "category": "Consultancy Services",
+      "deadline": "2027-01-04 11:00",
+      "scores": {
+        "capability": 1,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/317888",
+      "source": "ppip",
+      "sector": "consultancy",
+      "buyer_level": "county"
     },
     {
       "rank": 7,
-      "title": "DESIGN, IMPLEMENTATION, DEPLOYMENT, CONFIGURATION, OPTIMIZATION, AND SUPPORT OF ENTERPRISE-GRADE FIREWALL SOLUTION FOR THE CENTRAL BANK OF KENYA-INSTITUTE OF MONETARY STUDIES TIER IV DATA CENTRE.",
-      "buyer": "Central Bank of Kenya",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-30 10:30",
+      "title": "REQUEST FOR PROPOSAL (RFP) for the Feasibility Study and Land Use Framework for Dual Purpose Wildlife and Livestock Corridors in Laikipia County",
+      "buyer": "Laikipia County Government",
+      "category": "Consultancy Services",
+      "deadline": "2027-01-04 12:00",
       "scores": {
-        "capability": 2,
+        "capability": 1,
         "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/317763",
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/317982",
       "source": "ppip",
-      "sector": "ict-digital",
-      "buyer_level": "other"
+      "sector": "consultancy",
+      "buyer_level": "county"
     },
     {
       "rank": 8,
-      "title": "CONSULTANCY SERVICES FOR CONDUCTING ENVIRONMENTAL AND SOCIAL IMPACT ASSESSMENT (ESIA) FOR PROPOSED FLLoCA CO-FUNDED PROJECTS IN SIAYA COUNTY",
-      "buyer": "Siaya County Government",
+      "title": "REQUEST FOR PROPOSAL (RFP) FOR PLANNING AND SURVEY OF KINAMBA TOWNSHIP IN LAIKIPIA COUNTY",
+      "buyer": "Laikipia County Government",
       "category": "Consultancy Services",
-      "deadline": "2026-12-30 12:00",
+      "deadline": "2027-01-04 12:00",
       "scores": {
-        "capability": 2,
+        "capability": 1,
         "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
-      "total": 13,
-      "url": "https://tenders.go.ke/tenders/317961",
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/317983",
       "source": "ppip",
-      "sector": "consultancy",
+      "sector": "other",
       "buyer_level": "county"
     },
     {
       "rank": 9,
-      "title": "CONSULTANCY SERVICE FOR DESIGN & CONSTRUCTION SUPERVISION OF INFRASTRUCTURE AT KENYA SCHOOL OF GOVERNMENT: KSG MASTER PLAN",
-      "buyer": "Kenya School Of Government",
-      "category": "Consultancy Services",
-      "deadline": "2026-12-28 11:00",
+      "title": "PROPOSED ROUTINE MAINTENANCE OF BORDER SECURITY ROADS FROM LOGOLOGO - GUDAS - SAMATE",
+      "buyer": "COUNTY COMMISSIONER MARSABIT",
+      "category": "Works",
+      "deadline": "2027-01-05 10:00",
       "scores": {
         "capability": 2,
-        "deadline_feasibility": 1,
-        "buyer_credibility": 5,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 4,
         "value": 2,
         "competition": 2
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/316791",
+      "url": "https://tenders.go.ke/tenders/318027",
       "source": "ppip",
-      "sector": "consultancy",
-      "buyer_level": "education"
+      "sector": "other",
+      "buyer_level": "county"
     },
     {
       "rank": 10,
-      "title": "CONSTRUCTION OF SONYO- CHESTA- KAKITOGHIN GRAVITY WATER SUPPLY PROJECT, COMPRISING OF PIPELINE WORKS, CONSTRUCTION OF A STORAGE WATER TANK AT KOKWOLILWO AND EXTENSION OF THE DISTRIBUTION NETWORK TO CHESTA, KAKITOGHIN AND SIRON (10KMs)",
-      "buyer": "West Pokot County Government",
+      "title": "PROPOSED ROUTINE MAINTENANCE OF BORDER SECURITY ROADS FROM DUKANA - KUBI ONGALBO - DIDANDIB THROUGH GARWOLE LINK ROAD",
+      "buyer": "COUNTY COMMISSIONER MARSABIT",
       "category": "Works",
-      "deadline": "2026-12-28 11:00",
+      "deadline": "2027-01-05 10:00",
       "scores": {
         "capability": 2,
-        "deadline_feasibility": 1,
-        "buyer_credibility": 5,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 4,
         "value": 2,
         "competition": 2
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317816",
+      "url": "https://tenders.go.ke/tenders/318034",
       "source": "ppip",
-      "sector": "ict-digital",
+      "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 11,
-      "title": "ROUTINE MAINTENANCE OF BURNT FOREST TOWNSHIP, PIPELINE ESTATE AND KEWAMDI PRIMARY ROADS IN AINABKOI/OLARE WARD, KAPBLUE AND CHESOGOR ROADS IN KAPTAGAT WARD",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Kikomba - Iviani - Katwii Rd (G21617)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:05",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -234,17 +234,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317702",
+      "url": "https://tenders.go.ke/tenders/317569",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "county"
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 12,
-      "title": "ROUTINE MAINTENANCE OF TURBO CENTRE-CEREAL & PEFA CHURCH TO MARK JUNCTION ROAD IN TAPSAGOI WARD, CHEPSAITA-KUNGUNA ROAD IN NG'ENYILEL WARD, AINAPNGETIK, KAPTUAI-KAPKINA, MAKUTI-KUKU JOINT & KAPLELACH-KAPRONO ROAD IN KAMAGUT WARD, KATANIN_ UMOJA AND AMANI ROADS IN KAPSAOS WARD, SIGOWET - AINAMOI-KWA SILAS ROADS IN KIPLOMBE WARD AND CHERAMEI CENTRE ROADS",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Kyeleni - Kitulini (D1193)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:29",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -253,36 +253,36 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317705",
+      "url": "https://tenders.go.ke/tenders/317579",
       "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "county"
+      "sector": "other",
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 13,
-      "title": "ROVISION OF CENTRAL BUSINESS DISTRICT (CBD) STREET CLEANING, SWEEPING, ACCESSIBLE SURFACE DRAINAGE CLEANING AND GREEN SPACE MAINTENANCE SERVICE",
-      "buyer": "Uasin Gishu County Government",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-29 10:30",
+      "title": "Nguluni - Kathaana(G22043)",
+      "buyer": "Kenya Rural Roads Authority",
+      "category": "Works",
+      "deadline": "2027-01-05 11:00",
       "scores": {
-        "capability": 1,
+        "capability": 0,
         "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
-        "competition": 2
+        "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317434",
+      "url": "https://tenders.go.ke/tenders/317582",
       "source": "ppip",
-      "sector": "security-facility",
-      "buyer_level": "county"
+      "sector": "other",
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 14,
-      "title": "ROUTINE MAINTENANCE OF CHELABAL CENTRE-ALI -REV. SAINA, LEGETET- KERENGUTSDA- KAPSANGA, KAMOSON-ATUREI-NDEMU, SAINA ESTATE AND MILIMANI-SHAMBA KUBWA ROADS IN KAPSERET SUBCOUNTY.",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Miseleni - Kindaruma Rd (C445)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -291,17 +291,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317700",
+      "url": "https://tenders.go.ke/tenders/317606",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "county"
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 15,
-      "title": "ROUTINE MAINTENANCE OF ASURURIET-CHEMAKAL ROAD IN TULWET/CHUIYAT WARD NDUNGULU-BARKEIWO & BARKEIWO-KAMUYU ROAD IN TARAKWA WARD KAPSAWEKNANDET-KIPSANO FOOTBRIDGE ROAD IN CHEPTIRET/KIPCHAMO WARD & CHEPTIRET TOWNSHIP IN CHEPTIRET/KIPCHAMO WARD",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Ekalakala-Masinga (C438)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -310,17 +310,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317701",
+      "url": "https://tenders.go.ke/tenders/317608",
       "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "county"
+      "sector": "other",
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 16,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT KAPKURES-SACH 4-SASITWO ROAD IN KARUNA/MEIBEKI WARD, KAPKORIO-PHILEMON-RCEA KIPNYIGEI ROAD IN SERGOIT WARD, MANYIM AND SOMEEK-KAPCHAKIR ROADS IN TEMBELIO WARD, AND ST. MARYS JUNCTION-TACHASIS DIP-BOMBO WATER POINT,SESIA PRY.-SIKOTWO JUNCTION, KAPGIDION CENTRE-KIPSAYA-KAPCHEMALUK JUNCTION AND MOIBEN CENTER ROADS IN MOIBEN WARD.",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Kaewa-Masinga (C449)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -329,17 +329,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317703",
+      "url": "https://tenders.go.ke/tenders/317609",
       "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "county"
+      "sector": "other",
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 17,
-      "title": "ROUTINE MAINTENANCE OF CHUNGA MALI-AIC MAJALIWA-KIBOROKWO, NUKIAT PRIMARY-MENGECH AND SPUR LINKS, SAISI-CHUKURA-KAPSUMBEIYWET, KAPSUMBEIYWET PRIMARY, MOSES KIPTANUI, BONDENI & RUNGUI, ZIWA MACHINE - CENTER BRIDGE IN ZIWA WARD & FEEDER ROADS-ROYAL MARKET AND UMOJA ESTATE AND NYARU-CHEMIMA-KAME ROADS IN SOY SUBCOUNTY",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Ndalani-Mamba (F2150)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -348,17 +348,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317704",
+      "url": "https://tenders.go.ke/tenders/317612",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "county"
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 18,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF NYALILBEI PRIMARY STREET, KABENES - RECHO ROAD_1, KABENES-RECHO ROAD_2, NYALILBEI-KAPROGONY IN ZIWA WARD.",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Kwa Kulu-Matamgini (G36195)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -367,17 +367,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317708",
+      "url": "https://tenders.go.ke/tenders/317616",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "county"
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 19,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF MUSTARD SEED ACADEMY-JNC C50 IN KAPKURES WARD.",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Muthwani-Kenol (C1334)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -386,17 +386,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317709",
+      "url": "https://tenders.go.ke/tenders/317618",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "county"
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 20,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF BLUE HILLS ACADEMY ECD-AIC SINENDET PRIMARY SCHOOL ROAD_1 IN KIPSOMBA WARD.",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Kathome Vota Road (P254_Machakos)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -405,17 +405,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317710",
+      "url": "https://tenders.go.ke/tenders/317625",
       "source": "ppip",
-      "sector": "other",
-      "buyer_level": "county"
+      "sector": "works-infrastructure",
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 21,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF KAPKUIS - ITIGO_ROAD_2 IN KUINET/KAPSUSWA WARD",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Kenol Masokani (Box Culvert) (G21161)",
+      "buyer": "Kenya Rural Roads Authority",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -424,17 +424,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317711",
+      "url": "https://tenders.go.ke/tenders/317632",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "county"
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 22,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF ST. PETER’S KIPSISEI ECD-SOIN PRIMARY SCHOOL IN NGENYILEL WARD ROADS IN KAPSAOS WARD, SIGOWET -AINAMOIKWA SILAS ROADS IN KIPLOMBE WARD AND CHERAMEI CENTRE ROADS",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Drilling, Development and Test Pumping of Production Boreholes - Batch 2 Sites in Turkana County-Kibish,Liwan, Katilu(2) and Korinyang",
+      "buyer": "Turkana County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 12:10",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -443,17 +443,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317712",
+      "url": "https://tenders.go.ke/tenders/313317",
       "source": "ppip",
-      "sector": "other",
+      "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 23,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF ST. JAMES LEBERIO PRIMARY SCHOOL-CHEPKATET-AIRPORT STREET_2 IN KAPSERET WARD",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Drilling, Development and Test Pumping of Production Boreholes - Batch 2 Sites in Turkana County Nge'u, Lokichoggio,Lopuski and Kainuk",
+      "buyer": "Turkana County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 12:10",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -462,17 +462,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317714",
+      "url": "https://tenders.go.ke/tenders/313321",
       "source": "ppip",
-      "sector": "other",
+      "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 24,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF PLANET ACADEMY ECDKAPKENDUIYWA-KASARANI-UNITY HOMES-GOODHOPE PRIMARY SCHOOL, PLANET ACADEMY ECD-KAPKENDUIYWA-ELDORET ACHIEVER’S ECD-KASARANI-UNITY HOMES, PLANET ACADEMY ECD-KAPKENDUIYWA-KASARANI-UNITY HOMES ROADS",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Drilling, Development and Test Pumping of Production Boreholes - Batch 2 Sites in Turkana County Kalokutanyang, Lolupe and Morulem",
+      "buyer": "Turkana County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 12:10",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -481,17 +481,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317715",
+      "url": "https://tenders.go.ke/tenders/313322",
       "source": "ppip",
-      "sector": "other",
+      "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 25,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF KAPLELACH SHOPPING CENTRE-TUMOIGE PRI SCH ROAD IN TULWET/CHUIYAT WARD",
-      "buyer": "Uasin Gishu County Government",
+      "title": "Drilling, Development and Test Pumping of Production Boreholes - Batch 2 Sites in Turkana County Lochor-Ekuyen,Nachechea- Lorengippi,Kakong'u and Lokape",
+      "buyer": "Turkana County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "deadline": "2027-01-05 12:10",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -500,55 +500,55 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317718",
+      "url": "https://tenders.go.ke/tenders/313325",
       "source": "ppip",
       "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 26,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF JERUSALEM BAPTIST ECD - KIPKABUS IN AINABKOI/OLARE WARD.",
-      "buyer": "Uasin Gishu County Government",
-      "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "title": "SUPPLY, INSTALLATION, CONFIGURATION AND COMMISSIONING OF PERIMETER FIREWALL FOR KENYATTA NATIONAL HOSPITAL.",
+      "buyer": "Kenyatta National Hospital",
+      "category": "Non Consultancy Services",
+      "deadline": "2027-01-06 10:00",
       "scores": {
-        "capability": 0,
+        "capability": 1,
         "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
-        "competition": 3
+        "competition": 2
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317720",
+      "url": "https://tenders.go.ke/tenders/317307",
       "source": "ppip",
-      "sector": "other",
-      "buyer_level": "county"
+      "sector": "goods-supplies",
+      "buyer_level": "state-corporation"
     },
     {
       "rank": 27,
-      "title": "OUTINE MAINTENANCE AND SPOT IMPROVEMENT OF TACHASIS PATH IN MOIBEN WARD.",
-      "buyer": "Uasin Gishu County Government",
-      "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "title": "PROVISION OF STAFF MEDICAL INSURANCE COVER",
+      "buyer": "Makueni County Government",
+      "category": "Non Consultancy Services",
+      "deadline": "2027-01-06 10:00",
       "scores": {
-        "capability": 0,
+        "capability": 1,
         "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
-        "competition": 3
+        "competition": 2
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317721",
+      "url": "https://tenders.go.ke/tenders/318093",
       "source": "ppip",
       "sector": "other",
       "buyer_level": "county"
     },
     {
       "rank": 28,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF CHEPKANGA ROAD 4CHEPKANGA ROAD 3CHEPKANGA ROAD 6 CHEPKANGA ROAD2 IN SERGOIT WARD.",
-      "buyer": "Uasin Gishu County Government",
-      "category": "Works",
-      "deadline": "2026-12-29 10:30",
+      "title": "SUPPLY AND DELIVERY OF TOYOTA 4×4 LANDCRUISER AMBULANCES",
+      "buyer": "Kilifi County Government",
+      "category": "Goods",
+      "deadline": "2027-01-06 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -557,93 +557,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317722",
+      "url": "https://tenders.go.ke/tenders/317745",
       "source": "ppip",
-      "sector": "works-infrastructure",
+      "sector": "goods-supplies",
       "buyer_level": "county"
     },
     {
       "rank": 29,
-      "title": "PROVISION OF DRIVING SCHOOL LESSONS TO YOUTHS IN UASIN GISHU COUNTY",
-      "buyer": "Uasin Gishu County Government",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-29 12:30",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/317420",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "county"
-    },
-    {
-      "rank": 30,
-      "title": "Provision of conference facilities and outside catering services to SHA offices under Framework agreement.",
-      "buyer": "Social Health Authority (SHA)",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-29 14:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/317232",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
-    },
-    {
-      "rank": 31,
-      "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GROUP LIFE )FOR EGERTON UNIVERSITY",
-      "buyer": "Egerton University",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-30 10:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/316909",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "education"
-    },
-    {
-      "rank": 32,
-      "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GENERAL INSURANCE SERVICES) FOR EGERTON UNIVERSITY",
-      "buyer": "Egerton University",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-30 10:00",
-      "scores": {
-        "capability": 1,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/316910",
-      "source": "ppip",
-      "sector": "other",
-      "buyer_level": "education"
-    },
-    {
-      "rank": 33,
-      "title": "ROUTINE MAINTENANCE AND SPOT IMPROVEMENT OF MORISSO EDUCATION CENTRE ECD_SUGOI ROAD_1 IN TAPSAGOI WARD",
-      "buyer": "Uasin Gishu County Government",
-      "category": "Works",
-      "deadline": "2026-12-30 10:30",
+      "title": "SUPPLY AND DELIVERY OF TOYOTA HIACE AMBULANCES",
+      "buyer": "Kilifi County Government",
+      "category": "Goods",
+      "deadline": "2027-01-06 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -652,17 +576,17 @@
         "competition": 3
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317713",
+      "url": "https://tenders.go.ke/tenders/317746",
       "source": "ppip",
-      "sector": "other",
+      "sector": "goods-supplies",
       "buyer_level": "county"
     },
     {
-      "rank": 34,
-      "title": "PROVISION OF COMPREHENSIVE INSURANCE COVER FOR MOTOR VEHICLES",
-      "buyer": "Kwale County Government",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-31 10:00",
+      "rank": 30,
+      "title": "PROVISION OF HYDROGEOLOGICAL SURVEY SERVICES",
+      "buyer": "ugenya technical and vocational college",
+      "category": "Consultancy Services",
+      "deadline": "2027-01-06 12:00",
       "scores": {
         "capability": 1,
         "deadline_feasibility": 2,
@@ -671,131 +595,207 @@
         "competition": 2
       },
       "total": 12,
-      "url": "https://tenders.go.ke/tenders/317254",
+      "url": "https://tenders.go.ke/tenders/318086",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "education"
+    },
+    {
+      "rank": 31,
+      "title": "ROUTINE MAINTENANCE OF (C1219) KATUIYO – CHEPKERO ROAD",
+      "buyer": "Kenya Rural Roads Authority",
+      "category": "Works",
+      "deadline": "2027-01-07 10:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 3
+      },
+      "total": 12,
+      "url": "https://tenders.go.ke/tenders/319135",
+      "source": "ppip",
+      "sector": "works-infrastructure",
+      "buyer_level": "state-corporation"
+    },
+    {
+      "rank": 32,
+      "title": "PROPOSED EXTENSION TO TUITION BLOCK AT THE PROPOSED ZIWA LA NG’OMBE SECONDARY SCHOOL (PHASE 3)",
+      "buyer": "NG-CDF NYALI",
+      "category": "Works",
+      "deadline": "2027-01-04 10:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 11,
+      "url": "https://tenders.go.ke/tenders/318663",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "ngcdf"
+    },
+    {
+      "rank": 33,
+      "title": "PROPOSED EXTENSION TO TUITION BLOCK AT THE PROPOSED MWEMBENI PRIMARY SCHOOL (PHASE 4)",
+      "buyer": "NG-CDF NYALI",
+      "category": "Works",
+      "deadline": "2027-01-04 10:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 11,
+      "url": "https://tenders.go.ke/tenders/318671",
+      "source": "ppip",
+      "sector": "other",
+      "buyer_level": "ngcdf"
+    },
+    {
+      "rank": 34,
+      "title": "ROUTINE MAINTENANCE OF GESIMA BOTANA – GETARE-OMOYO JUNCT-GESIMA WARD",
+      "buyer": "Nyamira County Government",
+      "category": "Works",
+      "deadline": "2027-01-04 10:30",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 11,
+      "url": "https://tenders.go.ke/tenders/317371",
       "source": "ppip",
       "sector": "other",
       "buyer_level": "county"
     },
     {
       "rank": 35,
-      "title": "PROVISION OF STAFF MEDICAL INSURANCE COVER",
-      "buyer": "Murang'a County Government",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-31 10:00",
+      "title": "ROUTINE MAINTENANCE OF MOGUMO –GESERO-NDURURUMO –RIAMANOTI – BOSAMARO WARD",
+      "buyer": "Nyamira County Government",
+      "category": "Works",
+      "deadline": "2027-01-04 10:30",
       "scores": {
-        "capability": 1,
+        "capability": 0,
         "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
-      "total": 12,
-      "url": "https://tenders.go.ke/tenders/318411",
+      "total": 11,
+      "url": "https://tenders.go.ke/tenders/317372",
       "source": "ppip",
       "sector": "other",
       "buyer_level": "county"
     },
     {
       "rank": 36,
-      "title": "PROVISION OF AGENCY MODEL SERVICES FOR SHIF CONTRIBUTION MOBILISATION (LOT 1: AGENT AGGREGATOR / AGENT AGGREGATOR; LOT 2: INSTITUTIONAL AGENTS; LOT 3: PUBLICITY, MARKETING AND BEHAVIOUR CHANGE COMMUNICATION SERVICES)",
-      "buyer": "Social Health Authority (SHA)",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-28 10:00",
+      "title": "ROUTINE MAINTENANCE OF NYABOMITE BRIDGE-NYABOMITE TBC-NYAMERU SDA–OTANYORE JUNCTION-BOGICHORA WARD.",
+      "buyer": "Nyamira County Government",
+      "category": "Works",
+      "deadline": "2027-01-04 10:30",
       "scores": {
-        "capability": 1,
-        "deadline_feasibility": 1,
+        "capability": 0,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317233",
+      "url": "https://tenders.go.ke/tenders/317374",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "state-corporation"
+      "buyer_level": "county"
     },
     {
       "rank": 37,
-      "title": "PROVISION OF HOSTEL SERVICES",
-      "buyer": "BONDO TECHNICAL TRAINING INSTITUTE",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-28 10:00",
+      "title": "ROUTINE MAINTENANCE OF EKORO-NYAMBOGO-MARANI-SIRATE TERMINUS SDA-SIRATE TBC MAGOMBO WARD",
+      "buyer": "Nyamira County Government",
+      "category": "Works",
+      "deadline": "2027-01-04 10:30",
       "scores": {
-        "capability": 1,
-        "deadline_feasibility": 1,
+        "capability": 0,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317688",
+      "url": "https://tenders.go.ke/tenders/317376",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "other"
+      "buyer_level": "county"
     },
     {
       "rank": 38,
-      "title": "SUPPLY, INSTALLATION, CONFIGURATION, TESTING AND COMMISSIONING OF WIRELESS AND STRUCTURED NETWORK INFRASTRUCTURE AND ENDPOINT SECURITY AT KTRH",
-      "buyer": "Kisii County Government",
-      "category": "Works",
-      "deadline": "2026-12-28 11:00",
+      "title": "SUPPLY AND DELIVERY OF TRACTOR TYRES AND TUBES",
+      "buyer": "Kwale County Government",
+      "category": "Goods",
+      "deadline": "2027-01-04 10:30",
       "scores": {
-        "capability": 3,
-        "deadline_feasibility": 1,
+        "capability": 0,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
-        "competition": 0
+        "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317113",
+      "url": "https://tenders.go.ke/tenders/317885",
       "source": "ppip",
-      "sector": "ict-digital",
+      "sector": "goods-supplies",
       "buyer_level": "county"
     },
     {
       "rank": 39,
-      "title": "SUPPLY, DELIVERY, INSTALLATION, CONFIGURATION, TESTING AND COMMISSIONING OF ENTERPRISE SERVER INFRASTRUCTURE,SERVER VIRTUALIZATION SOLUTION,HEAVY_DUTY MULTIFUNCTIONAL PRINTING AND COPYING EQUIPMENT,AND ASSOCIATED ICT ACCESSORIES AT KISII TEACHING AND REFERRAL HOSPITAL",
-      "buyer": "Kisii County Government",
-      "category": "Works",
-      "deadline": "2026-12-28 11:00",
+      "title": "SUPPLY AND DELIVERY OF BRANDED MATERIALS FOR SEED DISTRIBUTION.",
+      "buyer": "Trans Nzoia County Government",
+      "category": "Goods",
+      "deadline": "2027-01-04 11:00",
       "scores": {
-        "capability": 3,
-        "deadline_feasibility": 1,
+        "capability": 0,
+        "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
-        "competition": 0
+        "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317115",
+      "url": "https://tenders.go.ke/tenders/317400",
       "source": "ppip",
-      "sector": "ict-digital",
+      "sector": "goods-supplies",
       "buyer_level": "county"
     },
     {
       "rank": 40,
-      "title": "PROCUREMENT OF PROPERTY MANAGEMENT AGENT FOR SHA BUILDINGS AND PROVISION OF PARKING MANAGEMENT SERVICES UNDER FRAMEWORK AGREEMENT.",
-      "buyer": "Social Health Authority (SHA)",
-      "category": "Non Consultancy Services",
-      "deadline": "2026-12-28 14:30",
+      "title": "51 SEATER SEMI-LUXURY BUS",
+      "buyer": "NGO'MBENI GIRLS SECONDARY SCHOOL",
+      "category": "Goods",
+      "deadline": "2027-01-04 11:00",
       "scores": {
-        "capability": 1,
-        "deadline_feasibility": 1,
-        "buyer_credibility": 5,
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 4,
         "value": 2,
-        "competition": 2
+        "competition": 3
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317585",
+      "url": "https://tenders.go.ke/tenders/317778",
       "source": "ppip",
       "sector": "other",
-      "buyer_level": "state-corporation"
+      "buyer_level": "education"
     },
     {
       "rank": 41,
-      "title": "SELECTION OF A CONCESSIONAIRE FOR OPERATIONS AND MAINTENANCE OF THE SHIMONI FISH PORT",
-      "buyer": "Kenya Ports Authority",
-      "category": "Disposal of assets",
-      "deadline": "2026-12-29 10:00",
+      "title": "Proposed Opening, Grading, Gravelling and Culvert Installation of Psywo Topnyer Sosion Sekution Kamurkutwo Road",
+      "buyer": "West Pokot County Government",
+      "category": "Works",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -804,17 +804,17 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/315907",
+      "url": "https://tenders.go.ke/tenders/317792",
       "source": "ppip",
-      "sector": "other",
-      "buyer_level": "state-corporation"
+      "sector": "works-infrastructure",
+      "buyer_level": "county"
     },
     {
       "rank": 42,
-      "title": "THREE- YEAR FRAMEWORK CONTRACT FOR SUPPLY OF LED FLOOD LIGHTS",
-      "buyer": "Kenya Power & Lighting Company",
-      "category": "Goods",
-      "deadline": "2026-12-29 10:00",
+      "title": "Proposed Opening, Grading and Gravelling of Samich Timorwo Pusol Road",
+      "buyer": "West Pokot County Government",
+      "category": "Works",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -823,17 +823,17 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/316132",
+      "url": "https://tenders.go.ke/tenders/317795",
       "source": "ppip",
-      "sector": "goods-supplies",
-      "buyer_level": "other"
+      "sector": "works-infrastructure",
+      "buyer_level": "county"
     },
     {
       "rank": 43,
-      "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF PHARMACEUTICAL DEVICES",
-      "buyer": "Kenyatta National Hospital",
-      "category": "Goods",
-      "deadline": "2026-12-29 10:00",
+      "title": "RADING, GRAVELLING OF TALAU-KAMARKACH-ARAP MAGET-KAPENGURIA ROAD",
+      "buyer": "West Pokot County Government",
+      "category": "Works",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -842,36 +842,36 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/316998",
+      "url": "https://tenders.go.ke/tenders/317796",
       "source": "ppip",
-      "sector": "goods-supplies",
-      "buyer_level": "state-corporation"
+      "sector": "works-infrastructure",
+      "buyer_level": "county"
     },
     {
       "rank": 44,
-      "title": "Renovation, repair and maintenance of existing infrastructure - PROPOSED DEVELOPMENT OF DRAINAGE SYSTEM WITHIN WERU TOWNSHIP",
-      "buyer": "Nyandarua County Government",
+      "title": "Opening, Grading & Culvert Installation of Karameri -Kopeyon -Pisaa -Akiriamet -Kois Road",
+      "buyer": "West Pokot County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:00",
+      "deadline": "2027-01-04 11:00",
       "scores": {
-        "capability": 2,
+        "capability": 0,
         "deadline_feasibility": 2,
         "buyer_credibility": 5,
         "value": 2,
-        "competition": 0
+        "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317265",
+      "url": "https://tenders.go.ke/tenders/317802",
       "source": "ppip",
-      "sector": "ict-digital",
+      "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 45,
-      "title": "PROPOSED CABRO WORKS AT MURUNGARU AND MUNYAKA TOWNS",
-      "buyer": "Nyandarua County Government",
+      "title": "Opening, Grading and Culverts Installation of Murian-Topogheny-Too Sikirio Road",
+      "buyer": "West Pokot County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:00",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -880,36 +880,36 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317269",
+      "url": "https://tenders.go.ke/tenders/317803",
+      "source": "ppip",
+      "sector": "works-infrastructure",
+      "buyer_level": "county"
+    },
+    {
+      "rank": 46,
+      "title": "MEDICAL EQUIPMENT FOR MAKUTANO HEALTH CENTRE",
+      "buyer": "West Pokot County Government",
+      "category": "Goods",
+      "deadline": "2027-01-04 11:00",
+      "scores": {
+        "capability": 0,
+        "deadline_feasibility": 2,
+        "buyer_credibility": 5,
+        "value": 2,
+        "competition": 2
+      },
+      "total": 11,
+      "url": "https://tenders.go.ke/tenders/317804",
       "source": "ppip",
       "sector": "other",
       "buyer_level": "county"
     },
     {
-      "rank": 46,
-      "title": "PROPOSED CONSTRUCTION OF MAKUTANO ECDE CENTRE IN MUVAU/KIKUMINI WARD",
-      "buyer": "Makueni County Government",
-      "category": "Works",
-      "deadline": "2026-12-29 10:00",
-      "scores": {
-        "capability": 0,
-        "deadline_feasibility": 2,
-        "buyer_credibility": 5,
-        "value": 2,
-        "competition": 2
-      },
-      "total": 11,
-      "url": "https://tenders.go.ke/tenders/317411",
-      "source": "ppip",
-      "sector": "works-infrastructure",
-      "buyer_level": "county"
-    },
-    {
       "rank": 47,
-      "title": "PROPOSED CONSTRUCTION OF NGUKUNI ECDE CENTRE IN NZAUI/KILILI/KALAMBA WARD",
-      "buyer": "Makueni County Government",
-      "category": "Works",
-      "deadline": "2026-12-29 10:00",
+      "title": "EQUIPPING OF KETIAM,CHEPTRAM,CHEWARANY,CHEPOKACHIM,MUNGIT,KRURU,PTOYO,RITING,KALEMNYANG,LOKORNOI,MERUR,CHEPNYAL DISPENSARIES,EMPOGH MATERNITY AND TAMUGH MATERNITY",
+      "buyer": "West Pokot County Government",
+      "category": "Goods",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -918,17 +918,17 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317418",
+      "url": "https://tenders.go.ke/tenders/317806",
       "source": "ppip",
-      "sector": "works-infrastructure",
+      "sector": "other",
       "buyer_level": "county"
     },
     {
       "rank": 48,
-      "title": "PROPOSED CONSTRUCTION OF OPD BLOCK AT NGWATA HEALTH CENTRE",
-      "buyer": "Makueni County Government",
+      "title": "PROPOSED CONSTRUCTION OF OPD,VIP LATRINES,PLACENTA PIT AND FENCING FORNYANGAITA DISPENSARY",
+      "buyer": "West Pokot County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:00",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -937,17 +937,17 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317446",
+      "url": "https://tenders.go.ke/tenders/317812",
       "source": "ppip",
       "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 49,
-      "title": "PROPOSED CONSTRUCTION OF OPD BLOCK AT KIBOKO HEALTH CENTRE",
-      "buyer": "Makueni County Government",
+      "title": "Opening, Grading and Culverts Installation of Tamkal-Sasach-Too Sikirio Road",
+      "buyer": "West Pokot County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:00",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -956,17 +956,17 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317447",
+      "url": "https://tenders.go.ke/tenders/317814",
       "source": "ppip",
       "sector": "works-infrastructure",
       "buyer_level": "county"
     },
     {
       "rank": 50,
-      "title": "PROPOSED CONSTRUCTION OF OPD BLOCK AT MAKINDU TOWNSHIP DISPENDARY",
-      "buyer": "Makueni County Government",
+      "title": "CONSTRUCTION OF SONYO- CHESTA- KAKITOGHIN GRAVITY WATER SUPPLY PROJECT, COMPRISING OF PIPELINE WORKS, CONSTRUCTION OF A STORAGE WATER TANK AT KOKWOLILWO AND EXTENSION OF THE DISTRIBUTION NETWORK TO CHESTA, KAKITOGHIN AND SIRON (10KMs)",
+      "buyer": "West Pokot County Government",
       "category": "Works",
-      "deadline": "2026-12-29 10:00",
+      "deadline": "2027-01-04 11:00",
       "scores": {
         "capability": 0,
         "deadline_feasibility": 2,
@@ -975,7 +975,7 @@
         "competition": 2
       },
       "total": 11,
-      "url": "https://tenders.go.ke/tenders/317453",
+      "url": "https://tenders.go.ke/tenders/317816",
       "source": "ppip",
       "sector": "works-infrastructure",
       "buyer_level": "county"
